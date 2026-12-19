@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'SHOK_RAFFLE_VERSION', '1.0.1' );
+define( 'SHOK_RAFFLE_VERSION', '1.0.2' );
 define( 'SHOK_RAFFLE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SHOK_RAFFLE_URL', plugin_dir_url( __FILE__ ) );
 

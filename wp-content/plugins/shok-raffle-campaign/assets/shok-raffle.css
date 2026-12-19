@@ -30,13 +30,48 @@
 
 .shok-campaign {
   position: relative;
-  padding: 64px 0;
-  background: radial-gradient(circle at 85% 12%, rgba(214, 166, 46, 0.16), transparent 42%),
-              radial-gradient(circle at 15% 88%, rgba(185, 120, 74, 0.14), transparent 44%),
-              linear-gradient(180deg, #FBF7F0 0%, #F4ECDF 100%);
-  border-top: 1px solid var(--shok-line);
-  border-bottom: 1px solid var(--shok-line);
+  padding: 56px 0;
+  background: #FAF7F2;
+  border-top: 0;
+  border-bottom: 0;
   overflow: hidden;
+}
+
+.shok-register-page {
+  background: #FAF7F2 !important;
+  padding: 52px 0 84px !important;
+}
+
+.shok-seeds {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+.shok-seeds b {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #F3A2AD;
+  opacity: 0.5;
+}
+.shok-seeds b:nth-child(2n) {
+  background: #82BDE5;
+}
+.shok-seeds b::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 6px;
+  width: 2px;
+  height: 20px;
+  background: linear-gradient(#8A7A70, transparent);
+  opacity: 0.35;
+}
+.shok-register-page .shok-wrap {
+  position: relative;
+  z-index: 1;
 }
 
 .shok-wrap {

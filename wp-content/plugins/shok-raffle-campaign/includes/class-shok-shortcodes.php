@@ -423,7 +423,13 @@ class Shok_Raffle_Shortcodes {
         $gmap_url = esc_url( $settings['store_map_url'] );
         ob_start();
         ?>
-        <section class="shok-campaign" style="padding:48px 0 72px;" dir="rtl">
+        <section class="shok-campaign shok-register-page" dir="rtl">
+            <div class="shok-seeds" aria-hidden="true">
+                <b style="top:9%;right:7%"></b>
+                <b style="top:26%;right:52%"></b>
+                <b style="top:62%;right:5%"></b>
+                <b style="top:78%;right:88%"></b>
+            </div>
             <div class="shok-wrap">
                 <div class="shok-tiers-head" style="margin-bottom:32px;">
                     <span class="shok-kicker">پورتال رسمی ثبت کارت قرعه‌کشی</span>
