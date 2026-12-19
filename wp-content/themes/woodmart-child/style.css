@@ -144,4 +144,45 @@ textarea,
   padding: 0 !important;
 }
 
+/* Warm Brand Cream Background & Card Polish for WooCommerce Pages (/my-account/, /shop/, /cart/, /checkout/) */
+.woocommerce-page .wd-page-content,
+.woocommerce-account .wd-page-content {
+  background-color: #FAF7F2 !important;
+  padding-bottom: 76px !important;
+}
+
+.woocommerce-page .wd-page-content .wd-content-layout {
+  padding-top: 12px;
+  padding-bottom: 24px;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation {
+  background: #FFFFFF;
+  border: 1px solid #E5DACB;
+  border-radius: 20px;
+  padding: 20px 18px;
+}
+
+.woocommerce-account .woocommerce-MyAccount-content {
+  background: #FFFFFF;
+  border: 1px solid #E5DACB;
+  border-radius: 20px;
+  padding: 26px;
+}
+
+.woocommerce-account .wd-my-account-links a {
+  background: #FAF7F2;
+  border: 1px solid #E5DACB !important;
+  border-radius: 16px;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.woocommerce-account .wd-my-account-links a:hover {
+  background: #FFFFFF;
+  border-color: #3F7372 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(64, 54, 46, 0.06);
+}
+
+
 
