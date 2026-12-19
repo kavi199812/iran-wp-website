@@ -502,6 +502,75 @@ class Shok_DB_Migrator {
             wp_safe_redirect( add_query_arg( array( 'db_msg' => 'deleted' ), $redirect ) );
             exit;
         }
+
+        // 5. One-Click Permanent Fix for Leftover Localhost URLs in Live DB
+        if ( $action === 'fix_local_urls' ) {
+            $old_url = isset( $_POST['old_url'] ) ? untrailingslashit( sanitize_text_field( wp_unslash( $_POST['old_url'] ) ) ) : 'http://localhost:8086';
+            $new_url = untrailingslashit( home_url() );
+            $fixed   = self::fix_urls_in_live_db( $old_url, $new_url );
+            wp_safe_redirect( add_query_arg( array( 'db_msg' => 'urls_fixed', 'r' => $fixed ), $redirect ) );
+            exit;
+        }
+    }
+
+    /**
+     * Safely replace old URL (including serialized PHP & Elementor JSON-escaped) across posts, postmeta, options.
+     */
+    public static function fix_urls_in_live_db( $old_url, $new_url ) {
+        global $wpdb;
+        if ( empty( $old_url ) || empty( $new_url ) || $old_url === $new_url ) {
+            return 0;
+        }
+        $fixed = 0;
+        $needle_plain = '%' . $wpdb->esc_like( preg_replace( '#^https?://#i', '', $old_url ) ) . '%';
+
+        // 1. wp_posts
+        $posts = $wpdb->get_results( $wpdb->prepare(
+            "SELECT ID, post_content, guid FROM {$wpdb->posts} WHERE post_content LIKE %s OR guid LIKE %s",
+            $needle_plain,
+            $needle_plain
+        ) );
+        foreach ( $posts as $p ) {
+            $nc = self::replace_urls_recursive( $p->post_content, $old_url, $new_url );
+            $ng = self::replace_urls_recursive( $p->guid, $old_url, $new_url );
+            if ( $nc !== $p->post_content || $ng !== $p->guid ) {
+                $wpdb->update( $wpdb->posts, array( 'post_content' => $nc, 'guid' => $ng ), array( 'ID' => $p->ID ) );
+                $fixed++;
+            }
+        }
+
+        // 2. wp_postmeta (handles _elementor_data JSON \/ and serialized arrays safely!)
+        $metas = $wpdb->get_results( $wpdb->prepare(
+            "SELECT meta_id, meta_value FROM {$wpdb->postmeta} WHERE meta_value LIKE %s",
+            $needle_plain
+        ) );
+        foreach ( $metas as $m ) {
+            $nv = self::replace_urls_recursive( $m->meta_value, $old_url, $new_url );
+            if ( $nv !== $m->meta_value ) {
+                $wpdb->update( $wpdb->postmeta, array( 'meta_value' => $nv ), array( 'meta_id' => $m->meta_id ) );
+                $fixed++;
+            }
+        }
+
+        // 3. wp_options (serialization-safe!)
+        $opts = $wpdb->get_results( $wpdb->prepare(
+            "SELECT option_id, option_value FROM {$wpdb->options} WHERE option_value LIKE %s",
+            $needle_plain
+        ) );
+        foreach ( $opts as $o ) {
+            $nv = self::replace_urls_recursive( $o->option_value, $old_url, $new_url );
+            if ( $nv !== $o->option_value ) {
+                $wpdb->update( $wpdb->options, array( 'option_value' => $nv ), array( 'option_id' => $o->option_id ) );
+                $fixed++;
+            }
+        }
+
+        wp_cache_flush();
+        if ( class_exists( '\Elementor\Plugin' ) ) {
+            \Elementor\Plugin::$instance->files_manager->clear_cache();
+        }
+        flush_rewrite_rules( false );
+        return $fixed;
     }
 
     public static function render_page() {
@@ -554,6 +623,8 @@ class Shok_DB_Migrator {
                 </p></div>
             <?php elseif ( $db_msg === 'deleted' ) : ?>
                 <div class="notice notice-info is-dismissible"><p>نسخه پشتیبان انتخاب‌شده حذف شد.</p></div>
+            <?php elseif ( $db_msg === 'urls_fixed' ) : ?>
+                <div class="notice notice-success is-dismissible"><p>✅ تعداد <?php echo intval( $_GET['r'] ?? 0 ); ?> رکورد دارای لینک لوکال (شامل تصاویر المنتور و تنظیمات قالب) به آدرس فعلی سایت اصلاح شد و کش المنتور پاک‌سازی گردید!</p></div>
             <?php endif; ?>
 
             <?php if ( $db_err ) : ?>
@@ -628,6 +699,18 @@ class Shok_DB_Migrator {
                         </button>
                     </form>
                 </div>
+            </div>
+
+            <!-- QUICK FIX LOCALHOST URLS -->
+            <div class="shok-mig-card" style="margin-top:20px;">
+                <h2>🔧 اصلاح فوری لینک‌ها و تصاویر لوکال (بدون نیاز به phpMyAdmin)</h2>
+                <p style="color:#50575e;font-size:13.5px;">اگر پس از انتقال سایت، بعضی تصاویر یا لینک‌ها هنوز به <code>http://localhost:8086</code> اشاره می‌کنند، با یک کلیک همه آن‌ها را (حتی داخل JSON المنتور و تنظیمات Serialized) به آدرس فعلی (<code dir="ltr"><?php echo esc_html( home_url() ); ?></code>) اصلاح کنید:</p>
+                <form method="post" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+                    <?php wp_nonce_field( 'shok_db_fix_local_urls' ); ?>
+                    <input type="hidden" name="shok_db_action" value="fix_local_urls">
+                    <input type="text" name="old_url" dir="ltr" value="http://localhost:8086" class="regular-text" required>
+                    <button type="submit" class="button button-primary">🔧 اصلاح همه لینک‌ها و تصاویر در دیتابیس</button>
+                </form>
             </div>
 
             <!-- ROLLBACK HISTORY -->

@@ -183,3 +183,40 @@ add_filter( 'ngettext', function( $translation, $single, $plural, $number, $doma
 	}
 	return $translation;
 }, 20, 5 );
+
+/**
+ * Safety net for live hosting: if any hardcoded localhost:8086 URL remains in
+ * Elementor HTML widgets or theme options after a migration, rewrite it on the fly
+ * to the current live site URL so images and links never break.
+ */
+add_action( 'template_redirect', function() {
+	if ( is_admin() || wp_doing_ajax() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
+		return;
+	}
+	$home = untrailingslashit( home_url() );
+	if ( stripos( $home, 'localhost:8086' ) !== false ) {
+		return;
+	}
+	ob_start( function( $html ) use ( $home ) {
+		if ( stripos( $html, 'localhost:8086' ) === false ) {
+			return $html;
+		}
+		$html = str_replace(
+			array(
+				'https://localhost:8086',
+				'http://localhost:8086',
+				'https:\/\/localhost:8086',
+				'http:\/\/localhost:8086',
+			),
+			array(
+				$home,
+				$home,
+				str_replace( '/', '\/', $home ),
+				str_replace( '/', '\/', $home ),
+			),
+			$html
+		);
+		return $html;
+	} );
+}, 0 );
+
