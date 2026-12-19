@@ -1,0 +1,118 @@
+/*
+ Theme Name:   Woodmart Child
+ Description:  Woodmart Child Theme
+ Author:       XTemos
+ Author URI:   http://xtemos.com
+ Template:     woodmart
+ Version:      1.1.0
+ Text Domain:  woodmart
+*/
+
+/* Global Persian Typography & RTL Polish */
+body,
+button,
+input,
+select,
+textarea,
+.wd-header-my-account,
+.login-form-side,
+.wd-side-hidden,
+.woocommerce,
+.wd-nav-main,
+.wd-checkout-steps,
+.page-title {
+  font-family: 'Vazirmatn', Tahoma, sans-serif !important;
+}
+
+.login-form-side,
+.wd-side-hidden {
+  direction: rtl;
+  text-align: right;
+}
+
+.login-form-side .woocommerce-form-login__submit,
+.login-form-side .create-account-button {
+  font-weight: 700;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.wd-header-my-account .wd-tools-text {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  font-weight: 700;
+}
+
+/* Brand-Matched Warm Cream Page Title Banner (replaces harsh black WoodMart default) */
+.wd-page-title.page-title {
+  background: radial-gradient(circle at 84% 20%, rgba(63, 115, 114, 0.14), transparent 46%),
+              radial-gradient(circle at 16% 85%, rgba(214, 166, 46, 0.15), transparent 48%),
+              linear-gradient(180deg, #FAF6EE 0%, #F1E8DA 100%) !important;
+  border-top: 1px solid #EAE0D2;
+  border-bottom: 1px solid #E5DACB;
+  padding-top: 46px;
+  padding-bottom: 46px;
+}
+
+.wd-page-title .wd-page-title-bg {
+  background: transparent !important;
+}
+
+.wd-page-title .entry-title,
+.wd-page-title .title,
+.wd-page-title h1 {
+  color: #40362E !important;
+  font-weight: 900 !important;
+  letter-spacing: 0 !important;
+}
+
+.wd-page-title .wd-breadcrumbs,
+.wd-page-title .woocommerce-breadcrumb,
+.wd-page-title .wd-delimiter,
+.wd-page-title .wd-last {
+  color: #7A6E63 !important;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.wd-page-title .wd-breadcrumbs a,
+.wd-page-title .woocommerce-breadcrumb a {
+  color: #3F7372 !important;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.wd-page-title .wd-breadcrumbs a:hover,
+.wd-page-title .woocommerce-breadcrumb a:hover {
+  color: #2E5453 !important;
+}
+
+/* Checkout / Cart Steps in Page Title */
+.wd-page-title .wd-checkout-steps li,
+.wd-page-title .wd-checkout-steps li a,
+.wd-page-title .wd-checkout-steps li span {
+  color: #7A6E63 !important;
+  font-weight: 700;
+}
+.wd-page-title .wd-checkout-steps li.step-active,
+.wd-page-title .wd-checkout-steps li.step-active a,
+.wd-page-title .wd-checkout-steps li.step-active span {
+  color: #3F7372 !important;
+  font-weight: 900;
+}
+.wd-page-title .wd-checkout-steps li:after {
+  color: #B8A99A !important;
+}
+
+/* Shop Categories in Page Title */
+.wd-page-title .wd-nav-product-cat > li > a,
+.wd-page-title .wd-nav-product-cat .category-products-count,
+.wd-page-title .wd-back-btn > a,
+.wd-page-title .wd-btn-show-cat > a {
+  color: #40362E !important;
+}
+.wd-page-title .wd-nav-product-cat > li > a:hover,
+.wd-page-title .wd-nav-product-cat > li.current-cat > a {
+  color: #3F7372 !important;
+}
+
