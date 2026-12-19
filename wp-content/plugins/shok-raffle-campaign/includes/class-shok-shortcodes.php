@@ -345,7 +345,7 @@ class Shok_Raffle_Shortcodes {
 
                     <div class="shok-field">
                         <label for="shokSerial">شماره سریال اختصاصی کارت <span class="shok-req">*</span></label>
-                        <input type="text" id="shokSerial" name="card_serial" class="shok-input shok-ltr-input" placeholder="مثال: SHOK-G-0001-ABCD" autocomplete="off" maxlength="40" required>
+                        <input type="text" id="shokSerial" name="card_serial" class="shok-input shok-ltr-input" placeholder="SHOK-G-0001-ABCD" autocomplete="off" maxlength="40" required>
                         <small class="shok-hint">شماره سریال یکتای چاپ‌شده روی کارت قرعه‌کشی خود را دقیق وارد کنید.</small>
                     </div>
 

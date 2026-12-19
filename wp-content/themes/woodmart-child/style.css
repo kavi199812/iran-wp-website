@@ -116,3 +116,31 @@ textarea,
   color: #3F7372 !important;
 }
 
+/* Guarantee /register/ (page-id-116) stretches 100% full-width & centered cleanly in RTL */
+.page-id-116 .wd-page-content {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+.page-id-116 #main-content.wd-content-layout.container {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+.page-id-116 .wd-content-area,
+.page-id-116 .elementor-116,
+.page-id-116 .elementor-116 > .e-con,
+.page-id-116 .elementor-116 .wd-section-stretch {
+  width: 100% !important;
+  max-width: 100% !important;
+  left: auto !important;
+  right: auto !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+

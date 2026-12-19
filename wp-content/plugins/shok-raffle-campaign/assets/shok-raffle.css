@@ -729,12 +729,15 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
 }
+.shok-field label.shok-ts-opt,
 .shok-ts-opt {
   position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  gap: 3px;
   padding: 14px 10px;
   border-radius: 16px;
   border: 2px solid var(--shok-line);
@@ -749,18 +752,23 @@
   pointer-events: none;
 }
 .shok-ts-medal {
-  font-size: 18px;
+  display: block;
+  font-size: 20px;
   line-height: 1.2;
-  margin-bottom: 4px;
+  margin-bottom: 2px;
 }
 .shok-ts-opt strong {
+  display: block;
   font-size: 14px;
   color: var(--shok-ink);
   font-weight: 900;
+  line-height: 1.4;
 }
 .shok-ts-opt small {
+  display: block;
   font-size: 11.5px;
   color: var(--shok-ink2);
+  line-height: 1.4;
 }
 .shok-ts-bronze.is-selected { border-color: #B86B35; background: linear-gradient(145deg, #FDF4EB, #F5E1CE); }
 .shok-ts-silver.is-selected { border-color: #6B7785; background: linear-gradient(145deg, #F6F8FA, #E6EBEF); }

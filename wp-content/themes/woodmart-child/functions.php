@@ -14,7 +14,7 @@ function woodmart_child_enqueue_styles() {
 		'child-style',
 		get_stylesheet_directory_uri() . '/style.css',
 		array( 'woodmart-style', 'woodmart-child-vazirmatn' ),
-		'1.2.0'
+		'1.3.0'
 	);
 	wp_style_add_data( 'child-style', 'path', get_stylesheet_directory() . '/style.css' );
 	wp_enqueue_style( 'child-style' );
@@ -34,6 +34,7 @@ function woodmart_child_fa_dictionary() {
 		'Skip to navigation'          => 'پرش به منو',
 		'Skip to main content'        => 'پرش به محتوای اصلی',
 		'Login / Register'            => 'ورود / ثبت‌نام',
+		'Hello, %s'                   => 'سلام، %s',
 		'Login'                       => 'ورود',
 		'Register'                    => 'ثبت‌نام',
 		'My account'                  => 'حساب کاربری من',
