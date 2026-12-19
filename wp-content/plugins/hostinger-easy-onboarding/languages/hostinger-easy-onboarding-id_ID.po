@@ -1,0 +1,2888 @@
+# #-#-#-#-#  hostinger-easy-onboarding.po (Hostinger Easy Onboarding 1.0.0)  #-#-#-#-#
+# Copyright (C) 2024 Hostinger
+# This file is distributed under the GPL v3.
+# #-#-#-#-#  hostinger-id_ID.po (Plugins - Hostinger - Stable (latest release))  #-#-#-#-#
+# Translation of Plugins - Hostinger - Stable (latest release) in Indonesian
+# This file is distributed under the same license as the Plugins - Hostinger - Stable (latest release) package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hostinger Easy Onboarding 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hostinger-easy-"
+"onboarding\n"
+"Last-Translator: Teresia Triutami\n"
+"Language-Team: Indonesian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-05-06T11:48:04+00:00\n"
+"PO-Revision-Date: 2026-12-09 10:54+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: hostinger-easy-onboarding\n"
+"X-Loco-Version: 2.8.8; wp-7.1; php-8.2.30\n"
+"Language: id_ID\n"
+"Plural-Forms: nplurals=1; plural=0;"
+
+#: includes/Admin/Assets.php:202
+msgid ""
+" Learn how to connect your domain to Hostinger by watching this tutorial on "
+"YouTube for a step-by-step guide:"
+msgstr ""
+"Cek panduan lengkap cara menghubungkan domain ke Hostinger di video tutorial "
+"Youtube kami:"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:66
+msgid " Please refresh the page and try again."
+msgstr "Refresh halaman dan coba lagi."
+
+#. translators: %s plugin slug
+#: includes/Rest/StepRoutes.php:200
+#, php-format
+msgid "%s is already active"
+msgstr "%s sudah aktif"
+
+#. translators: %s field name that is missing
+#: includes/Rest/StepRoutes.php:85 includes/Rest/StepRoutes.php:90
+#: includes/Rest/StepRoutes.php:172 includes/Rest/StepRoutes.php:241
+#: includes/Rest/WooRoutes.php:39 includes/WooCommerce/SetupHandler.php:34
+#: includes/WooCommerce/SetupHandler.php:44
+#, php-format
+msgid "%s missing or empty"
+msgstr "%s hilang atau kosong"
+
+#: includes/Admin/Assets.php:288
+msgid "(Credit/Debit card)"
+msgstr "(Kartu Kredit/Debit)"
+
+#: includes/Admin/Assets.php:234
+msgid ""
+"<strong>Almost there!</strong> Just a few more steps to get your site ready "
+"for online success."
+msgstr ""
+"<strong>Hampir selesai!</strong> Tinggal beberapa langkah lagi agar website "
+"siap online."
+
+#: includes/Admin/Assets.php:326
+msgid ""
+"<strong>Use built-in payment methods</strong> - no extra plugins needed."
+msgstr ""
+"<strong>Gunakan metode pembayaran bawaan</strong> tanpa plugin tambahan."
+
+#: includes/Admin/Assets.php:325
+msgid ""
+"<strong>Use built-in shipping methods</strong> - no extra plugins needed."
+msgstr ""
+"<strong>Gunakan metode pengiriman bawaan</strong> tanpa plugin tambahan."
+
+#: includes/Admin/Assets.php:310
+msgid "A minimum order amount"
+msgstr "Jumlah minimum pesanan"
+
+#: includes/Admin/Assets.php:313
+msgid "A minimum order amount AND coupon"
+msgstr "Jumlah minimum pesanan DAN kupon"
+
+#: includes/Admin/Assets.php:312
+msgid "A minimum order amount OR coupon"
+msgstr "Jumlah minimum pesanan ATAU kupon"
+
+#: includes/Admin/Assets.php:311
+msgid "A valid free shipping coupon"
+msgstr "Kupon gratis ongkir yang valid"
+
+#: includes/Admin/Onboarding/PluginManager.php:30
+msgid "Accept payments via credit card. Manage transactions within WordPress."
+msgstr ""
+"Terima pembayaran melalui kartu kredit dan kelola transaksi di WordPress."
+
+#: includes/Admin/Assets.php:263
+msgid "Access site identity and edit title"
+msgstr "Buka identitas website dan edit judul"
+
+#: includes/Errors.php:14
+msgid "Action Failed. Try again or contact support. Apologies."
+msgstr "Maaf, terjadi kesalahan. Silakan coba lagi atau hubungi tim support."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:44
+msgid "Actions"
+msgstr "Tindakan"
+
+#: includes/Admin/Assets.php:278
+msgid "Activate"
+msgstr "Aktifkan"
+
+#: includes/Admin/Assets.php:440
+#, fuzzy
+msgid "Activate Hostinger Agent"
+msgstr "Aktifkan Hostinger Agent"
+
+#: includes/Admin/Assets.php:433
+#, fuzzy
+msgid "Activate me, so I can help you:"
+msgstr "Aktifkan saya, agar saya bisa membantu Anda:"
+
+#: includes/Admin/Assets.php:163
+msgid "Activate plugin"
+msgstr "Aktifkan plugin"
+
+#: includes/Admin/Assets.php:376
+msgid "Active"
+msgstr "Aktif"
+
+#: includes/Admin/Assets.php:488
+#, fuzzy
+msgid "Active theme"
+msgstr "Tema yang sedang aktif"
+
+#: includes/Admin/Assets.php:267
+msgid "Add"
+msgstr "Tambahkan"
+
+#: includes/Admin/Onboarding/Onboarding.php:417
+msgid "Add a domain"
+msgstr "Tambahkan domain"
+
+#: includes/Admin/Assets.php:218 includes/Admin/Assets.php:265
+msgid "Add a new page"
+msgstr "Tambahkan halaman baru"
+
+#: includes/Admin/Assets.php:460
+#, fuzzy
+msgid "Add a new page to my WordPress website"
+msgstr "Menambahkan halaman baru ke situs WordPress saya"
+
+#: includes/Admin/Assets.php:468
+#, fuzzy
+msgid "Add a new post to my WordPress website"
+msgstr "Menambahkan postingan baru ke situs WordPress saya"
+
+#: includes/Admin/Assets.php:477
+#, fuzzy
+msgid "Add a product"
+msgstr "Tambahkan produk"
+
+#: includes/Admin/Assets.php:479
+#, fuzzy
+msgid "Add a product category"
+msgstr "Tambahkan kategori produk"
+
+#: includes/Admin/Assets.php:280
+msgid "Add a title"
+msgstr "Tambahkan judul"
+
+#: includes/Admin/Assets.php:438
+msgid "Add and manage WooCommerce products"
+msgstr "Tambah dan kelola produk WooCommerce"
+
+#: includes/Admin/Assets.php:467
+#, fuzzy
+msgid "Add blog post"
+msgstr "Tambahkan postingan blog"
+
+#: includes/Admin/Assets.php:328
+msgid "Add content"
+msgstr "Tambahkan konten"
+
+#: includes/Admin/Onboarding/Onboarding.php:419
+msgid "Add domain"
+msgstr "Tambahkan domain"
+
+#: includes/Admin/Assets.php:266
+msgid "Add plugin"
+msgstr "Tambahkan plugin"
+
+#: includes/Admin/Assets.php:413
+msgid "Add plugins to your site"
+msgstr "Tambahkan plugin ke website"
+
+#: includes/Admin/Onboarding/Onboarding.php:569
+#| msgid "Add products"
+msgid "Add product"
+msgstr "Tambahkan produk"
+
+#: includes/Admin/Assets.php:319
+msgid "Add shipping method"
+msgstr "Tambahkan metode pengiriman"
+
+#: includes/Admin/Onboarding/Onboarding.php:541
+msgid "Add store details"
+msgstr "Tambahkan detail toko"
+
+#: includes/Admin/Assets.php:327
+msgid ""
+"Add the title of the page, for example, About. Click the Add Title text to "
+"open the text box where you will add your title. The title of your page "
+"should be descriptive of the information the page will have."
+msgstr ""
+"Tambahkan judul halaman, misalnya halaman Tentang Kami. Klik Tambahkan Judul "
+"untuk menambahkan judul pada teks. Judul halaman harus menjelaskan isi "
+"konten yang akan ditulis."
+
+#: includes/Admin/Assets.php:459
+#, fuzzy
+msgid "Add WordPress page"
+msgstr "Tambahkan halaman WordPress"
+
+#: includes/Admin/Assets.php:191
+msgid "Add your first product"
+msgstr "Tambahkan produk pertama Anda"
+
+#: includes/Admin/Assets.php:192 includes/Admin/Onboarding/Onboarding.php:565
+msgid "Add your first product or service"
+msgstr "Tambahkan produk atau layanan pertama Anda"
+
+#: includes/Admin/Assets.php:268
+msgid "Added"
+msgstr "Ditambahkan"
+
+#: includes/Admin/Assets.php:207
+msgid ""
+"Adding a logo is a great way to personalize a website or add branding "
+"information. You can use your existing logo or create a new one using the <a "
+"href=\"https://logo.hostinger.com/?ref=wordpress-onboarding\" style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\">AI Logo Maker.</a>"
+msgstr ""
+"Tambahkan logo untuk membangun identitas website atau memberikan informasi "
+"tentang brand. Anda dapat menggunakan logo yang sudah ada atau membuat logo "
+"baru menggunakan <a href=\"https://logo.hostinger.com/?ref=wordpress-"
+"onboarding\" style=\"text-decoration:none; font-weight:bold; color:#673de6\">"
+"AI Logo Maker.</a>"
+
+#: includes/Admin/Onboarding/PluginManager.php:70
+msgid "Adds Correios shipping methods to your WooCommerce store."
+msgstr "Menambahkan metode pengiriman Correios ke toko WooCommerce Anda."
+
+#: includes/Admin/Onboarding/PluginManager.php:48
+msgid ""
+"Adiciona PagSeguro como meio de pagamento (com desconto nas taxas oficiais)."
+msgstr ""
+"Adiciona PagSeguro como meio de pagamento (com desconto nas taxas oficiais)."
+
+#: includes/Admin/Assets.php:457
+#, fuzzy
+msgid "Afternoon. Good time to check in on your site."
+msgstr "Selamat siang. Waktu yang tepat untuk mengecek situs Anda."
+
+#: includes/Admin/Assets.php:300
+msgid "Allow customers to pick up orders themselves."
+msgstr "Izinkan pelanggan mengambil sendiri pesanannya."
+
+#: includes/Admin/Onboarding/PluginManager.php:39
+msgid ""
+"Amazon Pay is embedded directly into your existing web site, and all the "
+"buyer interactions with Amazon Pay and Login with Amazon take place in "
+"embedded widgets so that the buyer never leaves your site. "
+msgstr ""
+"Amazon Pay secara otomatis ditambahkan ke website Anda. Pembayaran dengan "
+"Amazon Pay dan login ke Amazon dapat dilakukan dari widget yang tersedia "
+"sehingga pembeli tidak perlu keluar dari website Anda."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:106
+msgid "An error occurred while deleting the page."
+msgstr "Terjadi error saat menghapus halaman."
+
+#: includes/Errors.php:17
+msgid "An unexpected error occurred. Please try again or contact support."
+msgstr "Maaf, terjadi kesalahan. Silakan coba lagi atau hubungi tim support."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:76
+msgid "An unexpected error occurred. Please try again."
+msgstr "Terjadi error tidak terduga. Coba lagi."
+
+#: includes/Admin/Assets.php:504
+#, fuzzy
+msgid "Another Hostinger account"
+msgstr "Akun Hostinger lainnya"
+
+#: includes/Admin/Onboarding/PluginManager.php:83
+msgid ""
+"Anteraja Plugin is a WordPress plugin for WooCommerce for integrate Anteraja"
+msgstr ""
+"Plugin Anteraja adalah plugin WordPress untuk integrasi Anteraja dengan "
+"WooCommerce"
+
+#: includes/Admin/Assets.php:410
+msgid "Apply minimum order rule before discount"
+msgstr "Gunakan minimum pesanan sebelum diskon"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:31
+msgid "Are you sure you want to delete this page?"
+msgstr "Yakin ingin menghapus halaman ini?"
+
+#: includes/Admin/Assets.php:336
+msgid "Are you sure?"
+msgstr "Apakah Anda yakin?"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:81
+msgid "Attention:"
+msgstr "Perhatian:"
+
+#: includes/Admin/Assets.php:281
+msgid "Back"
+msgstr "Kembali"
+
+#: includes/Admin/Hooks.php:577
+#, fuzzy
+msgid "Back to Hub"
+msgstr "Kembali ke Hub"
+
+#: includes/Admin/Assets.php:338
+msgid ""
+"Before publishing, you can preview your created page by clicking on the "
+"Preview button. If you are happy with the result, click the Publish button."
+msgstr ""
+"Klik Pratinjau untuk melihat halaman sebelum dionlinekan. Jika sudah puas, "
+"Anda bisa klik tombol Onlinekan."
+
+#: includes/Admin/Assets.php:392
+msgid "Being reviewed"
+msgstr "Sedang ditinjau"
+
+#: includes/Admin/Assets.php:399
+msgid "Buy domain"
+msgstr "Beli domain"
+
+#: includes/Admin/Assets.php:217 gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:70
+msgid "Cancel"
+msgstr "Batalkan"
+
+#: includes/Admin/Assets.php:291
+msgid "Cash on delivery"
+msgstr "Bayar di tempat (COD)"
+
+#: includes/Admin/Assets.php:298
+msgid "Charge a fixed rate for shipping regardless of the order."
+msgstr ""
+"Tetapkan tarif pengiriman tetap untuk semua pesanan, berapa pun jumlahnya."
+
+#: includes/Admin/Assets.php:397
+msgid "Check guide"
+msgstr "Lihat panduan"
+
+#: includes/Admin/Assets.php:543
+#, fuzzy
+msgid "Checking your domain"
+msgstr "Memverifikasi domain Anda"
+
+#: includes/Rest/WelcomeRoutes.php:66
+msgid "Choice parameter missing or empty"
+msgstr "Parameter pilihan hilang atau kosong"
+
+#: includes/Rest/WelcomeRoutes.php:94
+msgid "Choice parameter missing or invalid"
+msgstr "Parameter pilihan hilang atau tidak valid"
+
+#: includes/Admin/Assets.php:186 includes/Admin/Onboarding/Onboarding.php:616
+msgid ""
+"Choose the ways you'd like to ship orders to customers. You can always add "
+"others later."
+msgstr ""
+"Pilih metode pengiriman pesanan ke pelanggan. Anda bisa menambahkan metode "
+"pengiriman lainnya kapan saja."
+
+#: includes/Admin/Onboarding/Onboarding.php:643
+msgid "Claim a free business email"
+msgstr "Klaim email bisnis gratis"
+
+#: includes/Admin/Onboarding/Onboarding.php:661
+msgid "Claim now"
+msgstr "Klaim sekarang"
+
+#: includes/Admin/Onboarding/Onboarding.php:382
+msgid ""
+"Collect emails from forms on your site and start sending on-brand email "
+"campaigns with Hostinger Reach – all powered by AI."
+msgstr ""
+"Kumpulkan email dari formulir di website dan kirim campaign sesuai brand "
+"Anda dengan Hostinger Reach. Semua otomatis dengan AI."
+
+#: includes/Admin/Assets.php:161
+msgid ""
+"Collect emails from forms on your site and start sending on-brand email "
+"campaigns, powered by AI. Start free."
+msgstr ""
+"Kumpulkan email dari formulir di website dan kirim campaign sesuai brand "
+"Anda. Semua otomatis dengan AI. Coba gratis."
+
+#: includes/Admin/Assets.php:230
+msgid "Complete"
+msgstr "Selesai"
+
+#: includes/Admin/Assets.php:428
+#, fuzzy
+#| msgid "Completed!"
+msgid "Completed"
+msgstr "Selesai!"
+
+#: includes/Admin/Assets.php:235
+msgid "Completed steps"
+msgstr "Langkah yang telah diselesaikan"
+
+#: includes/Admin/Assets.php:269
+msgid "Configure"
+msgstr "Konfigurasi"
+
+#: includes/Admin/Onboarding/PluginManager.php:33
+msgid ""
+"Configure the payment options and accept payments with cards, ticket and "
+"money of Mercado Pago account."
+msgstr ""
+"Konfigurasikan opsi pembayaran dan terima pembayaran dengan kartu, tiket, "
+"dan uang dari akun Mercado Pago."
+
+#: includes/Admin/Assets.php:442
+msgid "Confirm"
+msgstr "Konfirmasi"
+
+#: includes/Admin/Assets.php:418
+msgid "conflicts with"
+msgstr "tidak kompatibel dengan"
+
+#: includes/Admin/Hooks.php:588
+msgid "Congrats, you have connected WooPayments!"
+msgstr "Selamat, WooPayments berhasil terhubung!"
+
+#: includes/Admin/Assets.php:231
+msgid "Congrats, you're ready to show off your site!"
+msgstr "Selamat, website Anda sudah siap dibagikan!"
+
+#: includes/Admin/Hooks.php:581
+msgid "Congrats, you’re ready to show off your site!"
+msgstr "Selamat, website Anda sudah siap dibagikan!"
+
+#: includes/Admin/Assets.php:270
+msgid "Connect"
+msgstr "Hubungkan"
+
+#: includes/Admin/Onboarding/Onboarding.php:472
+#, fuzzy
+msgid "Connect affiliate account"
+msgstr "Hubungkan akun afiliasi"
+
+#: includes/Admin/Assets.php:398
+msgid "Connect domain"
+msgstr "Hubungkan domain"
+
+#: includes/Admin/Assets.php:247
+msgid "Connect domain now"
+msgstr "Hubungkan domain sekarang"
+
+#: includes/Admin/Onboarding/Onboarding.php:384
+msgid "Connect to Reach"
+msgstr "Hubungkan ke Reach"
+
+#: includes/Admin/Assets.php:277 includes/Admin/Onboarding/WelcomeCards.php:29
+msgid ""
+"Connect your <strong>Amazon Associate</strong> account to fetch API details."
+msgstr ""
+"Hubungkan akun <strong>Amazon Associate</strong> Anda untuk mendapatkan "
+"detail API."
+
+#: includes/Admin/Onboarding/Onboarding.php:468
+#, fuzzy
+msgid "Connect your affiliate account"
+msgstr "Hubungkan akun afiliasi Anda"
+
+#: includes/Admin/Assets.php:219
+msgid "Connect your domain"
+msgstr "Hubungkan domain"
+
+#: includes/Admin/Assets.php:337 includes/Admin/Onboarding/Onboarding.php:666
+#: includes/Admin/Onboarding/Onboarding.php:716
+msgid "Connect your domain first"
+msgstr "Hubungkan domain Anda terlebih dulu"
+
+#: includes/Admin/Assets.php:197 includes/Admin/Assets.php:200
+#: includes/Admin/Assets.php:341
+msgid "Connect your domain to Hostinger"
+msgstr "Hubungkan domain Anda ke Hostinger"
+
+#: includes/Admin/Onboarding/Onboarding.php:422
+msgid "Connected a domain"
+msgstr "Menghubungkan domain"
+
+#: includes/Admin/Assets.php:329
+msgid ""
+"Content can be anything you wish, for example, text, images, videos, tables, "
+"and lots more. Click on a plus sign and choose any block you want to add to "
+"the page."
+msgstr ""
+"Konten dapat berupa teks, gambar, video, tabel, dan lain-lain. Klik tanda "
+"tambah untuk memilih blok yang ingin ditambahkan ke halaman."
+
+#: includes/Admin/Assets.php:174 includes/Admin/Assets.php:411
+msgid "Continue"
+msgstr "Lanjutkan"
+
+#: includes/Admin/Hooks.php:576
+#, fuzzy
+msgid "Continue setting up your site in Hostinger Hub"
+msgstr "Lanjutkan pengaturan situs Anda di Hostinger Hub"
+
+#: includes/Admin/Assets.php:333 includes/Admin/Hooks.php:571
+#: includes/Admin/Hooks.php:591
+msgid "Continue setup"
+msgstr "Lanjutkan setup"
+
+#: includes/Admin/Assets.php:220
+msgid "Create a logo"
+msgstr "Buat logo"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/CreatePageButton.js:23
+msgid "Create a new Page"
+msgstr "Buat halaman baru"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/CreatePageButton.js:26
+msgid "Create a new page"
+msgstr "Buat halaman baru"
+
+#: includes/Admin/Assets.php:480
+#, fuzzy
+msgid "Create a new WooCommerce product category for my store"
+msgstr "Membuat kategori produk WooCommerce baru untuk toko saya"
+
+#: includes/Admin/Assets.php:478
+#, fuzzy
+msgid "Create a new WooCommerce product for my store"
+msgstr "Buat produk WooCommerce baru untuk toko saya"
+
+#: includes/Admin/Assets.php:285
+msgid "Create a website with AI"
+msgstr "Buat website dengan AI"
+
+#: includes/Admin/Onboarding/PluginManager.php:67
+msgid ""
+"Create additional shipment methods in WooCommerce and enable pricing based "
+"on cart weight or total."
+msgstr ""
+"Tambahkan metode pengiriman di WooCommerce dengan tarif berdasarkan berat "
+"atau total belanja."
+
+#: includes/Admin/Onboarding/Onboarding.php:190
+msgid "Create again"
+msgstr "Buat lagi"
+
+#: includes/Admin/Assets.php:435
+msgid "Create and edit pages or posts"
+msgstr "Buat dan edit halaman atau postingan"
+
+#: includes/Admin/Onboarding/PluginManager.php:79
+msgid "Create Chronopost & Mondial relay shipping labels and send them easily."
+msgstr "Buat label Chronopost & Mondial Relay dan kirim pesanan tanpa ribet."
+
+#: includes/Admin/Onboarding/Onboarding.php:196
+#: includes/Admin/Onboarding/Onboarding.php:201
+#| msgid "Create a site with AI"
+msgid "Create new site with AI"
+msgstr "Buat website pakai AI"
+
+#: includes/Admin/Onboarding/Onboarding.php:185
+msgid "Create site with AI"
+msgstr "Buat situs pakai AI"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:59
+msgid "Current page"
+msgstr "Halaman saat ini"
+
+#: includes/Admin/Assets.php:303
+#| msgid "Current page"
+msgid "Current zone"
+msgstr "Area saat ini"
+
+#: includes/Admin/Assets.php:232
+msgid "Customize the way your site looks and start welcoming visitors."
+msgstr "Sesuaikan tampilan website Anda dan mulai datangkan pengunjung."
+
+#: includes/Admin/Assets.php:445
+#, fuzzy
+msgid "Dashboard"
+msgstr "Dasbor"
+
+#: includes/Admin/Assets.php:383 includes/Admin/Assets.php:569
+msgid "Database limit almost reached"
+msgstr "Database hampir mencapai limit"
+
+#: includes/Admin/Assets.php:384 includes/Admin/Assets.php:571
+msgid "Database limit reached"
+msgstr "Database mencapai limit"
+
+#: includes/Admin/Assets.php:512
+#, fuzzy
+msgid "Databases"
+msgstr "Basis data"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:123
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:125
+msgid "Delete page"
+msgstr "Hapus halaman"
+
+#: includes/Admin/Assets.php:415
+msgid "Deselect all"
+msgstr "Batalkan semua pilihan"
+
+#: includes/Admin/Assets.php:644
+msgid "Digital products"
+msgstr "Produk digital"
+
+#: includes/Admin/Assets.php:293
+msgid "Direct bank transfer"
+msgstr "Transfer bank langsung"
+
+#: includes/Admin/Assets.php:453
+#, fuzzy
+msgid "Discover"
+msgstr "Temukan"
+
+#: includes/Admin/Assets.php:379
+msgid "Disk usage limit almost reached"
+msgstr "Disk usage hampir mencapai limit"
+
+#: includes/Admin/Assets.php:380
+msgid "Disk usage limit reached"
+msgstr "Disk usage mencapai limit"
+
+#: includes/Admin/Assets.php:271
+msgid "Dismiss"
+msgstr "Tutup"
+
+#: includes/Admin/Assets.php:447
+#, fuzzy
+msgid "Dismiss suggestion"
+msgstr "Tutup saran"
+
+#: includes/Admin/Surveys.php:39
+msgid "Do you have any comments/suggestions to improve our AI tools?"
+msgstr "Apakah Anda memiliki saran untuk meningkatkan tool AI kami?"
+
+#: includes/Admin/Surveys.php:32
+msgid ""
+"Do you have any comments/suggestions to improve our WooCommerce onboarding?"
+msgstr "Apakah Anda memiliki saran untuk meningkatkan setup WooCommerce kami?"
+
+#: includes/Admin/Onboarding/PluginManager.php:59
+msgid ""
+"DOKU plugin offers a seamless, secure payment solution allowing your "
+"customers to choose from various payment methods and complete transactions "
+"directly on your WooCommerce store."
+msgstr ""
+"Plugin DOKU menghadirkan solusi pembayaran yang aman tanpa ribet. Pelanggan "
+"bisa memilih berbagai metode pembayaran dan langsung bertransaksi di toko "
+"WooCommerce Anda."
+
+#: includes/Admin/Assets.php:385 includes/Admin/Assets.php:498
+msgid "Domain"
+msgstr "Domain"
+
+#: includes/Admin/Assets.php:501
+#, fuzzy
+msgid "Domain address"
+msgstr "Alamat domain"
+
+#: includes/Admin/Assets.php:402
+msgid "Domain needs setup"
+msgstr "Domain perlu setup"
+
+#: includes/Admin/Assets.php:517 includes/Admin/Assets.php:519
+#, fuzzy
+msgid "Domain not connected yet"
+msgstr "Domain belum terhubung"
+
+#: includes/Admin/Assets.php:343
+msgid ""
+"Domain propagation can take up to 24 hours. Your domain will propagate "
+"automatically, and you don't need to take any action during this time."
+msgstr ""
+"Propagasi domain berlangsung hingga 24 jam. Domain akan dihubungkan secara "
+"otomatis dan Anda tidak perlu melakukan tindakan apa pun selama proses "
+"berlangsung."
+
+#: includes/Admin/Assets.php:533
+#, fuzzy
+msgid "Domain registered with another provider"
+msgstr "Domain yang terdaftar di penyedia lain"
+
+#: includes/Admin/Assets.php:537
+#, fuzzy
+msgid "Domain registration failed"
+msgstr "Pendaftaran domain gagal"
+
+#: includes/Admin/Assets.php:551
+#, fuzzy
+msgid "Domain status unavailable"
+msgstr "Status domain tidak tersedia"
+
+#: includes/Admin/Onboarding/PluginManager.php:60
+msgid ""
+"Duitku Payment Gateway integrates with your WooCommerce store and lets you "
+"accept those payments through our payment gateway."
+msgstr ""
+"Payment Gateway Duitku terintegrasi dengan toko WooCommerce agar Anda bisa "
+"menerima pembayaran dengan mudah lewat gateway kami."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:19
+msgid "Edit"
+msgstr "Edit"
+
+#: includes/Admin/Assets.php:259
+msgid "Edit an image"
+msgstr "Edit gambar"
+
+#: includes/Admin/Assets.php:253
+msgid "Edit description"
+msgstr "Edit deskripsi"
+
+#: includes/Hooks.php:341
+msgid "Edit Home Page"
+msgstr "Edit Beranda"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:12
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:14
+msgid "Edit Page"
+msgstr "Edit halaman"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/index.js:139
+#: gutenberg/edit-pages-panel/src/index.js:145
+msgid "Edit Pages"
+msgstr "Edit halaman"
+
+#: includes/Admin/Assets.php:251
+msgid "Edit post"
+msgstr "Edit postingan"
+
+#: includes/Admin/Assets.php:214
+msgid "Edit post description"
+msgstr "Edit deskripsi postingan"
+
+#: includes/Admin/Assets.php:240 includes/Admin/Assets.php:370
+#: includes/Hooks.php:308
+msgid "Edit site"
+msgstr "Edit situs"
+
+#: includes/Admin/Assets.php:216
+msgid "Edit site title"
+msgstr "Edit judul situs"
+
+#: includes/Admin/Assets.php:496
+#, fuzzy
+msgid "Edit website"
+msgstr "Edit situs web"
+
+#: includes/Admin/Onboarding/Onboarding.php:356
+msgid "Enhance your website with plugins"
+msgstr "Kembangkan website Anda dengan plugin"
+
+#: includes/Admin/Assets.php:228
+msgid ""
+"Enter your store details so we can help you set up your online store faster."
+msgstr ""
+"Masukkan detail toko agar kami dapat menyiapkan toko online Anda lebih cepat."
+
+#: includes/Admin/Onboarding/PluginManager.php:82
+#| msgid ""
+#| "Epeken All Kurir Plugin is a wordpress plugin for woocommerce to enable "
+#| "shipping methods featuring many shipping companies in Indonesia for "
+#| "Indonesia e-commerce."
+msgid ""
+"Epeken All Kurir Plugin is a WordPress plugin for woocommerce to enable "
+"shipping methods featuring many shipping companies in Indonesia for "
+"Indonesia e-commerce."
+msgstr ""
+"Plugin Epeken All Kurir adalah plugin WordPress untuk Woocommerce yang "
+"memudahkan toko online Anda menawarkan berbagai pilihan pengiriman dari "
+"banyak ekspedisi di Indonesia."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:46
+msgid "Error:"
+msgstr "Error:"
+
+#: includes/Admin/Assets.php:458
+#, fuzzy
+msgid "Evening. Good time to check in on your site."
+msgstr "Selamat malam. Waktu yang tepat untuk mengecek situs Anda."
+
+#: includes/Admin/Onboarding/Onboarding.php:426
+#| msgid ""
+#| "Every website needs a domain that makes it easy to access and remember. "
+#| "Get ours in just a few clicks."
+msgid ""
+"Every website needs a domain that makes it easy to access and remember. Get "
+"yours in just a few clicks."
+msgstr ""
+"Setiap website membutuhkan domain yang mudah ditemukan dan diingat. Temukan "
+"domain Anda dalam beberapa klik."
+
+#: includes/Admin/Assets.php:178
+msgid ""
+"Expand your audience with the help of Omnisend. Create email campaigns that "
+"drive sales."
+msgstr ""
+"Jangkau lebih banyak audiens dengan bantuan Omnisend. Buat email campaign "
+"untuk meningkatkan penjualan."
+
+#: includes/Admin/Assets.php:502
+#, fuzzy
+msgid "Expiration date"
+msgstr "Tanggal kedaluwarsa"
+
+#: includes/Admin/Assets.php:375
+msgid "Expired"
+msgstr "Berakhir"
+
+#: includes/Admin/Assets.php:374
+msgid "Expires on"
+msgstr "Berakhir pada"
+
+#: includes/Admin/Onboarding/PluginManager.php:45
+msgid "Extends WooCommerce with a RedSys gateway."
+msgstr "Kembangkan WooCommerce dengan gateway RedSys."
+
+#: includes/Rest/StepRoutes.php:379
+msgid "Failed to download theme."
+msgstr "Gagal mendownload tema."
+
+#: includes/Rest/StepRoutes.php:395
+msgid "Failed to install theme."
+msgstr "Gagal menginstal tema."
+
+#: includes/Admin/Assets.php:381 includes/Admin/Assets.php:565
+#, fuzzy
+msgid "File limit almost reached"
+msgstr "Batas ukuran file hampir tercapai"
+
+#: includes/Admin/Assets.php:382 includes/Admin/Assets.php:567
+#, fuzzy
+msgid "File limit reached"
+msgstr "Batas ukuran file telah tercapai"
+
+#: includes/Admin/Assets.php:511
+#, fuzzy
+msgid "Files"
+msgstr "Berkas"
+
+#: includes/Admin/Assets.php:352
+msgid "Find the answers you need in our Knowledge Base"
+msgstr "Temukan jawaban yang Anda butuhkan di Knowledge Base kami"
+
+#: includes/Admin/Assets.php:255
+msgid "Find the Media page"
+msgstr "Temukan halaman Media"
+
+#: includes/Admin/Assets.php:316
+msgid "Finish"
+msgstr "Selesaikan"
+
+#: includes/Admin/Assets.php:541
+#, fuzzy
+msgid "Finish registering your domain"
+msgstr "Selesaikan proses pendaftaran domain Anda"
+
+#: includes/Admin/Assets.php:395
+msgid "Finish registration"
+msgstr "Selesaikan registrasi"
+
+#: includes/Admin/Elementor/Assets.php:47
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/StoreSetupButton.js:26
+msgid "Finish Setup"
+msgstr "Selesaikan Setup"
+
+#: includes/Admin/Assets.php:297
+msgid "Flat rate"
+msgstr "Tarif tetap"
+
+#: includes/Admin/Assets.php:367
+msgid "Follow these steps to complete your setup"
+msgstr "Ikuti langkah-langkah berikut untuk menyelesaikan setup"
+
+#: includes/Admin/Assets.php:295
+msgid "Free shipping"
+msgstr "Gratis ongkir"
+
+#: includes/Admin/Assets.php:296
+msgid "Free shipping is a great way to increase conversions."
+msgstr "Gratis ongkir bisa menjadi cara efektif untuk meningkatkan konversi."
+
+#: includes/Admin/Assets.php:305
+msgid "Free shipping requires"
+msgstr "Gratis ongkir membutuhkan"
+
+#: includes/Admin/Menu.php:115 includes/Admin/Menu.php:116
+msgid "Full Screen Onboarding"
+msgstr "Onboarding Full Screen"
+
+#: includes/Admin/Assets.php:272
+msgid "Generate content"
+msgstr "Buat konten"
+
+#: includes/Admin/Assets.php:274 includes/Admin/Onboarding/WelcomeCards.php:37
+#| msgid "Create content with AI"
+msgid "Generate content with AI"
+msgstr "Buat konten dengan AI"
+
+#: includes/Admin/Assets.php:483
+#, fuzzy
+msgid "Generate sales report"
+msgstr "Membuat laporan penjualan"
+
+#: includes/Admin/Assets.php:484
+#, fuzzy
+msgid "Generate WooCommerce sales report for my store"
+msgstr "Membuat laporan penjualan WooCommerce untuk toko saya"
+
+#: includes/Admin/Assets.php:339
+msgid "Get a domain"
+msgstr "Dapatkan domain"
+
+#: includes/Admin/Assets.php:481
+#, fuzzy
+msgid "Get a list of orders"
+msgstr "Dapatkan daftar pesanan"
+
+#: includes/Admin/Assets.php:159
+msgid "Get deal"
+msgstr "Ambil promo"
+
+#: includes/Admin/Hooks.php:390
+msgid "Get Discount"
+msgstr "Klaim Diskon"
+
+#: includes/Admin/Onboarding/Onboarding.php:692
+msgid "Get found on Google"
+msgstr "Mudah ditemukan di Google"
+
+#: includes/Admin/Assets.php:275
+msgid ""
+"Get images, text, and SEO keywords created for you instantly – try <strong>"
+"AI Content Creator</strong>."
+msgstr ""
+"Coba <strong>AI Content Creator</strong> dan dapatkan gambar, teks, dan "
+"keyword SEO khusus untuk Anda dengan cepat."
+
+#: includes/Admin/Onboarding/WelcomeCards.php:39
+msgid "Get images, text, and SEO keywords created for you instantly."
+msgstr "Dapatkan gambar, teks, dan keyword SEO khusus untuk Anda dengan cepat."
+
+#: includes/Admin/Assets.php:365
+msgid "Get in touch with our live specialists"
+msgstr "Hubungi tim spesialis kami secara langsung"
+
+#: includes/Admin/Onboarding/Onboarding.php:596
+msgid ""
+"Get ready to sell online. Add your first product, then set up payments and "
+"shipping."
+msgstr ""
+"Mulai jualan online. Tambahkan produk pertama Anda, lalu atur pembayaran dan "
+"pengiriman."
+
+#: includes/Admin/Onboarding/Onboarding.php:491
+msgid ""
+"Get ready to sell online. Add your first product, then set up shipping and "
+"payments."
+msgstr ""
+"Mulai jualan online. Tambahkan produk pertama Anda, lalu atur pengiriman dan "
+"pembayaran."
+
+#: includes/Admin/Onboarding/Onboarding.php:493
+#: includes/Admin/Onboarding/Onboarding.php:545
+#| msgid "Get Started"
+msgid "Get started"
+msgstr "Coba sekarang"
+
+#: includes/Admin/Assets.php:225
+msgid "Get started!"
+msgstr "Coba sekarang!"
+
+#: includes/Admin/Assets.php:463
+#, fuzzy
+msgid "Get WordPress site information"
+msgstr "Dapatkan informasi situs WordPress"
+
+#: includes/Admin/Assets.php:187
+msgid "Getting your features ready"
+msgstr "Menyiapkan fitur Anda"
+
+#: includes/Admin/Assets.php:249
+msgid "Go to Posts"
+msgstr "Buka Postingan"
+
+#: includes/Admin/Assets.php:221 includes/Admin/Assets.php:261
+msgid "Go to the Customize page"
+msgstr "Buka halaman Sesuaikan"
+
+#: includes/Admin/Assets.php:335
+msgid ""
+"Google Site Kit is an essential plugin that makes sure that potential "
+"visitors can find your site on Google."
+msgstr ""
+"Google Site Kit adalah plugin penting yang memastikan calon pengunjung dapat "
+"menemukan situs Anda di Google."
+
+#: includes/Admin/Assets.php:248
+msgid "Got it!"
+msgstr "Oke!"
+
+#: includes/Admin/Assets.php:353
+msgid "Help Center"
+msgstr "Bantuan Pelanggan"
+
+#: includes/Admin/Assets.php:430
+msgid "Hey,"
+msgstr "Hai,"
+
+#: includes/Admin/Assets.php:246
+msgid "Hide completed"
+msgstr "Sembunyikan yang sudah selesai"
+
+#: includes/Admin/Assets.php:452
+#, fuzzy
+msgid "Hide completed and skipped steps"
+msgstr "Sembunyikan langkah yang sudah diselesaikan dan dilewati"
+
+#: includes/Admin/Assets.php:239
+msgid "Hide list"
+msgstr "Sembunyikan daftar"
+
+#: includes/Admin/Assets.php:448
+#, fuzzy
+msgid "Home"
+msgstr "Beranda"
+
+#: includes/Admin/Onboarding/PluginManager.php:64
+msgid ""
+"Hosted services for WooCommerce: automated tax calculation, shipping label "
+"printing, and smoother payment setup."
+msgstr ""
+"Layanan hosting WooCommerce: hitung pajak otomatis, cetak pengiriman, dan "
+"setup pembayaran yang lebih lancar."
+
+#: includes/Admin/Assets.php:372
+msgid "Hosting"
+msgstr "Hosting"
+
+#: includes/Admin/Assets.php:373 includes/Admin/Assets.php:499
+msgid "Hosting plan"
+msgstr "Paket hosting"
+
+#. Author of the plugin
+#: hostinger-easy-onboarding.php
+msgid "Hostinger"
+msgstr "Hostinger"
+
+#: includes/Admin/Assets.php:356 includes/Admin/Assets.php:359
+msgid "Hostinger Academy"
+msgstr "Hostinger Academy"
+
+#: includes/Rest/StepRoutes.php:271
+msgid "Hostinger AI theme is not currently active."
+msgstr "Tema AI Hostinger tidak aktif."
+
+#: includes/Admin/Menu.php:74
+#, fuzzy
+msgid "Hostinger dashboard - Billing"
+msgstr "Dasbor Hostinger - Penagihan"
+
+#: includes/Admin/Menu.php:56
+#, fuzzy
+msgid "Hostinger dashboard - Home"
+msgstr "Dasbor Hostinger - Beranda"
+
+#: includes/Admin/Menu.php:65
+#, fuzzy
+msgid "Hostinger dashboard - Websites"
+msgstr "Dasbor Hostinger - Situs Web"
+
+#. Plugin Name of the plugin
+#: hostinger-easy-onboarding.php includes/Admin/Assets.php:357
+#: includes/Admin/Menu.php:132 includes/Admin/Menu.php:133
+#, fuzzy
+msgid "Hostinger Hub"
+msgstr "Hostinger Hub"
+
+#. Description of the plugin
+#: hostinger-easy-onboarding.php
+#, fuzzy
+msgid ""
+"Hostinger Hub WordPress plugin. Formerly known as Hostinger Easy Onboarding."
+msgstr ""
+"Plugin WordPress Hostinger Hub. Sebelumnya dikenal sebagai Hostinger Easy "
+"Onboarding."
+
+#: includes/Admin/Assets.php:252
+msgid ""
+"Hover over the chosen post to see the options menu. Click on the Edit button "
+"to open the post editor."
+msgstr ""
+"Arahkan kursor ke postingan yang diinginkan untuk melihat menu opsi. Klik "
+"tombol Edit untuk membuka editor postingan."
+
+#: includes/Admin/Assets.php:348
+msgid "How to Back Up a WordPress Site"
+msgstr "Cara Backup Situs WordPress"
+
+#: includes/Admin/Assets.php:340
+msgid "How to Build an EFFECTIVE Landing Page with WordPress (2024)"
+msgstr "Cara Membuat Landing Page yang EFEKTIF dengan WordPress (2024)"
+
+#: includes/Admin/Assets.php:344
+msgid "How to Create a WordPress Contact Us Page"
+msgstr "Cara Membuat Halaman Hubungi Kami di WordPress"
+
+#: includes/Admin/Assets.php:143
+msgid "How to Create a WordPress Website in 10 Minutes Using Hostinger"
+msgstr "Cara Membuat Website WordPress dalam 10 Menit di Hostinger"
+
+#: includes/Admin/Assets.php:346
+msgid "How to Create Your Coming Soon Page in WordPress (2024)"
+msgstr "Cara Membuat Halaman Segera Hadir di WordPress (2024)"
+
+#: includes/Admin/Assets.php:349
+msgid "How to Import Images Into WordPress Website"
+msgstr "Cara Impor Gambar ke Situs WordPress"
+
+#: includes/Admin/Assets.php:342 includes/Admin/Assets.php:371
+msgid "How to Make a Website (2024): Simple, Quick, & Easy Tutorial"
+msgstr "Cara Membuat Website (2024): Tutorial Praktis, Cepat & Mudah"
+
+#: includes/Admin/Assets.php:203
+msgid "How to Point Domain Name to Web Hosting"
+msgstr "Cara Mengarahkan Nama Domain ke Web Hosting"
+
+#: includes/Admin/Assets.php:350
+msgid "How to Set Up WordPress SMTP"
+msgstr "Cara Setup SMTP WordPress"
+
+#: includes/Admin/Surveys.php:31
+msgid ""
+"How would you rate your experience setting up a WooCommerce site on our "
+"hosting?"
+msgstr ""
+"Seberapa puaskah Anda dengan proses setup situs WooCommerce di hosting kami?"
+
+#: includes/Admin/Surveys.php:38
+#, fuzzy
+#| msgid ""
+#| "How would you rate your experience using our AI content generation tools "
+#| "in onboarding? (Scale 1-10)"
+msgid ""
+"How would you rate your experience using our AI content generation tools in "
+"onboarding?"
+msgstr ""
+"Seberapa puaskah Anda menggunakan tool AI untuk buat konten selama proses "
+"setup? (Skala 1-10)"
+
+#. Plugin URI of the plugin
+#: hostinger-easy-onboarding.php
+msgid "https://hostinger.com"
+msgstr "https://hostinger.com"
+
+#. Author URI of the plugin
+#: hostinger-easy-onboarding.php
+msgid "https://www.hostinger.com"
+msgstr "https://www.hostinger.com"
+
+#: includes/Admin/Menu.php:33 includes/Admin/Menu.php:91
+#: includes/Admin/Menu.php:92
+#, fuzzy
+msgid "Hub"
+msgstr "Hub"
+
+#: includes/Admin/Assets.php:345
+msgid "I Bought a Domain, Now What?"
+msgstr "Saya Sudah Membeli Domain, Apa Langkah Selanjutnya?"
+
+#: includes/Admin/Assets.php:260
+msgid ""
+"If you wish to edit the image, click on the chosen image and click the Edit "
+"Image button. You can now crop, rotate, flip or scale the selected image."
+msgstr ""
+"Untuk mengubah gambar, klik gambar dan klik tombol Edit Gambar. Anda bisa "
+"memotong, memutar, membalik, atau mengatur ukuran gambar."
+
+#: includes/Admin/Assets.php:419
+msgid "in terms of functionality."
+msgstr "dari segi fungsionalitas."
+
+#: includes/Admin/Assets.php:213 includes/Admin/Assets.php:262
+msgid ""
+"In the left sidebar, click Appearance to expand the menu. In the Appearance "
+"section, click Customize. The Customize page will open."
+msgstr ""
+"Di sidebar kiri, klik Tampilan untuk melihat menu lainnya. Di menu Tampilan, "
+"klik Sesuaikan. Halaman editor akan terbuka."
+
+#: includes/Admin/Assets.php:264
+msgid "In the left sidebar, click Site Identity and edit your site title."
+msgstr "Di sidebar kiri, klik Identitas Situs dan ubah judul situs Anda."
+
+#: includes/Admin/Assets.php:223
+msgid ""
+"In the left sidebar, click Site Identity, then click on the Select Site Icon "
+"button. Here, you can upload your brand logo."
+msgstr ""
+"Di sidebar kiri, klik Identitas Situs, lalu klik tombol Pilih Situs untuk "
+"upload logo brand Anda."
+
+#: includes/Admin/Assets.php:256
+msgid ""
+"In the left sidebar, find the Media button. Click on the Library button to "
+"see all the images you have uploaded to your website."
+msgstr ""
+"Di sidebar kiri, klik tombol Media. Klik tombol Galeri untuk melihat semua "
+"gambar yang sudah Anda upload ke website."
+
+#: includes/Admin/Assets.php:279
+#| msgid ""
+#| "In the left sidebar, find the Pages menu and click on Add New button. You "
+#| "will see the WordPress page editor. Each paragraph, image, or video in "
+#| "the WordPress editor is presented as a “block” of content."
+msgid ""
+"In the left sidebar, find the Pages menu and click on Add New button. You "
+"will see the WordPress page editor. Each paragraph, image, or video in the "
+"WordPress editor is presented as a \"block\" of content."
+msgstr ""
+"Di sidebar kiri, klik menu Halaman dan klik Tambah Halaman Baru untuk "
+"membuka editor WordPress. Setiap paragraf, gambar, atau video tersedia "
+"sebagai “blok” konten."
+
+#: includes/Admin/Assets.php:250
+msgid ""
+"In the left sidebar, find the Posts button. Click on the All Posts button "
+"and find the post for which you want to change the description."
+msgstr ""
+"Di sidebar kiri, klik tombol Postingan. Klik tombol Semua Postingan dan klik "
+"postingan yang ingin diubah deskripsinya."
+
+#: includes/Admin/Assets.php:195
+msgid ""
+"Increase your sites visibility by enabling its discoverability in the Google "
+"search engine."
+msgstr ""
+"Meningkatkan visibilitas situs dengan menampilkannya di hasil penelusuran "
+"Google."
+
+#: includes/Admin/Assets.php:446
+#, fuzzy
+msgid "Install"
+msgstr "Pasang"
+
+#: includes/Admin/Assets.php:439
+#, fuzzy
+msgid "Install Hostinger Agent"
+msgstr "Pasang Hostinger Agent"
+
+#: includes/Admin/Assets.php:432
+msgid "Install me, so I can help you:"
+msgstr "Selesaikan instalasi agar saya bisa bantu Anda:"
+
+#: includes/Admin/Assets.php:162
+msgid "Install plugin"
+msgstr "Instal plugin"
+
+#: includes/Admin/Onboarding/Onboarding.php:360
+msgid "Install plugins"
+msgstr "Instal plugin"
+
+#: includes/Admin/Onboarding/Onboarding.php:358
+msgid ""
+"Install recommended plugins to add powerful features to your WordPress site."
+msgstr ""
+"Instal plugin yang direkomendasikan untuk menambahkan fitur-fitur canggih ke "
+"situs WordPress Anda."
+
+#: includes/Admin/Assets.php:144
+msgid "Installation failed"
+msgstr "Instalasi gagal"
+
+#: includes/Admin/Assets.php:241 includes/Admin/Assets.php:273
+msgid "Installed"
+msgstr "Terinstal"
+
+#: includes/Admin/Assets.php:206
+msgid "Invite a Friend, Earn Up to $100"
+msgstr "Ajak Teman, Dapat Komisi $100"
+
+#: includes/Admin/Assets.php:307
+msgid "Is shipping cost taxable?"
+msgstr "Apakah ongkir dikenai pajak?"
+
+#: includes/Admin/Onboarding/PluginManager.php:42
+msgid ""
+"It enables a WooCommerce site to accept payments through UPI apps like BHIM, "
+"Google Pay, Paytm, PhonePe or any Banking UPI app. Avoid payment gateway "
+"charges."
+msgstr ""
+"Dengan fitur ini, situs WooCommerce Anda dapat menerima pembayaran dari "
+"aplikasi UPI seperti BHIM, Google Pay, Paytm, PhonePe, atau aplikasi UPI "
+"Perbankan tanpa tambahan biaya transaksi."
+
+#: includes/Admin/Assets.php:431
+#, fuzzy
+msgid "I’m Hostinger Agent – your AI WordPress assistant"
+msgstr "Saya adalah Hostinger Agent – asisten WordPress berbasis AI Anda"
+
+#: includes/Admin/Hooks.php:568
+msgid "Just a few more steps to launch your online store"
+msgstr "Tinggal beberapa langkah lagi untuk mengaktifkan toko online Anda"
+
+#: includes/Admin/Assets.php:351
+msgid "Knowledge Base"
+msgstr "Knowledge Base"
+
+#: includes/Admin/Assets.php:361
+#, fuzzy
+msgid "Knowledge base"
+msgstr "Basis Pengetahuan"
+
+#: includes/Admin/Assets.php:388
+msgid "Learn more"
+msgstr "Selengkapnya"
+
+#: includes/Admin/Assets.php:355
+msgid "Learn WordPress"
+msgstr "Tutorial WordPress"
+
+#: includes/Admin/Assets.php:412
+msgid "Let AI build a website that fit your business needs."
+msgstr "Pakai AI untuk buat website sesuai kebutuhan bisnis Anda."
+
+#: includes/Admin/Onboarding/Onboarding.php:515
+msgid ""
+"Let AI explore, understand, and interact with your site. All content updates "
+"are auto-tracked so AI tools stay in sync with your site’s latest version."
+msgstr ""
+"Izinkan AI mengakses dan memahami website Anda. Setiap update konten akan "
+"otomatis terlacak agar semua tool AI selalu sinkron dengan versi terbaru "
+"website."
+
+#: includes/Admin/Onboarding/Onboarding.php:470
+#, fuzzy
+msgid ""
+"Link your Amazon or Mercado Livre affiliate account in just a few clicks, "
+"start promoting products, and earn rewards."
+msgstr ""
+"Tautkan akun afiliasi Amazon atau Mercado Livre Anda hanya dengan beberapa "
+"klik, mulailah mempromosikan produk, dan dapatkan hadiah."
+
+#: includes/Admin/Assets.php:465
+#, fuzzy
+msgid "List users with their roles"
+msgstr "Tampilkan daftar pengguna beserta peran mereka"
+
+#: includes/Admin/Assets.php:347
+msgid "LiteSpeed Cache: How to Get 100% WordPress Optimization"
+msgstr "LiteSpeed Cache: Tool Optimasi Efektif untuk Performa Website"
+
+#: includes/Admin/Assets.php:495
+#, fuzzy
+msgid "Live"
+msgstr "Langsung"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:27
+msgid "Loading..."
+msgstr "Memuat..."
+
+#: includes/Admin/Assets.php:396
+msgid "Loading…"
+msgstr "Memuat.."
+
+#: includes/Admin/Assets.php:299
+msgid "Local pickup"
+msgstr "Ambil langsung di lokasi"
+
+#: includes/Admin/Onboarding/Onboarding.php:694
+msgid ""
+"Make sure that your website shows up when visitors are looking for your "
+"business on Google."
+msgstr ""
+"Pastikan website Anda muncul saat pengunjung mencari bisnis Anda di Google."
+
+#: includes/Admin/Onboarding/Onboarding.php:513
+msgid "Make your site discoverable by AI"
+msgstr "Pastikan website Anda mudah ditemukan AI"
+
+#: includes/Admin/Assets.php:378 includes/Admin/Onboarding/Onboarding.php:706
+msgid "Manage"
+msgstr "Kelola"
+
+#: includes/Admin/Assets.php:507
+#, fuzzy
+msgid "Manage plan"
+msgstr "Kelola paket"
+
+#: includes/Admin/Assets.php:508
+#, fuzzy
+msgid "Manage resources"
+msgstr "Mengelola sumber daya"
+
+#: includes/Admin/Assets.php:176 includes/Admin/Assets.php:302
+#: includes/Admin/Onboarding/Onboarding.php:614
+msgid "Manage shipping"
+msgstr "Kelola pengiriman"
+
+#: includes/Admin/Assets.php:436
+msgid "Manage users and permissions"
+msgstr "Kelola pengguna dan izin akses"
+
+#: includes/Admin/Assets.php:175
+msgid "Market your business"
+msgstr "Promosikan bisnis Anda"
+
+#: includes/Admin/Assets.php:434
+#, fuzzy
+msgid "Meet Hostinger Agent, the AI WordPress assistant"
+msgstr "Perkenalkan Hostinger Agent, asisten WordPress berbasis AI"
+
+#: includes/Admin/Onboarding/PluginManager.php:58
+msgid ""
+"Midtrans-WooCommerce is official plugin from Midtrans. Midtrans is an online "
+"payment gateway."
+msgstr ""
+"Plugin Midtrans-WooCommerce resmi dari Midtrans berfungsi sebagai payment "
+"gateway online."
+
+#: includes/Admin/Assets.php:308
+msgid "Minimum spend for free shipping"
+msgstr "Minimum belanja untuk gratis ongkir"
+
+#: includes/Admin/Assets.php:408
+msgid "More info"
+msgstr "Info selengkapnya"
+
+#: includes/Admin/Assets.php:456
+#, fuzzy
+msgid "Morning. Good time to check in on your site."
+msgstr "Selamat pagi. Saat yang tepat untuk mengecek situs Anda."
+
+#: includes/Admin/Assets.php:306
+msgid "Most popular"
+msgstr "Paling populer"
+
+#: includes/Admin/Assets.php:199
+msgid "Nameserver"
+msgstr "Nameserver"
+
+#: includes/Rest/StepRoutes.php:303
+msgid "No default theme available to switch to."
+msgstr "Belum ada tema default yang bisa dipilih."
+
+#: includes/Admin/Assets.php:525
+#, fuzzy
+msgid "No domain yet"
+msgstr "Belum ada domain"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:33
+msgid "No pages found."
+msgstr "Halaman tidak ditemukan."
+
+#: includes/Helper.php:321
+msgid "No PHP files found in plugin directory"
+msgstr "File PHP tidak ditemukan di direktori plugin"
+
+#: includes/Admin/Assets.php:424
+msgid "No plugin image"
+msgstr "Tidak ada gambar plugin"
+
+#: includes/Admin/Assets.php:422
+msgid "No plugins found"
+msgstr "Plugin tidak ditemukan"
+
+#: includes/Admin/Assets.php:309
+msgid "No requirement"
+msgstr "Tidak ada persyaratan"
+
+#: includes/Admin/Assets.php:387
+msgid "Not connected"
+msgstr "Belum dihubungkan"
+
+#: includes/Admin/Assets.php:158 includes/Admin/Assets.php:164
+msgid "Not interested"
+msgstr "Tidak tertarik"
+
+#: includes/Admin/Onboarding/Onboarding.php:208
+#: includes/Admin/Onboarding/Onboarding.php:366
+#: includes/Admin/Onboarding/Onboarding.php:396
+#: includes/Admin/Onboarding/Onboarding.php:528
+#: includes/Admin/Onboarding/Onboarding.php:630
+#: includes/Admin/Onboarding/Onboarding.php:674
+#: includes/Admin/Onboarding/Onboarding.php:709
+msgid "Not needed"
+msgstr "Tidak perlu"
+
+#: includes/Admin/Onboarding/Onboarding.php:581
+msgid "Not now"
+msgstr "Lain kali"
+
+#: includes/Admin/Assets.php:390
+msgid "Not purchased"
+msgstr "Belum dibeli"
+
+#: includes/Admin/Assets.php:400
+msgid "Not registered"
+msgstr "Belum didaftarkan"
+
+#: includes/Admin/Assets.php:421
+msgid "Nothing found"
+msgstr "Hasil tidak ditemukan"
+
+#: includes/Admin/Assets.php:242
+#| msgid "Now <strong>finish setting up</strong> the plugins you’ve installed."
+msgid "Now <strong>finish setting up</strong> the plugins you've installed."
+msgstr "<strong>Selesaikan setup</strong> untuk plugin yang sudah diinstal."
+
+#: includes/Admin/Assets.php:236
+msgid "Onboarding"
+msgstr "Onboarding"
+
+#: includes/Admin/Assets.php:172 includes/Admin/Onboarding/Onboarding.php:287
+msgid "Online store setup"
+msgstr "Setup toko online"
+
+#: includes/Admin/Assets.php:362
+msgid ""
+"Opt-in to receive tips, discounts, and recommendations from the WooCommerce "
+"team directly in your inbox."
+msgstr ""
+"Setujui untuk menerima tips, diskon, dan rekomendasi dari tim WooCommerce "
+"langsung dari email Anda."
+
+#: includes/Admin/Assets.php:323
+msgid "Or use payment plugins"
+msgstr "Atau gunakan plugin pembayaran"
+
+#: includes/Admin/Assets.php:324
+msgid "Or use shipping plugins"
+msgstr "Atau gunakan plugin pengiriman"
+
+#: includes/Admin/Assets.php:290
+msgid "Other"
+msgstr "Lainnya"
+
+#: includes/Admin/Assets.php:497
+#, fuzzy
+msgid "Overview"
+msgstr "Gambaran Umum"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:41
+msgid "Page title:"
+msgstr "Judul halaman:"
+
+#: includes/Admin/Assets.php:282
+msgid "Payment plugins"
+msgstr "Plugin pembayaran"
+
+#: includes/Admin/Assets.php:286
+msgid "Payment settings"
+msgstr "Pengaturan pembayaran"
+
+#: includes/Admin/Onboarding/PluginManager.php:27
+msgid ""
+"PayPal's latest complete payments processing solution. Accept PayPal, Pay "
+"Later, credit/debit cards, alternative digital wallets local payment types "
+"and bank accounts."
+msgstr ""
+"Solusi pembayaran lengkap terbaru Paypal. Terima pembayaran PayPal, Pay "
+"Later, kartu kredit/debit, pembayaran digital wallet lokal alternatif dan "
+"transfer bank."
+
+#: includes/Admin/Assets.php:405
+msgid "Pending email verification"
+msgstr "Menunggu verifikasi email"
+
+#: includes/Admin/Assets.php:406
+msgid "Pending phone verification"
+msgstr "Menunggu verifikasi nomor telepon"
+
+#: includes/Admin/Assets.php:487
+#, fuzzy
+msgid "PHP version"
+msgstr "Versi PHP"
+
+#: includes/Admin/Assets.php:315
+msgid "Pickup cost"
+msgstr "Biaya pengambilan barang"
+
+#: includes/Admin/Assets.php:509
+#, fuzzy
+msgid "Plan"
+msgstr "Rencana"
+
+#: includes/Admin/Assets.php:506
+#, fuzzy
+msgid "Plan essentials"
+msgstr "Hal-hal penting dalam perencanaan"
+
+#: includes/Admin/Assets.php:204
+msgid "Play on YouTube"
+msgstr "Tonton di Youtube"
+
+#: includes/Admin/Assets.php:157
+msgid "Plugin activation failed"
+msgstr "Aktivasi plugin gagal"
+
+#: includes/Helper.php:316
+msgid "Plugin directory not found"
+msgstr "Direktori plugin tidak ditemukan"
+
+#: includes/Admin/Assets.php:153
+msgid "Plugin has been succesfully installed and activated"
+msgstr "Plugin berhasil diinstal dan diaktifkan"
+
+#: includes/Admin/Assets.php:155
+msgid "Plugin installation failed"
+msgstr "Instalasi plugin gagal"
+
+#: includes/Helper.php:331
+msgid "Plugin main file not found"
+msgstr "File utama plugin tidak ditemukan"
+
+#: includes/Admin/Assets.php:426
+msgid "plugin selected"
+msgstr "plugin dipilih"
+
+#: includes/Admin/Assets.php:152
+msgid "Plugin sucessfully activated"
+msgstr "Plugin berhasil diaktifkan"
+
+#: includes/Admin/Assets.php:150
+msgid "Plugin sucessfully installed"
+msgstr "Plugin berhasil diinstal"
+
+#: includes/Admin/Assets.php:490
+#, fuzzy
+msgid "Plugins"
+msgstr "Plugin"
+
+#: includes/Admin/Assets.php:443
+#, fuzzy
+msgid "Plugins add new features and functionality to your WordPress site."
+msgstr "Plugin menambahkan fitur dan fungsi baru ke situs WordPress Anda."
+
+#: includes/Admin/Assets.php:427
+msgid "plugins selected"
+msgstr "plugin dipilih"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PreviewPageButton.js:37
+msgid "Preview"
+msgstr "Pratinjau"
+
+#: includes/Admin/Assets.php:369
+msgid "Preview site"
+msgstr "Lihat situs"
+
+#: includes/Admin/Assets.php:173
+msgid "Preview website"
+msgstr "Pratinjau situs"
+
+#: includes/Admin/Onboarding/Onboarding.php:462
+msgid "Promote products on your site"
+msgstr "Promosikan produk di website Anda"
+
+#: includes/Admin/Assets.php:330
+msgid "Publish the page"
+msgstr "Onlinekan halaman"
+
+#: includes/Admin/Assets.php:289
+msgid "Recommended for you"
+msgstr "Rekomendasi untuk Anda"
+
+#: includes/Admin/Assets.php:414
+msgid "Recommended plugins"
+msgstr "Rekomendasi plugin"
+
+#: includes/Admin/Assets.php:391
+msgid "Registered at another provider"
+msgstr "Terdaftar di provider lain"
+
+#: includes/Admin/Assets.php:394
+msgid "Registering"
+msgstr "Memproses registrasi"
+
+#: includes/Admin/Assets.php:539
+#, fuzzy
+msgid "Registering your domain"
+msgstr "Mendaftarkan domain Anda"
+
+#: includes/Admin/Assets.php:503
+#, fuzzy
+msgid "Registration"
+msgstr "Pendaftaran"
+
+#: includes/Admin/Assets.php:393
+msgid "Registration didn't work"
+msgstr "Registrasi gagal"
+
+#: includes/Admin/Assets.php:441
+msgid "Remind me later"
+msgstr "Ingatkan saya nanti"
+
+#: includes/Admin/Assets.php:377
+msgid "Renew"
+msgstr "Perpanjang"
+
+#: includes/Admin/Assets.php:505
+#, fuzzy
+msgid "Resources"
+msgstr "Sumber Daya"
+
+#: includes/Admin/Assets.php:401
+msgid "Restore"
+msgstr "Pulihkan"
+
+#: includes/Admin/Assets.php:464
+#, fuzzy
+msgid "Retrieve detailed information about my WordPress site"
+msgstr "Mendapatkan informasi terperinci mengenai situs WordPress saya"
+
+#: includes/Admin/Assets.php:489
+#, fuzzy
+msgid "Review"
+msgstr "Ulasan"
+
+#: includes/Admin/Assets.php:535
+#, fuzzy
+msgid "Reviewing your domain"
+msgstr "Memverifikasi domain Anda"
+
+#: includes/Admin/Assets.php:276 includes/Admin/Onboarding/WelcomeCards.php:27
+msgid "Run an Amazon Affiliate site"
+msgstr "Jalankan situs Amazon Affiliate"
+
+#: includes/Admin/Assets.php:177
+msgid "Run email marketing campaigns"
+msgstr "Jalankan email marketing campaign"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:62
+msgid "Save"
+msgstr "Simpan"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:59
+msgid "Saving"
+msgstr "Menyimpan"
+
+#: includes/Admin/Assets.php:471
+#, fuzzy
+msgid "Search blog posts"
+msgstr "Cari postingan blog"
+
+#: includes/Admin/Assets.php:425
+msgid "Search for a plugin"
+msgstr "Cari plugin"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/SearchBar.js:7
+#: gutenberg/edit-pages-panel/src/components/SearchBar.js:8
+msgid "Search pages"
+msgstr "Cari halaman"
+
+#: includes/Admin/Assets.php:472
+#, fuzzy
+msgid "Search posts on my WordPress website"
+msgstr "Cari posting di situs WordPress saya"
+
+#: includes/Admin/Assets.php:482
+#, fuzzy
+msgid "Search WooCommerce orders for my store"
+msgstr "Cari pesanan WooCommerce untuk toko saya"
+
+#: includes/Admin/Assets.php:466
+#, fuzzy
+msgid "Search WordPress users on my website"
+msgstr "Cari pengguna WordPress di situs web saya"
+
+#: includes/Admin/Onboarding/PluginManager.php:36
+msgid ""
+"Securely accept payments, synchronize sales, and seamlessly manage inventory "
+"and product data between WooCommerce and Square POS."
+msgstr ""
+"Terima pembayaran, sinkronkan penjualan, serta kelola stok dan data produk "
+"di WooCommerce dan Square POS dengan mudah dan aman."
+
+#: includes/Admin/Assets.php:451
+#, fuzzy
+msgid "See all steps"
+msgstr "Lihat semua langkah"
+
+#: includes/Admin/Assets.php:485
+#, fuzzy
+msgid "See details"
+msgstr "Lihat detailnya"
+
+#: includes/Admin/Assets.php:416
+msgid "Select all"
+msgstr "Pilih semua"
+
+#: includes/Admin/Assets.php:420
+msgid "Select one for best experience"
+msgstr "Pilih salah satu untuk hasil terbaik"
+
+#: includes/Admin/Assets.php:417
+msgid "Selected plugins conflict with each other"
+msgstr "Beberapa plugin yang dipilih tidak kompatibel"
+
+#: includes/Admin/Onboarding/Onboarding.php:567
+msgid ""
+"Sell products, services and digital downloads. Set up and customize each "
+"item to fit your business needs."
+msgstr ""
+"Jual produk, layanan, dan digital download. Setup dan sesuaikan setiap item "
+"agar sesuai dengan kebutuhan bisnis Anda."
+
+#: includes/Admin/Assets.php:193
+msgid ""
+"Sell products, services, and digital downloads. Set up and customize each "
+"item to fit your business needs."
+msgstr ""
+"Jual produk, layanan, dan digital download. Setup dan sesuaikan setiap item "
+"agar sesuai dengan kebutuhan bisnis Anda."
+
+#: includes/Admin/Onboarding/Onboarding.php:704
+#, fuzzy
+msgid "Set up"
+msgstr "Pengaturan"
+
+#: includes/Admin/Onboarding/WelcomeCards.php:17
+#| msgid "Set up your online store"
+msgid "Set up an online store"
+msgstr "Setup toko online"
+
+#: includes/Admin/Onboarding/Onboarding.php:699
+msgid "Set up Google Site Kit"
+msgstr "Setup Google Site Kit"
+
+#: includes/Admin/Assets.php:190 includes/Admin/Onboarding/Onboarding.php:598
+msgid "Set up payment method"
+msgstr "Setup metode pembayaran"
+
+#: includes/Admin/Assets.php:287 includes/Admin/Onboarding/Onboarding.php:594
+msgid "Set up payments"
+msgstr "Setup pembayaran"
+
+#: includes/Admin/Onboarding/Onboarding.php:645
+msgid "Set up professional email to build trust with your customers."
+msgstr "Siapkan email profesional untuk bangun kepercayaan pelanggan Anda."
+
+#: includes/Admin/Assets.php:332
+msgid "Set up shipping"
+msgstr "Setup pengiriman"
+
+#: includes/Admin/Onboarding/Onboarding.php:618
+msgid "Set up shipping method"
+msgstr "Setup metode pengiriman"
+
+#: includes/Admin/Assets.php:331
+msgid "Set up Site Kit"
+msgstr "Setup Site Kit"
+
+#: includes/Admin/Onboarding/Onboarding.php:489
+msgid "Set up your online store"
+msgstr "Setup toko online Anda"
+
+#: includes/Admin/Assets.php:321
+msgid "Set up your site"
+msgstr "Setup situs"
+
+#: includes/Admin/Assets.php:449
+#, fuzzy
+msgid "Set up your website"
+msgstr "Buat situs web Anda"
+
+#: includes/Admin/Assets.php:148
+msgid "Setting up..."
+msgstr "Menyiapkan..."
+
+#: includes/Admin/Onboarding/WelcomeCards.php:19
+#| msgid ""
+#| "Install <strong>WooCommerce</strong>, add products or services, and start "
+#| "selling today."
+msgid ""
+"Setup <strong>WooCommerce</strong>, add products or services, and start "
+"selling today."
+msgstr ""
+"Instal <strong>WooCommerce</strong>, tambahkan produk atau layanan, dan "
+"mulai berjualan."
+
+#: includes/Admin/Assets.php:194
+msgid "Setup Google Site Kit"
+msgstr "Setup Google Site Kit"
+
+#: includes/Admin/Assets.php:189 includes/Admin/Assets.php:227
+#| msgid "Set up my online store"
+msgid "Setup my online store"
+msgstr "Setup toko online"
+
+#: includes/Admin/Assets.php:233
+msgid "Setup website"
+msgstr "Setup website"
+
+#: includes/Admin/Assets.php:205
+msgid ""
+"Share your referral link with friends and family and <strong>receive 20% "
+"commission</strong> for every successful referral."
+msgstr ""
+"Bagikan link referral ke teman dan keluarga Anda dan dapatkan <b>komisi "
+"20%</b> untuk setiap referral yang berhasil."
+
+#: includes/Admin/Assets.php:179
+msgid "Ship products with ease"
+msgstr "Kirim produk dengan mudah"
+
+#: includes/Admin/Assets.php:314
+msgid "Shipping cost"
+msgstr "Ongkir"
+
+#: includes/Admin/Assets.php:320
+msgid "Shipping method saved successfully!"
+msgstr "Metode pengiriman berhasil disimpan."
+
+#: includes/Admin/Assets.php:180
+msgid "Shipping methods"
+msgstr "Metode pengiriman"
+
+#: includes/Admin/Assets.php:304
+msgid "Shipping option"
+msgstr "Opsi pengiriman"
+
+#: includes/Admin/Assets.php:283
+msgid "Shipping plugins"
+msgstr "Plugin pengiriman"
+
+#: includes/Admin/Assets.php:301
+msgid "Shipping settings"
+msgstr "Pengaturan pengiriman"
+
+#: includes/Rest/WooRoutes.php:45
+msgid "Shop locale is empty, please setup store first"
+msgstr "Lokasi toko kosong, silakan setup toko terlebih dahulu"
+
+#: includes/Admin/Assets.php:237
+msgid "Show list"
+msgstr "Tampilkan daftar"
+
+#: includes/Admin/Onboarding/PluginManager.php:51
+msgid ""
+"Simpaisa is providing Easy To Integrate Jazzcash & Easypaisa Digital Payment "
+"Services."
+msgstr ""
+"Simpaisa hadir dengan layanan pembayaran digital JazzCash & Easypaisa yang "
+"mudah diintegrasikan."
+
+#: includes/Admin/Assets.php:226
+msgid "Skip"
+msgstr "Lewati"
+
+#: includes/Admin/Assets.php:429
+#, fuzzy
+msgid "Skipped"
+msgstr "Dilewati"
+
+#: includes/Admin/Assets.php:409
+msgid "Something went wrong"
+msgstr "Terjadi error"
+
+#: includes/Rest/StepRoutes.php:210
+msgid "Sorry, there are activation errors."
+msgstr "Maaf, aktivasi gagal."
+
+#: includes/Rest/StepRoutes.php:96 includes/Rest/StepRoutes.php:185
+#: includes/Rest/StepRoutes.php:196 includes/Rest/StepRoutes.php:247
+#: includes/Rest/StepRoutes.php:334 includes/Rest/StepRoutes.php:350
+#: includes/Rest/WooRoutes.php:51 includes/Rest/WooRoutes.php:94
+msgid "Sorry, there are validation errors."
+msgstr "Maaf, validasi gagal."
+
+#: includes/Admin/Menu.php:151
+#, fuzzy
+msgid "Sorry, you are not allowed to access this page."
+msgstr "Maaf, Anda tidak diizinkan mengakses halaman ini."
+
+#: includes/Admin/Assets.php:284
+#| msgid "Started creating your site"
+msgid "Start creating your site"
+msgstr "Mulai buat situs Anda"
+
+#: includes/Admin/Assets.php:196
+msgid "Start earning"
+msgstr "Bagikan link"
+
+#: includes/Admin/Onboarding/Onboarding.php:466
+msgid "Start promoting"
+msgstr "Mulai promosi"
+
+#: includes/Admin/Onboarding/Onboarding.php:464
+msgid ""
+"Start promoting affiliate products and earn rewards. It’s quick and easy to "
+"get started."
+msgstr "Mulai raih komisi dengan promosikan produk affiliate. Cepat dan mudah."
+
+#: includes/Rest/StepRoutes.php:116
+msgid "Step category and/or step does not exist."
+msgstr "Kategori langkah dan/atau langkah tidak tersedia."
+
+#: includes/Admin/Assets.php:450
+#, fuzzy
+msgid "steps completed"
+msgstr "langkah yang telah diselesaikan"
+
+#: includes/Admin/Assets.php:510
+#, fuzzy
+msgid "Storage"
+msgstr "Penyimpanan"
+
+#: includes/Admin/Assets.php:561
+#, fuzzy
+msgid "Storage is almost full"
+msgstr "Ruang penyimpanan hampir penuh"
+
+#: includes/Admin/Assets.php:563
+#, fuzzy
+msgid "Storage limit reached"
+msgstr "Batas penyimpanan telah tercapai"
+
+#: includes/WooCommerce/SetupHandler.php:53
+msgid "Store location locale not found"
+msgstr "Lokasi toko tidak ditemukan"
+
+#: includes/Admin/Assets.php:437
+msgid "Summarize your store or site performance"
+msgstr "Lihat ringkasan performa toko atau website Anda"
+
+#: includes/Admin/Assets.php:386
+msgid "Suspended"
+msgstr "Ditangguhkan"
+
+#: includes/Admin/Onboarding/PluginManager.php:24
+msgid "Take credit card payments on your store using Stripe."
+msgstr "Terima pembayaran kartu kredit dengan Stripe."
+
+#: includes/Admin/Assets.php:224
+msgid "Take me there"
+msgstr "Buka"
+
+#: includes/Admin/Assets.php:292
+msgid "Take payments in cash upon delivery."
+msgstr "Terima pembayaran tunai saat barang diterima."
+
+#: includes/Admin/Assets.php:294
+msgid "Take payments via bank transfer."
+msgstr "Terima pembayaran melalui transfer bank."
+
+#: includes/Admin/Assets.php:363
+msgid "Tell us a bit about your business"
+msgstr "Deskripsikan secara singkat tentang bisnis Anda"
+
+#: includes/Admin/Assets.php:389
+msgid "Temporary"
+msgstr "Sementara"
+
+#: includes/Admin/Assets.php:523
+#, fuzzy
+msgid "Temporary domain expired"
+msgstr "Domain sementara telah kedaluwarsa"
+
+#: includes/Admin/Assets.php:169
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Amazing Friday</span> sale!"
+msgstr "Diskon <span style=\"color: #8C85FF\">Black Friday terbesar</span>!"
+
+#: includes/Admin/Assets.php:167
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Black Friday</span> sale!"
+msgstr "Diskon <span style=\"color: #8C85FF\">Black Friday</span> terbesar!"
+
+#: includes/Admin/Assets.php:170
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Blessed Friday</span> sale!"
+msgstr "Diskon <span style=\"color: #8C85FF\">Black Friday</span> terbesar!"
+
+#: includes/Admin/Assets.php:166
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Cyber Monday</span> sale!"
+msgstr "Diskon <span style=\"color: #8C85FF\">Cyber Monday</span> terbesar!"
+
+#: includes/Admin/Assets.php:171
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">End of the year</span> sale!"
+msgstr "Diskon <span style=\"color: #8C85FF\">akhir tahun</span> terbesar!"
+
+#: includes/Admin/Assets.php:168
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">White Friday</span> sale!"
+msgstr "Diskon <span style=\"color: #8C85FF\">Black Friday</span> terbesar!"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:81
+#, fuzzy, php-format
+#| msgid ""
+#| "The Hostinger Easy Onboarding plugin requires minimum PHP version of <b>"
+#| "%s</b>. "
+msgid "The Hostinger Hub plugin requires minimum PHP version of <b>%s</b>. "
+msgstr ""
+"Plugin Hostinger Easy Onboarding membutuhkan versi PHP minimum <b>%s</b>."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:49
+msgid "The page was deleted!"
+msgstr "Halaman telah dihapus."
+
+#: includes/Admin/Onboarding/PluginManager.php:54
+msgid "The plugin allows you to accept digital payments from Satispay users."
+msgstr "Plugin untuk menerima pembayaran digital dari pengguna Satispay."
+
+#: includes/Admin/Assets.php:530
+#, fuzzy
+msgid ""
+"The renewal window has passed, but you can still recover your domain for a "
+"limited time for an extra fee. Restore it now before it’s released to the "
+"public."
+msgstr ""
+"Jangka waktu perpanjangan telah berakhir, tetapi Anda masih dapat memulihkan "
+"domain Anda dalam waktu terbatas dengan biaya tambahan. Segera pulihkan "
+"domain Anda sekarang sebelum domain tersebut dilepas ke publik."
+
+#: includes/Admin/Assets.php:524
+#, fuzzy
+msgid ""
+"The temporary address for your website has expired and is no longer working. "
+"Connect your own domain to make your site reachable again."
+msgstr ""
+"Alamat sementara untuk situs web Anda telah kedaluwarsa dan tidak lagi "
+"berfungsi. Hubungkan domain Anda sendiri agar situs Anda dapat diakses "
+"kembali."
+
+#: includes/Admin/Onboarding/PluginManager.php:76
+msgid ""
+"The USPS Simple plugin calculates rates for domestic shipping dynamically "
+"using USPS API during checkout."
+msgstr ""
+"Plugin USPS Simple menghitung tarif untuk pengiriman domestik secara dinamis "
+"menggunakan API USPS saat pembayaran."
+
+#: includes/Admin/Assets.php:156
+msgid "Theme activation failed"
+msgstr "Aktivasi tema gagal"
+
+#: includes/Admin/Assets.php:145
+msgid "Theme has been succesfully activated"
+msgstr "Tema berhasil diaktifkan"
+
+#: includes/Admin/Assets.php:146
+msgid "Theme has been succesfully installed"
+msgstr "Tema berhasil diinstal"
+
+#: includes/Admin/Assets.php:147
+msgid "Theme has been succesfully installed and activated"
+msgstr "Tema berhasil diinstal dan diaktifkan"
+
+#: includes/Admin/Assets.php:154
+msgid "Theme installation failed"
+msgstr "Instalasi tema gagal"
+
+#: includes/Admin/Assets.php:151
+msgid "Theme sucessfully activated"
+msgstr "Tema berhasil diaktifkan"
+
+#: includes/Admin/Assets.php:149
+msgid "Theme sucessfully installed"
+msgstr "Tema berhasil diinstal"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:62
+msgid "There was an error."
+msgstr "Terjadi error."
+
+#: includes/Admin/Onboarding/PluginManager.php:57
+msgid ""
+"This enables you to accept various payments via Xendit with just a few "
+"clicks."
+msgstr "Solusi untuk menerima pembayaran melalui Xendit dengan praktis."
+
+#: includes/Admin/Onboarding/PluginManager.php:73
+msgid ""
+"This extension gives you the possibility to use the Colissimo shipping "
+"methods in WooCommerce"
+msgstr ""
+"Ekstensi ini memungkinkan Anda menggunakan metode pengiriman Colissimo di "
+"WooCommerce"
+
+#: includes/Admin/Assets.php:368
+msgid "This field is required"
+msgstr "Kolom ini wajib diisi"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:41
+msgid "Title"
+msgstr "Judul"
+
+#: includes/Admin/Assets.php:258
+msgid ""
+"To upload a new image, click on Add New button on the Media Library page and "
+"select files."
+msgstr ""
+"Untuk upload gambar, klik tombol Tambah File Media Baru di Media dan pilih "
+"file yang Anda inginkan."
+
+#: includes/Admin/Assets.php:403
+msgid "Transfer"
+msgstr "Transfer"
+
+#: includes/Admin/Assets.php:404
+msgid "Try again"
+msgstr "Coba lagi"
+
+#: includes/Admin/Assets.php:423
+msgid "Try another search term."
+msgstr "Coba istilah pencarian lain."
+
+#: includes/Admin/Assets.php:181
+msgid "Try Omnisend"
+msgstr "Coba Omnisend"
+
+#: includes/Admin/Onboarding/Onboarding.php:517
+msgid "Turn on"
+msgstr "Aktifkan"
+
+#: includes/Admin/Assets.php:160
+msgid "Turn site visitors into loyal customers"
+msgstr "Ubah pengunjung jadi pelanggan setia"
+
+#: includes/Admin/Onboarding/Onboarding.php:380
+msgid "Turn site visitors into subscribers"
+msgstr "Ubah pengunjung jadi subscriber"
+
+#: includes/Admin/Assets.php:238
+msgid "Tutorials"
+msgstr "Tutorial"
+
+#: includes/Admin/Assets.php:455
+#, fuzzy
+msgid "Type what you’re looking for or ask a question"
+msgstr "Ketik apa yang Anda cari atau ajukan pertanyaan"
+
+#: includes/Errors.php:31
+msgid "Unknown error code."
+msgstr "Kode error tidak dikenal."
+
+#: includes/Admin/Assets.php:493
+#, fuzzy
+msgid "Up to date"
+msgstr "Terbaru"
+
+#: includes/Admin/Assets.php:491
+#, fuzzy
+msgid "update"
+msgstr "pembaruan"
+
+#: includes/Admin/Assets.php:476
+#, fuzzy
+msgid "Update a post category on my WordPress website"
+msgstr "Memperbarui kategori posting di situs WordPress saya"
+
+#: includes/Admin/Assets.php:474
+#, fuzzy
+msgid "Update a post tag on my WordPress website"
+msgstr "Memperbarui tag pada sebuah postingan di situs WordPress saya"
+
+#: includes/Admin/Assets.php:462
+#, fuzzy
+msgid "Update an existing page on my WordPress website"
+msgstr "Memperbarui halaman yang sudah ada di situs WordPress saya"
+
+#: includes/Admin/Assets.php:470
+#, fuzzy
+msgid "Update an existing post on my WordPress site"
+msgstr "Memperbarui postingan yang sudah ada di situs WordPress saya"
+
+#: includes/Admin/Assets.php:469
+#, fuzzy
+msgid "Update blog post"
+msgstr "Perbarui postingan blog"
+
+#: includes/Admin/Assets.php:475
+#, fuzzy
+msgid "Update post category"
+msgstr "Perbarui kategori postingan"
+
+#: includes/Admin/Assets.php:473
+#, fuzzy
+msgid "Update post tag"
+msgstr "Perbarui tag postingan"
+
+#: includes/Admin/Assets.php:461
+#, fuzzy
+msgid "Update WordPress page"
+msgstr "Perbarui halaman WordPress"
+
+#: includes/Admin/Assets.php:492
+#, fuzzy
+msgid "updates"
+msgstr "pembaruan"
+
+#: includes/Admin/Assets.php:215 includes/Admin/Assets.php:257
+msgid "Upload an image"
+msgstr "Upload gambar"
+
+#: includes/Admin/Assets.php:208 includes/Admin/Assets.php:222
+msgid "Upload your logo"
+msgstr "Upload logo Anda"
+
+#: includes/Admin/Onboarding/Onboarding.php:186
+msgid ""
+"Use AI to build your website in minutes — just answer a few questions and "
+"we'll generate a site tailored to your needs."
+msgstr ""
+"Gunakan AI untuk buat website dalam hitungan menit. Cukup jawab beberapa "
+"pertanyaan dan AI akan membuatkan website sesuai kebutuhan Anda."
+
+#: includes/Admin/Hooks.php:386
+msgid ""
+"Use the special discount code <b>ONLYHOSTINGER30</b> to get 30% off on "
+"Omnisend for 6 months when you upgrade."
+msgstr ""
+"Klaim kode diskon spesial <b>ONLYHOSTINGER30</b> untuk diskon upgrade 30% di "
+"Omnisend selama 6 bulan."
+
+#: includes/Admin/Assets.php:521
+#, fuzzy
+msgid "Using a temporary domain"
+msgstr "Menggunakan domain sementara"
+
+#: includes/Admin/Assets.php:407
+msgid "Verify phone"
+msgstr "Verifikasi nomor telepon"
+
+#: includes/Admin/Assets.php:547
+#, fuzzy
+msgid "Verify your email address"
+msgstr "Verifikasi alamat email Anda"
+
+#: includes/Admin/Assets.php:549
+#, fuzzy
+msgid "Verify your phone number"
+msgstr "Verifikasi nomor telepon Anda"
+
+#: includes/Admin/Assets.php:358
+#, fuzzy
+msgid "Version"
+msgstr "Versi"
+
+#: includes/Admin/Hooks.php:584
+msgid "View checklist"
+msgstr "Lihat checklist"
+
+#: includes/Admin/Assets.php:245
+msgid "View completed"
+msgstr "Lihat yang sudah selesai"
+
+#: includes/Admin/Assets.php:318
+msgid "View less"
+msgstr "Lihat lebih sedikit"
+
+#: includes/Admin/Onboarding/Onboarding.php:498
+msgid "View list"
+msgstr "Lihat daftar"
+
+#: includes/Admin/Assets.php:317
+msgid "View more"
+msgstr "Lihat lebih banyak"
+
+#: includes/Admin/Assets.php:243
+msgid "View plugins"
+msgstr "Lihat plugin"
+
+#: includes/Admin/Assets.php:444
+#, fuzzy
+msgid "Visit site"
+msgstr "Kunjungi situs ini"
+
+#: includes/Admin/Assets.php:198
+msgid "Wait for domain propagation"
+msgstr "Tunggu propagasi domain"
+
+#: includes/Errors.php:20
+msgid ""
+"We apologize for the inconvenience. The AI content generation process "
+"encountered a server error. Please try again later, and if the issue "
+"persists, kindly contact our support team for assistance."
+msgstr ""
+"Terjadi kesalahan server saat AI memproses konten Anda. Kami mohon maaf atas "
+"ketidaknyamanan ini. Silakan coba lagi nanti atau hubungi tim support kami "
+"untuk mendapatkan bantuan."
+
+#: includes/Admin/Assets.php:552
+#, fuzzy
+msgid ""
+"We couldn’t determine the current status of your domain. Refresh the page, "
+"or contact support if this keeps happening."
+msgstr ""
+"Kami tidak dapat menentukan status domain Anda saat ini. Silakan segarkan "
+"halaman ini, atau hubungi bagian dukungan jika masalah ini terus terjadi."
+
+#: includes/Admin/Assets.php:538
+#, fuzzy
+msgid ""
+"We couldn’t register your domain. Please try again, and contact support if "
+"the problem continues."
+msgstr ""
+"Kami tidak dapat mendaftarkan domain Anda. Silakan coba lagi, dan hubungi "
+"bagian dukungan jika masalah ini masih berlanjut."
+
+#: includes/Admin/Assets.php:364 includes/Admin/Onboarding/Onboarding.php:543
+msgid "We'll use this information to help you set up your store faster."
+msgstr "Kami akan menggunakan informasi ini untuk setup toko Anda lebih cepat."
+
+#: includes/Admin/Onboarding/Onboarding.php:250
+msgid "Website setup"
+msgstr "Setup situs"
+
+#: includes/Admin/Assets.php:210
+msgid "Website URL"
+msgstr "URL website"
+
+#: includes/Admin/Assets.php:454
+#, fuzzy
+msgid "Welcome back"
+msgstr "Selamat datang kembali"
+
+#: includes/Admin/Assets.php:366
+msgid "Welcome to WordPress!"
+msgstr "Selamat datang di WordPress!"
+
+#: includes/Admin/Assets.php:536
+#, fuzzy
+msgid ""
+"We’re checking the details of your domain registration. This is usually "
+"quick, and we’ll let you know once it’s done."
+msgstr ""
+"Kami sedang memeriksa detail pendaftaran domain Anda. Proses ini biasanya "
+"tidak memakan waktu lama, dan kami akan memberi tahu Anda begitu prosesnya "
+"selesai."
+
+#: includes/Admin/Assets.php:544
+#, fuzzy
+msgid "We’re loading your domain details. This will only take a moment."
+msgstr ""
+"Kami sedang memuat detail domain Anda. Ini hanya akan memakan waktu sebentar."
+
+#: includes/Admin/Assets.php:540
+#, fuzzy
+msgid ""
+"We’re registering your domain now. This usually takes a few minutes, so no "
+"action is needed right now."
+msgstr ""
+"Kami sedang mendaftarkan domain Anda saat ini. Proses ini biasanya memakan "
+"waktu beberapa menit, jadi Anda tidak perlu melakukan apa pun untuk saat ini."
+
+#: includes/Admin/Assets.php:185
+msgid "What type of products or services will you sell?"
+msgstr "Jenis produk atau layanan apa yang ingin dijual?"
+
+#: includes/Admin/Assets.php:184
+msgid "Where is your store located?"
+msgstr "Di mana lokasi toko Anda?"
+
+#: includes/Admin/Assets.php:354
+msgid "WordPress tutorials"
+msgstr "Tutorial WordPress"
+
+#: includes/Admin/Assets.php:486
+#, fuzzy
+msgid "WordPress version"
+msgstr "Versi WordPress"
+
+#: includes/Admin/Assets.php:360
+#, fuzzy
+msgid "WP tutorials"
+msgstr "Tutorial WordPress"
+
+#: includes/Admin/Assets.php:334
+msgid "Yes, skip step"
+msgstr "Ya, lewati"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:85
+#, php-format
+msgid "You are running <b>%s</b> PHP version."
+msgstr "Anda menggunakan versi PHP <b>%s</b>."
+
+#: includes/Admin/Assets.php:322
+msgid ""
+"You can also set up a shipping method without installing additional plugins."
+msgstr ""
+"Anda juga dapat mengatur metode pengiriman tanpa menginstal plugin tambahan."
+
+#: includes/Admin/Assets.php:201
+#| msgid ""
+#| "You can connect domain to Hostinger by changing the nameservers. "
+#| "Different domain providers are have unique procedures for changing "
+#| "nameservers. Here are Hostinger's nameservers:"
+msgid ""
+"You can connect a domain to Hostinger by changing the nameservers. Different "
+"domain providers are have unique procedures for changing nameservers. Here "
+"are Hostinger's nameservers:"
+msgstr ""
+"Anda dapat menghubungkan domain ke Hostinger dengan mengubah nameserver. "
+"Setiap provider domain memiliki prosedur khusus untuk mengubah nameserver. "
+"Berikut nameserver Hostinger:"
+
+#: includes/Admin/Assets.php:254
+msgid ""
+"You can see the whole post in the editor. Find the description part and "
+"change it to your preferences."
+msgstr ""
+"Anda dapat melihat semua postingan di editor. Klik bagian deskripsi dan edit "
+"sesuai kebutuhan Anda."
+
+#: includes/Admin/Assets.php:526
+#, fuzzy
+msgid ""
+"You haven’t added a domain to your website. Buy or connect one to give your "
+"site its own web address."
+msgstr ""
+"Anda belum menambahkan domain ke situs web Anda. Silakan beli atau hubungkan "
+"domain agar situs Anda memiliki alamat web sendiri."
+
+#: includes/Admin/Assets.php:212
+msgid ""
+"You need to purchase a domain for your website before the preview domain "
+"becomes inaccessible. Find a desired website name using a <a style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\" target=\"_blank\" "
+"href=\"https://hpanel.hostinger.com/domains/domain-checker\" >domain name "
+"searcher.</a >"
+msgstr ""
+"Anda perlu membeli domain untuk website Anda sebelum domain pratinjau tidak "
+"dapat diakses. Temukan nama website impian dengan  <a style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\" target=\"_blank\" "
+"href=\"https://hpanel.hostinger.com/domains/domain-checker\" >tool cek nama "
+"domain.</a>"
+
+#: includes/Admin/Assets.php:165
+#| msgid "You’ll love these great deals that were handpicked just for you."
+msgid "You'll love these great deals that were handpicked just for you."
+msgstr "Cek berbagai penawaran menarik khusus untuk Anda."
+
+#: includes/Admin/Assets.php:244
+#| msgid "You’re done setting up your online store!"
+msgid "You're done setting up your online store!"
+msgstr "Setup toko online sudah selesai!"
+
+#: includes/Admin/Assets.php:183
+msgid "Your business email"
+msgstr "Email bisnis Anda"
+
+#: includes/Admin/Assets.php:572
+#, fuzzy
+msgid ""
+"Your database has reached its size limit. Clean up unused data or upgrade "
+"your plan so your website can keep running smoothly."
+msgstr ""
+"Basis data Anda telah mencapai batas ukurannya. Hapus data yang tidak "
+"terpakai atau tingkatkan paket Anda agar situs web Anda dapat terus berjalan "
+"dengan lancar."
+
+#: includes/Admin/Assets.php:570
+#, fuzzy
+msgid ""
+"Your database is close to its size limit. Clean up unused data or upgrade "
+"your plan to avoid issues."
+msgstr ""
+"Basis data Anda hampir mencapai batas ukurannya. Bersihkan data yang tidak "
+"terpakai atau tingkatkan paket langganan Anda untuk menghindari masalah."
+
+#: includes/Admin/Assets.php:500
+#, fuzzy
+msgid "Your domain"
+msgstr "Domain Anda"
+
+#: includes/Admin/Assets.php:548
+#, fuzzy
+msgid ""
+"Your domain can’t go live until you confirm your email address. Check your "
+"inbox and click the verification link we sent you."
+msgstr ""
+"Domain Anda belum bisa aktif sebelum Anda mengonfirmasi alamat email Anda. "
+"Periksa kotak masuk Anda dan klik tautan verifikasi yang telah kami kirimkan "
+"kepada Anda."
+
+#: includes/Admin/Assets.php:550
+#, fuzzy
+msgid ""
+"Your domain can’t go live until you confirm your phone number. Follow the "
+"verification steps to finish setting it up."
+msgstr ""
+"Domain Anda tidak dapat diaktifkan sebelum Anda mengonfirmasi nomor telepon "
+"Anda. Ikuti langkah-langkah verifikasi untuk menyelesaikan pengaturannya."
+
+#: includes/Admin/Assets.php:546
+#, fuzzy
+msgid ""
+"Your domain expired and your website can no longer be reached at this "
+"address. Renew it to bring your site back online."
+msgstr ""
+"Domain Anda telah kedaluwarsa dan situs web Anda tidak dapat lagi diakses "
+"melalui alamat ini. Perpanjang domain tersebut agar situs Anda kembali "
+"online."
+
+#: includes/Admin/Assets.php:528
+#, fuzzy
+msgid ""
+"Your domain expired but can still be renewed at the normal price for a short "
+"time. Renew it now to keep your address and avoid losing it."
+msgstr ""
+"Domain Anda telah kedaluwarsa, tetapi masih dapat diperpanjang dengan harga "
+"normal untuk waktu yang singkat. Perpanjang sekarang agar alamat Anda tetap "
+"berlaku dan terhindar dari kehilangannya."
+
+#: includes/Admin/Assets.php:531
+#, fuzzy
+msgid "Your domain expires soon"
+msgstr "Domain Anda akan segera kedaluwarsa"
+
+#: includes/Admin/Assets.php:516
+#, fuzzy
+msgid ""
+"Your domain has been temporarily disabled, so your website can’t be reached. "
+"This usually happens when required details need to be confirmed. Contact "
+"support to get it reactivated."
+msgstr ""
+"Domain Anda telah dinonaktifkan untuk sementara, sehingga situs web Anda "
+"tidak dapat diakses. Hal ini biasanya terjadi ketika ada detail yang perlu "
+"dikonfirmasi. Silakan hubungi tim dukungan untuk mengaktifkannya kembali."
+
+#: includes/Admin/Assets.php:527 includes/Admin/Assets.php:545
+#, fuzzy
+msgid "Your domain has expired"
+msgstr "Domain Anda telah kedaluwarsa"
+
+#: includes/Admin/Assets.php:532
+#, fuzzy
+msgid ""
+"Your domain is about to expire. Renew it now to keep your website online and "
+"avoid any interruption."
+msgstr ""
+"Domain Anda akan segera kedaluwarsa. Perpanjang sekarang agar situs web Anda "
+"tetap online dan terhindar dari gangguan."
+
+#: includes/Admin/Assets.php:513
+#, fuzzy
+msgid "Your domain is active"
+msgstr "Domain Anda aktif"
+
+#: includes/Admin/Assets.php:518
+#, fuzzy
+msgid ""
+"Your domain is registered with another provider and isn’t pointing to your "
+"website yet. Update its nameservers or DNS records to connect it."
+msgstr ""
+"Domain Anda terdaftar di penyedia lain dan belum diarahkan ke situs web Anda."
+" Perbarui nameserver atau catatan DNS-nya untuk menghubungkannya."
+
+#: includes/Admin/Assets.php:534
+#, fuzzy
+msgid ""
+"Your domain is registered with another provider. Transfer it to Hostinger to "
+"manage your domain and website in one place."
+msgstr ""
+"Domain Anda terdaftar di penyedia lain. Pindahkan domain tersebut ke "
+"Hostinger agar Anda dapat mengelola domain dan situs web Anda di satu tempat."
+
+#: includes/Admin/Assets.php:514
+#, fuzzy
+msgid ""
+"Your domain is set up and pointing to your website. Visitors can reach your "
+"site at this address."
+msgstr ""
+"Domain Anda sudah disiapkan dan diarahkan ke situs web Anda. Pengunjung "
+"dapat mengakses situs Anda melalui alamat ini."
+
+#: includes/Admin/Assets.php:515
+#, fuzzy
+msgid "Your domain is suspended"
+msgstr "Domain Anda telah ditangguhkan"
+
+#: includes/Admin/Assets.php:520
+#, fuzzy
+msgid ""
+"Your domain isn’t pointing to this website yet. Finish connecting it so "
+"visitors can reach your site at this address."
+msgstr ""
+"Domain Anda belum diarahkan ke situs web ini. Selesaikan proses "
+"penghubungannya agar pengunjung dapat mengakses situs Anda melalui alamat "
+"ini."
+
+#: includes/Admin/Assets.php:529
+#, fuzzy
+msgid "Your domain needs to be restored"
+msgstr "Domain Anda perlu dipulihkan"
+
+#: includes/Admin/Assets.php:542
+#, fuzzy
+msgid ""
+"Your domain registration needs a few more details from you to be completed. "
+"Finish the remaining steps to activate it."
+msgstr ""
+"Pendaftaran domain Anda masih memerlukan beberapa informasi tambahan dari "
+"Anda agar dapat diselesaikan. Selesaikan langkah-langkah yang tersisa untuk "
+"mengaktifkannya."
+
+#: includes/Admin/Assets.php:560
+#, fuzzy
+msgid ""
+"Your hosting plan expired and your website may go offline. Renew it now to "
+"bring your site back online and keep it running."
+msgstr ""
+"Paket hosting Anda telah kedaluwarsa dan situs web Anda mungkin akan offline."
+" Perpanjang sekarang agar situs Anda kembali online dan tetap beroperasi."
+
+#: includes/Admin/Assets.php:555
+#, fuzzy
+msgid "Your hosting plan expires in a few days"
+msgstr "Paket hosting Anda akan kedaluwarsa dalam beberapa hari lagi"
+
+#: includes/Admin/Assets.php:556
+#, fuzzy
+msgid ""
+"Your hosting plan expires in just a few days. Renew it now so your website "
+"stays online without interruption."
+msgstr ""
+"Paket hosting Anda akan kedaluwarsa dalam beberapa hari lagi. Perpanjang "
+"sekarang agar situs web Anda tetap online tanpa gangguan."
+
+#: includes/Admin/Assets.php:553
+#, fuzzy
+msgid "Your hosting plan expires soon"
+msgstr "Paket hosting Anda akan segera kedaluwarsa"
+
+#: includes/Admin/Assets.php:557
+#, fuzzy
+msgid "Your hosting plan expires very soon"
+msgstr "Paket hosting Anda akan segera berakhir"
+
+#: includes/Admin/Assets.php:559
+#, fuzzy
+msgid "Your hosting plan has expired"
+msgstr "Paket hosting Anda telah kedaluwarsa"
+
+#: includes/Admin/Assets.php:558
+#, fuzzy
+msgid ""
+"Your hosting plan is about to expire and your website could go offline at "
+"any moment. Renew it now to keep your site running."
+msgstr ""
+"Paket hosting Anda akan segera kedaluwarsa dan situs web Anda bisa saja "
+"tidak dapat diakses kapan saja. Perpanjang sekarang agar situs Anda tetap "
+"aktif."
+
+#: includes/Admin/Assets.php:573
+#, fuzzy
+msgid "Your hosting plan is active"
+msgstr "Paket hosting Anda sudah aktif"
+
+#: includes/Admin/Assets.php:554
+#, fuzzy
+msgid ""
+"Your hosting plan is approaching its renewal date. Renew it now to keep your "
+"website online and avoid any interruption."
+msgstr ""
+"Paket hosting Anda akan segera mencapai tanggal perpanjangan. Perpanjang "
+"sekarang agar situs web Anda tetap online dan terhindar dari gangguan apa "
+"pun."
+
+#: includes/Admin/Assets.php:574
+#, fuzzy
+msgid "Your hosting plan is running normally. No action is needed right now."
+msgstr ""
+"Paket hosting Anda berjalan dengan normal. Saat ini tidak diperlukan "
+"tindakan apa pun."
+
+#: includes/Admin/Assets.php:188 includes/Admin/Assets.php:229
+msgid "Your progress"
+msgstr "Progres Anda"
+
+#: includes/Admin/Assets.php:182
+msgid "Your store name"
+msgstr "Nama toko Anda"
+
+#: includes/Admin/Assets.php:494
+#, fuzzy
+msgid "Your website"
+msgstr "Situs web Anda"
+
+#: includes/Admin/Assets.php:568
+#, fuzzy
+msgid ""
+"Your website has reached its file limit. Remove unused files or upgrade your "
+"plan so new files can be added."
+msgstr ""
+"Situs web Anda telah mencapai batas jumlah file. Hapus file yang tidak "
+"terpakai atau tingkatkan paket langganan Anda agar file baru dapat "
+"ditambahkan."
+
+#: includes/Admin/Assets.php:564
+#, fuzzy
+msgid ""
+"Your website has used all available storage. Free up space or upgrade your "
+"plan so new files can be saved."
+msgstr ""
+"Situs web Anda telah menggunakan seluruh ruang penyimpanan yang tersedia. "
+"Kosongkan ruang penyimpanan atau tingkatkan paket langganan Anda agar file "
+"baru dapat disimpan."
+
+#: includes/Admin/Assets.php:211
+msgid ""
+"Your website is already published and can be accessed using Hostinger free "
+"temporary subdomain right now. Here is the current URL of your website:"
+msgstr ""
+"Website Anda berhasil online dan dapat diakses menggunakan subdomain gratis "
+"sementara dari Hostinger. Berikut adalah URL website Anda saat ini:"
+
+#: includes/Admin/Assets.php:566
+#, fuzzy
+msgid ""
+"Your website is close to its file limit. Remove unused files or upgrade your "
+"plan to stay within the limit."
+msgstr ""
+"Situs web Anda hampir mencapai batas kapasitas file. Hapus file yang tidak "
+"terpakai atau tingkatkan paket langganan Anda agar tetap berada dalam batas "
+"tersebut."
+
+#: includes/Admin/Assets.php:562
+#, fuzzy
+msgid ""
+"Your website is close to its storage limit. Free up space or upgrade your "
+"plan to keep everything running smoothly."
+msgstr ""
+"Situs web Anda hampir mencapai batas penyimpanan. Kosongkan ruang "
+"penyimpanan atau tingkatkan paket Anda agar semuanya tetap berjalan lancar."
+
+#: includes/Admin/Assets.php:522
+#, fuzzy
+msgid ""
+"Your website is live on a temporary address for now. Connect your own domain "
+"to give your site a permanent web address."
+msgstr ""
+"Situs web Anda saat ini sudah aktif di alamat sementara. Hubungkan domain "
+"Anda sendiri agar situs Anda memiliki alamat web permanen."
+
+#: includes/Admin/Assets.php:209
+msgid "👋 Welcome to WordPress"
+msgstr "👋 Selamat datang di WordPress"

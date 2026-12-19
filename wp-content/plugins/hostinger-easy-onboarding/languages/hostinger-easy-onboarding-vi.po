@@ -1,0 +1,2927 @@
+# Copyright (C) 2024 Hostinger
+# This file is distributed under the GPL v3.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hostinger Easy Onboarding 2.0.25\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hostinger-easy-"
+"onboarding\n"
+"Last-Translator: \n"
+"Language-Team: Vietnamese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-08-19T08:23:05+00:00\n"
+"PO-Revision-Date: 2026-12-09 10:56+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: hostinger-easy-onboarding\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Loco-Version: 2.8.4; wp-7.0; php-8.2.30"
+
+#: includes/Admin/Assets.php:202
+msgid ""
+" Learn how to connect your domain to Hostinger by watching this tutorial on "
+"YouTube for a step-by-step guide:"
+msgstr ""
+"Tìm hiểu cách kết nối tên miền đến Hostinger bằng việc xem hướng dẫn làm "
+"từng bước này trên YouTube:"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:66
+msgid " Please refresh the page and try again."
+msgstr " Vui lòng làm mới trang và thử lại."
+
+#. translators: %s plugin slug
+#: includes/Rest/StepRoutes.php:200
+#, php-format
+msgid "%s is already active"
+msgstr "%s đã kích hoạt"
+
+#. translators: %s field name that is missing
+#: includes/Rest/StepRoutes.php:85 includes/Rest/StepRoutes.php:90
+#: includes/Rest/StepRoutes.php:172 includes/Rest/StepRoutes.php:241
+#: includes/Rest/WooRoutes.php:39 includes/WooCommerce/SetupHandler.php:34
+#: includes/WooCommerce/SetupHandler.php:44
+#, php-format
+msgid "%s missing or empty"
+msgstr "%s thiếu hoặc trống"
+
+#: includes/Admin/Assets.php:288
+msgid "(Credit/Debit card)"
+msgstr "(Thẻ Tín dụng/Ghi nợ)"
+
+#: includes/Admin/Assets.php:234
+msgid ""
+"<strong>Almost there!</strong> Just a few more steps to get your site ready "
+"for online success."
+msgstr ""
+"<strong>Gần xong rồi!</strong> Chỉ cần vài bước nữa để đưa trang web sẵn "
+"sàng để thành công trực tuyến."
+
+#: includes/Admin/Assets.php:326
+msgid ""
+"<strong>Use built-in payment methods</strong> - no extra plugins needed."
+msgstr ""
+"<strong>Sử dụng phương thức thanh toán có sẵn</strong> - không cần thêm "
+"plugin."
+
+#: includes/Admin/Assets.php:325
+msgid ""
+"<strong>Use built-in shipping methods</strong> - no extra plugins needed."
+msgstr ""
+"<strong>Sử dụng phương thức vận chuyển có sẵn</strong> - không cần thêm "
+"plugin."
+
+#: includes/Admin/Assets.php:310
+msgid "A minimum order amount"
+msgstr "Số lượng đơn hàng tối thiểu"
+
+#: includes/Admin/Assets.php:313
+msgid "A minimum order amount AND coupon"
+msgstr "Số lượng đơn hàng tối thiểu VÀ mã giảm giá"
+
+#: includes/Admin/Assets.php:312
+msgid "A minimum order amount OR coupon"
+msgstr "Số lượng đơn hàng tối thiểu HOẶC mã giảm giá"
+
+#: includes/Admin/Assets.php:311
+msgid "A valid free shipping coupon"
+msgstr "Một mã giảm giá vận chuyển miễn phí hợp lệ"
+
+#: includes/Admin/Onboarding/PluginManager.php:30
+msgid "Accept payments via credit card. Manage transactions within WordPress."
+msgstr ""
+"Chấp nhận thanh toán thông qua thẻ tín dụng. Quản lý giao dịch trong "
+"WordPress."
+
+#: includes/Admin/Assets.php:263
+msgid "Access site identity and edit title"
+msgstr "Truy cập định danh trang và chỉnh sửa tiêu đề"
+
+#: includes/Errors.php:14
+msgid "Action Failed. Try again or contact support. Apologies."
+msgstr "Hành động thất bại. Vui lòng thử lại hoặc liên hệ hỗ trợ. Rất xin lỗi."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:44
+msgid "Actions"
+msgstr "Các hành động"
+
+#: includes/Admin/Assets.php:278
+msgid "Activate"
+msgstr "Kích hoạt"
+
+#: includes/Admin/Assets.php:440
+#, fuzzy
+msgid "Activate Hostinger Agent"
+msgstr "Kích hoạt Hostinger Agent"
+
+#: includes/Admin/Assets.php:433
+#, fuzzy
+msgid "Activate me, so I can help you:"
+msgstr "Hãy kích hoạt tôi để tôi có thể giúp bạn:"
+
+#: includes/Admin/Assets.php:163
+msgid "Activate plugin"
+msgstr "Kích hoạt plugin"
+
+#: includes/Admin/Assets.php:376
+msgid "Active"
+msgstr "Hoạt động"
+
+#: includes/Admin/Assets.php:488
+#, fuzzy
+msgid "Active theme"
+msgstr "Chủ đề đang hoạt động"
+
+#: includes/Admin/Assets.php:267
+msgid "Add"
+msgstr "Thêm"
+
+#: includes/Admin/Onboarding/Onboarding.php:417
+msgid "Add a domain"
+msgstr "Thêm tên miền"
+
+#: includes/Admin/Assets.php:218 includes/Admin/Assets.php:265
+msgid "Add a new page"
+msgstr "Thêm trang mới"
+
+#: includes/Admin/Assets.php:460
+#, fuzzy
+msgid "Add a new page to my WordPress website"
+msgstr "Thêm một trang mới vào trang web WordPress của tôi"
+
+#: includes/Admin/Assets.php:468
+#, fuzzy
+msgid "Add a new post to my WordPress website"
+msgstr "Thêm một bài viết mới vào trang web WordPress của tôi"
+
+#: includes/Admin/Assets.php:477
+#, fuzzy
+msgid "Add a product"
+msgstr "Thêm sản phẩm"
+
+#: includes/Admin/Assets.php:479
+#, fuzzy
+msgid "Add a product category"
+msgstr "Thêm danh mục sản phẩm"
+
+#: includes/Admin/Assets.php:280
+msgid "Add a title"
+msgstr "Thêm tiêu đề"
+
+#: includes/Admin/Assets.php:438
+msgid "Add and manage WooCommerce products"
+msgstr "Thêm và quản lý sản phẩm WooCommerce"
+
+#: includes/Admin/Assets.php:467
+#, fuzzy
+msgid "Add blog post"
+msgstr "Thêm bài viết trên blog"
+
+#: includes/Admin/Assets.php:328
+msgid "Add content"
+msgstr "Thêm nội dung"
+
+#: includes/Admin/Onboarding/Onboarding.php:419
+msgid "Add domain"
+msgstr "Thêm tên miền"
+
+#: includes/Admin/Assets.php:266
+msgid "Add plugin"
+msgstr "Thêm plugin"
+
+#: includes/Admin/Assets.php:413
+msgid "Add plugins to your site"
+msgstr "Thêm plugin vào trang web của bạn"
+
+#: includes/Admin/Onboarding/Onboarding.php:569
+msgid "Add product"
+msgstr "Thêm sản phẩm"
+
+#: includes/Admin/Assets.php:319
+msgid "Add shipping method"
+msgstr "Thêm phương thức vận chuyển"
+
+#: includes/Admin/Onboarding/Onboarding.php:541
+msgid "Add store details"
+msgstr "Thêm thông tin cửa hàng"
+
+#: includes/Admin/Assets.php:327
+msgid ""
+"Add the title of the page, for example, About. Click the Add Title text to "
+"open the text box where you will add your title. The title of your page "
+"should be descriptive of the information the page will have."
+msgstr ""
+"Thêm tiêu đề trang, ví dụ: Về chúng tôi. Nhấp vào văn bản Thêm tiêu đề để mở "
+"hộp văn bản, nơi mà bạn sẽ thêm tiêu đề vào. Tiêu đề trang phải mô tả thông "
+"tin mà trang đó chứa."
+
+#: includes/Admin/Assets.php:459
+#, fuzzy
+msgid "Add WordPress page"
+msgstr "Thêm trang WordPress"
+
+#: includes/Admin/Assets.php:191
+msgid "Add your first product"
+msgstr "Thêm sản phẩm đầu tiên"
+
+#: includes/Admin/Assets.php:192 includes/Admin/Onboarding/Onboarding.php:565
+msgid "Add your first product or service"
+msgstr "Thêm sản phẩm hoặc dịch vụ đầu tiên"
+
+#: includes/Admin/Assets.php:268
+msgid "Added"
+msgstr "Đã thêm"
+
+#: includes/Admin/Assets.php:207
+msgid ""
+"Adding a logo is a great way to personalize a website or add branding "
+"information. You can use your existing logo or create a new one using the <a "
+"href=\"https://logo.hostinger.com/?ref=wordpress-onboarding\" style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\">AI Logo Maker.</a>"
+msgstr ""
+"Thêm logo là cách tốt nhất để cá nhân hóa trang web hoặc thêm thông tin "
+"thương hiệu. Bạn có thể sử dụng logo hiện có hoặc tạo mới bằng <a "
+"href=\"https://logo.hostinger.com/?ref=wordpress-onboarding\" style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\">Trình tạo logo AI.</a>"
+
+#: includes/Admin/Onboarding/PluginManager.php:70
+msgid "Adds Correios shipping methods to your WooCommerce store."
+msgstr "Thêm phương thức vận chuyển Correios vào cửa hàng WooCommerce của bạn."
+
+#: includes/Admin/Onboarding/PluginManager.php:48
+msgid ""
+"Adiciona PagSeguro como meio de pagamento (com desconto nas taxas oficiais)."
+msgstr ""
+"Thêm phương thức thanh toán PagSegure (có chiết khấu theo tỷ giá chính thức)."
+
+#: includes/Admin/Assets.php:457
+#, fuzzy
+msgid "Afternoon. Good time to check in on your site."
+msgstr ""
+"Chào buổi chiều. Đây là thời điểm thích hợp để ghé thăm trang web của bạn."
+
+#: includes/Admin/Assets.php:300
+msgid "Allow customers to pick up orders themselves."
+msgstr "Cho phép khách hàng tự lấy đơn hàng."
+
+#: includes/Admin/Onboarding/PluginManager.php:39
+msgid ""
+"Amazon Pay is embedded directly into your existing web site, and all the "
+"buyer interactions with Amazon Pay and Login with Amazon take place in "
+"embedded widgets so that the buyer never leaves your site. "
+msgstr ""
+"Amazon Pay được nhúng trực tiếp vào trang web hiện có và tất cả hành động "
+"của người mua với Amazon Pay và Đăng nhập với Amazon đều diễn ra trong các "
+"tiện ích được nhúng sẵn, cho nên người mua không cần phải rời khỏi trang của "
+"bạn."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:106
+msgid "An error occurred while deleting the page."
+msgstr "Đã xảy ra lỗi trong quá trình xóa trang."
+
+#: includes/Errors.php:17
+msgid "An unexpected error occurred. Please try again or contact support."
+msgstr "Đã xảy ra lỗi không mong muốn. Vui lòng thử lại hoặc liên hệ hỗ trợ."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:76
+msgid "An unexpected error occurred. Please try again."
+msgstr "Đã xảy ra lỗi không mong muốn. Vui lòng thử lại."
+
+#: includes/Admin/Assets.php:504
+#, fuzzy
+msgid "Another Hostinger account"
+msgstr "Một tài khoản Hostinger khác"
+
+#: includes/Admin/Onboarding/PluginManager.php:83
+msgid ""
+"Anteraja Plugin is a WordPress plugin for WooCommerce for integrate Anteraja"
+msgstr ""
+"Anteraja Plugin là một plugin WordPress cho WooCommerce để tích hợp Anteraja"
+
+#: includes/Admin/Assets.php:410
+msgid "Apply minimum order rule before discount"
+msgstr "Áp dụng quy tắc đơn hàng tối thiểu trước khi giảm giá"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:31
+msgid "Are you sure you want to delete this page?"
+msgstr "Bạn có chắc chắn muốn xóa trang này không?"
+
+#: includes/Admin/Assets.php:336
+msgid "Are you sure?"
+msgstr "Bạn chắc không?"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:81
+msgid "Attention:"
+msgstr "Chú ý:"
+
+#: includes/Admin/Assets.php:281
+msgid "Back"
+msgstr "Quay lại"
+
+#: includes/Admin/Hooks.php:577
+#, fuzzy
+msgid "Back to Hub"
+msgstr "Quay lại Trang chủ"
+
+#: includes/Admin/Assets.php:338
+msgid ""
+"Before publishing, you can preview your created page by clicking on the "
+"Preview button. If you are happy with the result, click the Publish button."
+msgstr ""
+"Trước khi xuất bản, bạn có thể xem trước trang mà bạn tạo bằng cách nhấp vào "
+"nút Xem trước. Nếu bạn hài lòng với nó, nhấp nút Xuất bản."
+
+#: includes/Admin/Assets.php:392
+msgid "Being reviewed"
+msgstr "Đang được xem xét"
+
+#: includes/Admin/Assets.php:399
+msgid "Buy domain"
+msgstr "Mua tên miền"
+
+#: includes/Admin/Assets.php:217 gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:70
+msgid "Cancel"
+msgstr "Hủy"
+
+#: includes/Admin/Assets.php:291
+msgid "Cash on delivery"
+msgstr "Trả tiền khi nhận hàng"
+
+#: includes/Admin/Assets.php:298
+msgid "Charge a fixed rate for shipping regardless of the order."
+msgstr "Áp dụng mức phí vận chuyển cố định cho mọi đơn hàng."
+
+#: includes/Admin/Assets.php:397
+msgid "Check guide"
+msgstr "Kiểm tra hướng dẫn"
+
+#: includes/Admin/Assets.php:543
+#, fuzzy
+msgid "Checking your domain"
+msgstr "Kiểm tra tên miền của bạn"
+
+#: includes/Rest/WelcomeRoutes.php:66
+msgid "Choice parameter missing or empty"
+msgstr "Tham số lựa chọn thiếu hoặc trồng"
+
+#: includes/Rest/WelcomeRoutes.php:94
+msgid "Choice parameter missing or invalid"
+msgstr "Tham số lựa chọn bị thiếu hoặc không hợp lệ"
+
+#: includes/Admin/Assets.php:186 includes/Admin/Onboarding/Onboarding.php:616
+msgid ""
+"Choose the ways you'd like to ship orders to customers. You can always add "
+"others later."
+msgstr ""
+"Chọn cách bạn vận chuyển đơn hàng đến khách hàng. Bạn có thể thêm những cách "
+"khác sau."
+
+#: includes/Admin/Onboarding/Onboarding.php:643
+#, fuzzy
+msgid "Claim a free business email"
+msgstr "Nhận ngay một địa chỉ email doanh nghiệp miễn phí"
+
+#: includes/Admin/Onboarding/Onboarding.php:661
+#, fuzzy
+msgid "Claim now"
+msgstr "Đăng ký ngay"
+
+#: includes/Admin/Onboarding/Onboarding.php:382
+msgid ""
+"Collect emails from forms on your site and start sending on-brand email "
+"campaigns with Hostinger Reach – all powered by AI."
+msgstr ""
+"Thu thập địa chỉ email từ các biểu mẫu trên trang web của bạn và bắt đầu gửi "
+"các chiến dịch email chuyên nghiệp với Hostinger Reach – tất cả được hỗ trợ "
+"bởi AI."
+
+#: includes/Admin/Assets.php:161
+msgid ""
+"Collect emails from forms on your site and start sending on-brand email "
+"campaigns, powered by AI. Start free."
+msgstr ""
+"Thu thập địa chỉ email từ các biểu mẫu trên trang web của bạn và bắt đầu gửi "
+"các chiến dịch email theo thương hiệu, được hỗ trợ bởi AI. Bắt đầu miễn phí."
+
+#: includes/Admin/Assets.php:230
+msgid "Complete"
+msgstr "Hoàn thành"
+
+#: includes/Admin/Assets.php:428
+#, fuzzy
+#| msgid "Completed!"
+msgid "Completed"
+msgstr "Hoàn thành!"
+
+#: includes/Admin/Assets.php:235
+msgid "Completed steps"
+msgstr "Hoàn thành các bước"
+
+#: includes/Admin/Assets.php:269
+msgid "Configure"
+msgstr "Cấu hình"
+
+#: includes/Admin/Onboarding/PluginManager.php:33
+msgid ""
+"Configure the payment options and accept payments with cards, ticket and "
+"money of Mercado Pago account."
+msgstr ""
+"Cấu hình lựa chọn thanh toán và chấp nhận thanh toán bằng thẻ, vé và tiền "
+"của tài khoản Mercado Pago."
+
+#: includes/Admin/Assets.php:442
+#, fuzzy
+msgid "Confirm"
+msgstr "Xác nhận"
+
+#: includes/Admin/Assets.php:418
+msgid "conflicts with"
+msgstr "xung đột với"
+
+#: includes/Admin/Hooks.php:588
+msgid "Congrats, you have connected WooPayments!"
+msgstr "Chúc mừng, bạn đã kết nối WooPayments!"
+
+#: includes/Admin/Assets.php:231
+msgid "Congrats, you're ready to show off your site!"
+msgstr "Chúc mừng, bạn đã sẵn sàng để khoe trang web của mình!"
+
+#: includes/Admin/Hooks.php:581
+msgid "Congrats, you’re ready to show off your site!"
+msgstr "Chúc mừng, bạn đã sẵn sàng đưa trang trực tuyến!"
+
+#: includes/Admin/Assets.php:270
+msgid "Connect"
+msgstr "Kết nối"
+
+#: includes/Admin/Onboarding/Onboarding.php:472
+#, fuzzy
+msgid "Connect affiliate account"
+msgstr "Kết nối tài khoản đối tác"
+
+#: includes/Admin/Assets.php:398
+msgid "Connect domain"
+msgstr "Kết nối tên miền"
+
+#: includes/Admin/Assets.php:247
+msgid "Connect domain now"
+msgstr "Kết nối tên miền ngay"
+
+#: includes/Admin/Onboarding/Onboarding.php:384
+#, fuzzy
+msgid "Connect to Reach"
+msgstr "Kết nối để tiếp cận"
+
+#: includes/Admin/Assets.php:277 includes/Admin/Onboarding/WelcomeCards.php:29
+msgid ""
+"Connect your <strong>Amazon Associate</strong> account to fetch API details."
+msgstr ""
+"Kết nối tài khoản <strong>Amazon Associate</strong> để lấy thông tin API."
+
+#: includes/Admin/Onboarding/Onboarding.php:468
+#, fuzzy
+msgid "Connect your affiliate account"
+msgstr "Kết nối tài khoản liên kết của bạn"
+
+#: includes/Admin/Assets.php:219
+msgid "Connect your domain"
+msgstr "Kết nối tên miền"
+
+#: includes/Admin/Assets.php:337 includes/Admin/Onboarding/Onboarding.php:666
+#: includes/Admin/Onboarding/Onboarding.php:716
+msgid "Connect your domain first"
+msgstr "Kết nối tên miền trước"
+
+#: includes/Admin/Assets.php:197 includes/Admin/Assets.php:200
+#: includes/Admin/Assets.php:341
+msgid "Connect your domain to Hostinger"
+msgstr "Kết nối tên miền với Hostinger"
+
+#: includes/Admin/Onboarding/Onboarding.php:422
+msgid "Connected a domain"
+msgstr "Đã kết nối tên miền"
+
+#: includes/Admin/Assets.php:329
+msgid ""
+"Content can be anything you wish, for example, text, images, videos, tables, "
+"and lots more. Click on a plus sign and choose any block you want to add to "
+"the page."
+msgstr ""
+"Nội dung có thể là bất kỳ thứ gì bạn muốn, ví du: văn bản, hình ảnh, video, "
+"bảng ... Nhấp vào dấu cộng và chọn bất kỳ khối nào bạn muốn thêm vào trang."
+
+#: includes/Admin/Assets.php:174 includes/Admin/Assets.php:411
+msgid "Continue"
+msgstr "Tiếp tục"
+
+#: includes/Admin/Hooks.php:576
+#, fuzzy
+msgid "Continue setting up your site in Hostinger Hub"
+msgstr "Tiếp tục thiết lập trang web của bạn trên Hostinger Hub"
+
+#: includes/Admin/Assets.php:333 includes/Admin/Hooks.php:571
+#: includes/Admin/Hooks.php:591
+msgid "Continue setup"
+msgstr "Tiếp tục thiết lập"
+
+#: includes/Admin/Assets.php:220
+msgid "Create a logo"
+msgstr "Tạo logo"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/CreatePageButton.js:23
+msgid "Create a new Page"
+msgstr "Tạo một trang mới"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/CreatePageButton.js:26
+msgid "Create a new page"
+msgstr "Tạo một trang mới"
+
+#: includes/Admin/Assets.php:480
+#, fuzzy
+msgid "Create a new WooCommerce product category for my store"
+msgstr "Tạo một danh mục sản phẩm WooCommerce mới cho cửa hàng của tôi"
+
+#: includes/Admin/Assets.php:478
+#, fuzzy
+msgid "Create a new WooCommerce product for my store"
+msgstr "Tạo một sản phẩm WooCommerce mới cho cửa hàng của tôi"
+
+#: includes/Admin/Assets.php:285
+msgid "Create a website with AI"
+msgstr "Tạo trang web với AI"
+
+#: includes/Admin/Onboarding/PluginManager.php:67
+msgid ""
+"Create additional shipment methods in WooCommerce and enable pricing based "
+"on cart weight or total."
+msgstr ""
+"Tạo thêm phương thức vận chuyển trong WooCommerce và cho phép điều chỉnh giá "
+"vận chuyển tùy theo trọng lượng hoặc tổng số."
+
+#: includes/Admin/Onboarding/Onboarding.php:190
+#, fuzzy
+msgid "Create again"
+msgstr "Tạo lại"
+
+#: includes/Admin/Assets.php:435
+msgid "Create and edit pages or posts"
+msgstr "Tạo và chỉnh sửa trang hoặc bài đăng"
+
+#: includes/Admin/Onboarding/PluginManager.php:79
+msgid "Create Chronopost & Mondial relay shipping labels and send them easily."
+msgstr "Tạo nhãn vận chuyển Chronopost & Mondial và gửi chúng dễ dàng."
+
+#: includes/Admin/Onboarding/Onboarding.php:196
+#: includes/Admin/Onboarding/Onboarding.php:201
+#, fuzzy
+#| msgid "Create a site with AI"
+msgid "Create new site with AI"
+msgstr "Tạo trang web với AI"
+
+#: includes/Admin/Onboarding/Onboarding.php:185
+msgid "Create site with AI"
+msgstr "Tạo trang web với AI"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:59
+msgid "Current page"
+msgstr "Trang hiện tại"
+
+#: includes/Admin/Assets.php:303
+#| msgid "Current page"
+msgid "Current zone"
+msgstr "Khu vực hiện tại"
+
+#: includes/Admin/Assets.php:232
+msgid "Customize the way your site looks and start welcoming visitors."
+msgstr "Tùy chỉnh giao diện trang web và bắt đầu đón khách."
+
+#: includes/Admin/Assets.php:445
+#, fuzzy
+msgid "Dashboard"
+msgstr "Bảng điều khiển"
+
+#: includes/Admin/Assets.php:383 includes/Admin/Assets.php:569
+msgid "Database limit almost reached"
+msgstr "Sắp đạt đến giới hạn cơ sở dữ liệu"
+
+#: includes/Admin/Assets.php:384 includes/Admin/Assets.php:571
+msgid "Database limit reached"
+msgstr "Đã đạt đến giới hạn cơ sở dữ liệu"
+
+#: includes/Admin/Assets.php:512
+#, fuzzy
+msgid "Databases"
+msgstr "Cơ sở dữ liệu"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:123
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:125
+msgid "Delete page"
+msgstr "Xóa trang"
+
+#: includes/Admin/Assets.php:415
+msgid "Deselect all"
+msgstr "Bỏ chọn tất cả"
+
+#: includes/Admin/Assets.php:644
+msgid "Digital products"
+msgstr "Sản phẩm số"
+
+#: includes/Admin/Assets.php:293
+msgid "Direct bank transfer"
+msgstr "Chuyển khoản trực tiếp qua ngân hàng"
+
+#: includes/Admin/Assets.php:453
+#, fuzzy
+msgid "Discover"
+msgstr "Khám phá"
+
+#: includes/Admin/Assets.php:379
+msgid "Disk usage limit almost reached"
+msgstr "Sắp đạt đến giới hạn giới hạn sử dụng đĩa"
+
+#: includes/Admin/Assets.php:380
+msgid "Disk usage limit reached"
+msgstr "Đã đạt đến giới hạn giới hạn sử dụng đĩa"
+
+#: includes/Admin/Assets.php:271
+msgid "Dismiss"
+msgstr "Từ chối"
+
+#: includes/Admin/Assets.php:447
+#, fuzzy
+msgid "Dismiss suggestion"
+msgstr "Bỏ qua đề xuất"
+
+#: includes/Admin/Surveys.php:39
+msgid "Do you have any comments/suggestions to improve our AI tools?"
+msgstr ""
+"Bạn có nhận xét/đề nghị gì để cải thiện các công cụ AI của chúng tôi không?"
+
+#: includes/Admin/Surveys.php:32
+msgid ""
+"Do you have any comments/suggestions to improve our WooCommerce onboarding?"
+msgstr ""
+"Bạn có nhận xét/đề nghị gì để cải thiện quá trình nhập môn WooCommerce của "
+"chúng tôi không?"
+
+#: includes/Admin/Onboarding/PluginManager.php:59
+msgid ""
+"DOKU plugin offers a seamless, secure payment solution allowing your "
+"customers to choose from various payment methods and complete transactions "
+"directly on your WooCommerce store."
+msgstr ""
+"Plugin DOKU cung cấp giải pháp thanh toán liền mạch và an toàn, cho phép "
+"khách hàng lựa chọn từ nhiều phương thức thanh toán khác nhau và hoàn tất "
+"giao dịch trực tiếp trên cửa hàng WooCommerce của bạn."
+
+#: includes/Admin/Assets.php:385 includes/Admin/Assets.php:498
+msgid "Domain"
+msgstr "Tên miền"
+
+#: includes/Admin/Assets.php:501
+#, fuzzy
+msgid "Domain address"
+msgstr "Địa chỉ tên miền"
+
+#: includes/Admin/Assets.php:402
+msgid "Domain needs setup"
+msgstr "Tên miền cần thiết lập"
+
+#: includes/Admin/Assets.php:517 includes/Admin/Assets.php:519
+#, fuzzy
+msgid "Domain not connected yet"
+msgstr "Tên miền chưa được kết nối"
+
+#: includes/Admin/Assets.php:343
+msgid ""
+"Domain propagation can take up to 24 hours. Your domain will propagate "
+"automatically, and you don't need to take any action during this time."
+msgstr ""
+"Thời gian lan truyền tên miền có thể mất tới 24 giờ. Tên miền sẽ tự động lan "
+"truyền và bạn không cần phải làm gì trong thời gian này."
+
+#: includes/Admin/Assets.php:533
+#, fuzzy
+msgid "Domain registered with another provider"
+msgstr "Tên miền đã được đăng ký tại một nhà cung cấp khác"
+
+#: includes/Admin/Assets.php:537
+#, fuzzy
+msgid "Domain registration failed"
+msgstr "Đăng ký tên miền không thành công"
+
+#: includes/Admin/Assets.php:551
+#, fuzzy
+msgid "Domain status unavailable"
+msgstr "Không thể xác định trạng thái tên miền"
+
+#: includes/Admin/Onboarding/PluginManager.php:60
+msgid ""
+"Duitku Payment Gateway integrates with your WooCommerce store and lets you "
+"accept those payments through our payment gateway."
+msgstr ""
+"Cổng thanh toán Duitku tích hợp với cửa hàng WooCommerce và cho phép bạn "
+"chấp nhận các khoản thanh toán thông qua cổng thanh toán của chúng tôi."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:19
+msgid "Edit"
+msgstr "Chỉnh sửa"
+
+#: includes/Admin/Assets.php:259
+msgid "Edit an image"
+msgstr "Chỉnh sửa hình ảnh"
+
+#: includes/Admin/Assets.php:253
+msgid "Edit description"
+msgstr "Chỉnh sửa mô tả"
+
+#: includes/Hooks.php:341
+msgid "Edit Home Page"
+msgstr "Sửa Trang chủ"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:12
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:14
+msgid "Edit Page"
+msgstr "Chỉnh sửa trang"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/index.js:139
+#: gutenberg/edit-pages-panel/src/index.js:145
+msgid "Edit Pages"
+msgstr "Chỉnh sửa trang"
+
+#: includes/Admin/Assets.php:251
+msgid "Edit post"
+msgstr "Chỉnh sửa bài đăng"
+
+#: includes/Admin/Assets.php:214
+msgid "Edit post description"
+msgstr "Chỉnh sửa mô tả bài đăng"
+
+#: includes/Admin/Assets.php:240 includes/Admin/Assets.php:370
+#: includes/Hooks.php:308
+msgid "Edit site"
+msgstr "Sửa trang web"
+
+#: includes/Admin/Assets.php:216
+msgid "Edit site title"
+msgstr "Chỉnh sửa tiêu đề trang"
+
+#: includes/Admin/Assets.php:496
+#, fuzzy
+msgid "Edit website"
+msgstr "Chỉnh sửa trang web"
+
+#: includes/Admin/Onboarding/Onboarding.php:356
+#, fuzzy
+msgid "Enhance your website with plugins"
+msgstr "Nâng cao chức năng trang web của bạn bằng các tiện ích mở rộng"
+
+#: includes/Admin/Assets.php:228
+msgid ""
+"Enter your store details so we can help you set up your online store faster."
+msgstr ""
+"Nhận thông tin cửa hàng để chúng tôi có thể giúp bạn thiết lập cửa hàng trực "
+"tuyến nhanh hơn."
+
+#: includes/Admin/Onboarding/PluginManager.php:82
+#| msgid ""
+#| "Epeken All Kurir Plugin is a wordpress plugin for woocommerce to enable "
+#| "shipping methods featuring many shipping companies in Indonesia for "
+#| "Indonesia e-commerce."
+msgid ""
+"Epeken All Kurir Plugin is a WordPress plugin for woocommerce to enable "
+"shipping methods featuring many shipping companies in Indonesia for "
+"Indonesia e-commerce."
+msgstr ""
+"Epeken All Kurir Plugin là một plugin WordPress cho WooCommerce, cho phép "
+"tích hợp các phương thức vận chuyển từ nhiều công ty vận chuyển tại "
+"Indonesia, dành riêng cho thương mại điện tử tại Indonesia."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:46
+msgid "Error:"
+msgstr "Lỗi:"
+
+#: includes/Admin/Assets.php:458
+#, fuzzy
+msgid "Evening. Good time to check in on your site."
+msgstr ""
+"Buổi tối rồi. Đây là thời điểm thích hợp để ghé thăm trang web của bạn."
+
+#: includes/Admin/Onboarding/Onboarding.php:426
+#| msgid ""
+#| "Every website needs a domain that makes it easy to access and remember. "
+#| "Get ours in just a few clicks."
+msgid ""
+"Every website needs a domain that makes it easy to access and remember. Get "
+"yours in just a few clicks."
+msgstr ""
+"Mọi trang web đều cần tên miền để giúp dễ nhớ và truy cập. Nhận ngay chỉ với "
+"vài nhấp chuột."
+
+#: includes/Admin/Assets.php:178
+msgid ""
+"Expand your audience with the help of Omnisend. Create email campaigns that "
+"drive sales."
+msgstr ""
+"Mở rộng khách hàng với sự trợ giúp của Omnisend. Tạo chiến dịch email giúp "
+"tăng doanh số."
+
+#: includes/Admin/Assets.php:502
+#, fuzzy
+msgid "Expiration date"
+msgstr "Ngày hết hạn"
+
+#: includes/Admin/Assets.php:375
+msgid "Expired"
+msgstr "Hết hạn"
+
+#: includes/Admin/Assets.php:374
+msgid "Expires on"
+msgstr "Hết hạn vào"
+
+#: includes/Admin/Onboarding/PluginManager.php:45
+msgid "Extends WooCommerce with a RedSys gateway."
+msgstr "Mở rộng WooCommerce với cổng RedSys."
+
+#: includes/Rest/StepRoutes.php:379
+msgid "Failed to download theme."
+msgstr "Không thể tải xuống chủ đề."
+
+#: includes/Rest/StepRoutes.php:395
+msgid "Failed to install theme."
+msgstr "Không thể cài đặt chủ đề."
+
+#: includes/Admin/Assets.php:381 includes/Admin/Assets.php:565
+#, fuzzy
+msgid "File limit almost reached"
+msgstr "Gần đạt đến giới hạn dung lượng tệp"
+
+#: includes/Admin/Assets.php:382 includes/Admin/Assets.php:567
+#, fuzzy
+msgid "File limit reached"
+msgstr "Đã đạt đến giới hạn số tệp"
+
+#: includes/Admin/Assets.php:511
+#, fuzzy
+msgid "Files"
+msgstr "Tệp tin"
+
+#: includes/Admin/Assets.php:352
+msgid "Find the answers you need in our Knowledge Base"
+msgstr "Tìm câu trả lời bạn cần trong Cơ sở Kiến thức của chúng tôi"
+
+#: includes/Admin/Assets.php:255
+msgid "Find the Media page"
+msgstr "Tìm trang Truyền thông"
+
+#: includes/Admin/Assets.php:316
+msgid "Finish"
+msgstr "Hoàn thành"
+
+#: includes/Admin/Assets.php:541
+#, fuzzy
+msgid "Finish registering your domain"
+msgstr "Hoàn tất việc đăng ký tên miền của bạn"
+
+#: includes/Admin/Assets.php:395
+msgid "Finish registration"
+msgstr "Hoàn tất đăng ký"
+
+#: includes/Admin/Elementor/Assets.php:47
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/StoreSetupButton.js:26
+msgid "Finish Setup"
+msgstr "Hoàn tất cài đặt"
+
+#: includes/Admin/Assets.php:297
+msgid "Flat rate"
+msgstr "Giá cố định"
+
+#: includes/Admin/Assets.php:367
+msgid "Follow these steps to complete your setup"
+msgstr "Làm theo các bước để hoàn tất cài đặt"
+
+#: includes/Admin/Assets.php:295
+msgid "Free shipping"
+msgstr "Miễn phí vận chuyển"
+
+#: includes/Admin/Assets.php:296
+msgid "Free shipping is a great way to increase conversions."
+msgstr "Giao hàng miễn phí là một cách tuyệt vời để tăng tỷ lệ chuyển đổi."
+
+#: includes/Admin/Assets.php:305
+msgid "Free shipping requires"
+msgstr "Yêu cầu vận chuyển miễn phí"
+
+#: includes/Admin/Menu.php:115 includes/Admin/Menu.php:116
+msgid "Full Screen Onboarding"
+msgstr "Hướng dẫn sử dụng toàn màn hình"
+
+#: includes/Admin/Assets.php:272
+msgid "Generate content"
+msgstr "Tạo nội dung"
+
+#: includes/Admin/Assets.php:274 includes/Admin/Onboarding/WelcomeCards.php:37
+msgid "Generate content with AI"
+msgstr "Tạo nội dung với AI"
+
+#: includes/Admin/Assets.php:483
+#, fuzzy
+msgid "Generate sales report"
+msgstr "Tạo báo cáo doanh số"
+
+#: includes/Admin/Assets.php:484
+#, fuzzy
+msgid "Generate WooCommerce sales report for my store"
+msgstr "Tạo báo cáo doanh số WooCommerce cho cửa hàng của tôi"
+
+#: includes/Admin/Assets.php:339
+msgid "Get a domain"
+msgstr "Nhận tên miền"
+
+#: includes/Admin/Assets.php:481
+#, fuzzy
+msgid "Get a list of orders"
+msgstr "Lấy danh sách các đơn hàng"
+
+#: includes/Admin/Assets.php:159
+msgid "Get deal"
+msgstr "Nhận ưu đãi"
+
+#: includes/Admin/Hooks.php:390
+msgid "Get Discount"
+msgstr "Nhận giảm giá"
+
+#: includes/Admin/Onboarding/Onboarding.php:692
+msgid "Get found on Google"
+msgstr "Để được tìm thấy trên Google"
+
+#: includes/Admin/Assets.php:275
+msgid ""
+"Get images, text, and SEO keywords created for you instantly – try <strong>"
+"AI Content Creator</strong>."
+msgstr ""
+"Nhận hình ảnh, văn bản và từ khóa SEO tạo riêng cho bạn ngay lập tức - hãy "
+"thử <strong>Trình tạo nội dung AI</strong>."
+
+#: includes/Admin/Onboarding/WelcomeCards.php:39
+msgid "Get images, text, and SEO keywords created for you instantly."
+msgstr "Nhận hình ảnh, văn bản và từ khóa SEO tạo riêng cho bạn ngay lập tức."
+
+#: includes/Admin/Assets.php:365
+msgid "Get in touch with our live specialists"
+msgstr "Liên hệ trực tiếp với chuyên gia của chúng tôi"
+
+#: includes/Admin/Onboarding/Onboarding.php:596
+msgid ""
+"Get ready to sell online. Add your first product, then set up payments and "
+"shipping."
+msgstr ""
+"Sẵn sàng bán hàng trực tuyến. Thêm sản phẩm đầu tiên, sau đó thiết lập thanh "
+"toán và vận chuyển."
+
+#: includes/Admin/Onboarding/Onboarding.php:491
+msgid ""
+"Get ready to sell online. Add your first product, then set up shipping and "
+"payments."
+msgstr ""
+"Sẵn sàng bán hàng trực tuyến. Thêm sản phẩm đầu tiên, sau đó thiết lập "
+"phương thức thanh toán và vận chuyển."
+
+#: includes/Admin/Onboarding/Onboarding.php:493
+#: includes/Admin/Onboarding/Onboarding.php:545
+#| msgid "Get Started"
+msgid "Get started"
+msgstr "Bắt đầu"
+
+#: includes/Admin/Assets.php:225
+msgid "Get started!"
+msgstr "Bắt đầu!"
+
+#: includes/Admin/Assets.php:463
+#, fuzzy
+msgid "Get WordPress site information"
+msgstr "Lấy thông tin về trang web WordPress"
+
+#: includes/Admin/Assets.php:187
+msgid "Getting your features ready"
+msgstr "Đưa các tính năng sẵn sàng"
+
+#: includes/Admin/Assets.php:249
+msgid "Go to Posts"
+msgstr "Đi đến Bài đăng"
+
+#: includes/Admin/Assets.php:221 includes/Admin/Assets.php:261
+msgid "Go to the Customize page"
+msgstr "Đi đến Trang tùy chỉnh"
+
+#: includes/Admin/Assets.php:335
+msgid ""
+"Google Site Kit is an essential plugin that makes sure that potential "
+"visitors can find your site on Google."
+msgstr ""
+"Google Site Kit là plugin không thể thiếu để đảm bảo khách hàng tiềm năng có "
+"thể tìm thấy trang web của bạn trên Google."
+
+#: includes/Admin/Assets.php:248
+msgid "Got it!"
+msgstr "Đã hiểu!"
+
+#: includes/Admin/Assets.php:353
+msgid "Help Center"
+msgstr "Trung tâm trợ giúp"
+
+#: includes/Admin/Assets.php:430
+msgid "Hey,"
+msgstr "Xin chào,"
+
+#: includes/Admin/Assets.php:246
+msgid "Hide completed"
+msgstr "Ản đã hoàn thành"
+
+#: includes/Admin/Assets.php:452
+#, fuzzy
+msgid "Hide completed and skipped steps"
+msgstr "Ẩn các bước đã hoàn thành và các bước đã bỏ qua"
+
+#: includes/Admin/Assets.php:239
+msgid "Hide list"
+msgstr "Ẩn danh sách"
+
+#: includes/Admin/Assets.php:448
+#, fuzzy
+msgid "Home"
+msgstr "Trang chủ"
+
+#: includes/Admin/Onboarding/PluginManager.php:64
+msgid ""
+"Hosted services for WooCommerce: automated tax calculation, shipping label "
+"printing, and smoother payment setup."
+msgstr ""
+"Dịch vụ lưu trữ cho WooCommerce: tự động tính thuế, in nhãn vận chuyển và "
+"thiết lập thanh toán thuận lợi."
+
+#: includes/Admin/Assets.php:372
+msgid "Hosting"
+msgstr "Hosting"
+
+#: includes/Admin/Assets.php:373 includes/Admin/Assets.php:499
+msgid "Hosting plan"
+msgstr "Gói hosting"
+
+#. Author of the plugin
+#: hostinger-easy-onboarding.php
+msgid "Hostinger"
+msgstr "Hostinger"
+
+#: includes/Admin/Assets.php:356 includes/Admin/Assets.php:359
+msgid "Hostinger Academy"
+msgstr "Học viện Hostinger"
+
+#: includes/Rest/StepRoutes.php:271
+msgid "Hostinger AI theme is not currently active."
+msgstr "Chủ đề Hostinger AI hiện không đang hoạt động."
+
+#: includes/Admin/Menu.php:74
+#, fuzzy
+msgid "Hostinger dashboard - Billing"
+msgstr "Bảng điều khiển Hostinger - Thanh toán"
+
+#: includes/Admin/Menu.php:56
+#, fuzzy
+msgid "Hostinger dashboard - Home"
+msgstr "Bảng điều khiển Hostinger - Trang chủ"
+
+#: includes/Admin/Menu.php:65
+#, fuzzy
+msgid "Hostinger dashboard - Websites"
+msgstr "Bảng điều khiển Hostinger - Trang web"
+
+#. Plugin Name of the plugin
+#: hostinger-easy-onboarding.php includes/Admin/Assets.php:357
+#: includes/Admin/Menu.php:132 includes/Admin/Menu.php:133
+#, fuzzy
+msgid "Hostinger Hub"
+msgstr "Trung tâm Hostinger"
+
+#. Description of the plugin
+#: hostinger-easy-onboarding.php
+#, fuzzy
+msgid ""
+"Hostinger Hub WordPress plugin. Formerly known as Hostinger Easy Onboarding."
+msgstr ""
+"Plugin WordPress Hostinger Hub. Trước đây có tên là Hostinger Easy "
+"Onboarding."
+
+#: includes/Admin/Assets.php:252
+msgid ""
+"Hover over the chosen post to see the options menu. Click on the Edit button "
+"to open the post editor."
+msgstr ""
+"Di chuột trên bài đăng đã chọn để xem tùy chọn. Nhấp vào nút Chỉnh sửa để mở "
+"trình chỉnh sửa bài đăng."
+
+#: includes/Admin/Assets.php:348
+msgid "How to Back Up a WordPress Site"
+msgstr "Làm thế nào để sao lưu trang web WordPress"
+
+#: includes/Admin/Assets.php:340
+msgid "How to Build an EFFECTIVE Landing Page with WordPress (2024)"
+msgstr "Làm thế nào để xây dựng trang đích hiệu quả với WordPress (2024)"
+
+#: includes/Admin/Assets.php:344
+msgid "How to Create a WordPress Contact Us Page"
+msgstr "Làm thế nào để tạo trang WordPress \"Liên hệ\""
+
+#: includes/Admin/Assets.php:143
+msgid "How to Create a WordPress Website in 10 Minutes Using Hostinger"
+msgstr "Cách tạo trang web WordPress trong 10 phút bằng Hostinger"
+
+#: includes/Admin/Assets.php:346
+msgid "How to Create Your Coming Soon Page in WordPress (2024)"
+msgstr "Làm thế nào để tạo trang Sắp ra mắt trong WordPress (2024)"
+
+#: includes/Admin/Assets.php:349
+msgid "How to Import Images Into WordPress Website"
+msgstr "Làm thế nào để nhập hình ảnh vào trang web WordPress"
+
+#: includes/Admin/Assets.php:342 includes/Admin/Assets.php:371
+msgid "How to Make a Website (2024): Simple, Quick, & Easy Tutorial"
+msgstr ""
+"Làm thế nào để tạo trang web (2024): Hướng dẫn đơn giản, nhanh chóng và dễ "
+"dàng"
+
+#: includes/Admin/Assets.php:203
+msgid "How to Point Domain Name to Web Hosting"
+msgstr "Làm thế nào để trỏ tên miền đến web hosting"
+
+#: includes/Admin/Assets.php:350
+msgid "How to Set Up WordPress SMTP"
+msgstr "Làm thế nào để thiết lập SMTP WordPress"
+
+#: includes/Admin/Surveys.php:31
+msgid ""
+"How would you rate your experience setting up a WooCommerce site on our "
+"hosting?"
+msgstr ""
+"Bạn đánh giá trải nghiệm thiết lập trang WooCommerce trên hosting của chúng "
+"tôi như thế nào?"
+
+#: includes/Admin/Surveys.php:38
+#, fuzzy
+#| msgid ""
+#| "How would you rate your experience using our AI content generation tools "
+#| "in onboarding? (Scale 1-10)"
+msgid ""
+"How would you rate your experience using our AI content generation tools in "
+"onboarding?"
+msgstr ""
+"Bạn đánh giá trải nghiệm sử dụng các công cụ tạo nội dung AI khi mới vào? "
+"(Thang điểm 1-10)"
+
+#. Plugin URI of the plugin
+#: hostinger-easy-onboarding.php
+msgid "https://hostinger.com"
+msgstr "https://hostinger.vn"
+
+#. Author URI of the plugin
+#: hostinger-easy-onboarding.php
+msgid "https://www.hostinger.com"
+msgstr "https://www.hostinger.vn"
+
+#: includes/Admin/Menu.php:33 includes/Admin/Menu.php:91
+#: includes/Admin/Menu.php:92
+#, fuzzy
+msgid "Hub"
+msgstr "Trung tâm"
+
+#: includes/Admin/Assets.php:345
+msgid "I Bought a Domain, Now What?"
+msgstr "Tôi đã mua tên miền, bây giờ làm gì tiếp theo?"
+
+#: includes/Admin/Assets.php:260
+msgid ""
+"If you wish to edit the image, click on the chosen image and click the Edit "
+"Image button. You can now crop, rotate, flip or scale the selected image."
+msgstr ""
+"Nếu bạn muốn sữa hình ảnh, nhấp vào hình ảnh được chọn và nhấp nút Chỉnh sửa "
+"ảnh. Bạn có thể cắt, xoay, lật hay kéo hình ảnh đó."
+
+#: includes/Admin/Assets.php:419
+msgid "in terms of functionality."
+msgstr "về mặt chức năng."
+
+#: includes/Admin/Assets.php:213 includes/Admin/Assets.php:262
+msgid ""
+"In the left sidebar, click Appearance to expand the menu. In the Appearance "
+"section, click Customize. The Customize page will open."
+msgstr ""
+"Trên thanh bên trái, nhấp Giao diện để mở rộng menu. Trong phần Giao diện, "
+"nhấp Tùy chỉnh để mở trang Tùy chỉnh."
+
+#: includes/Admin/Assets.php:264
+msgid "In the left sidebar, click Site Identity and edit your site title."
+msgstr "Trên thanh bên trái, nhấp Nhận diện trang và chỉnh sửa tiêu đề trang."
+
+#: includes/Admin/Assets.php:223
+msgid ""
+"In the left sidebar, click Site Identity, then click on the Select Site Icon "
+"button. Here, you can upload your brand logo."
+msgstr ""
+"Trên thanh bên trái, nhấp Nhận diện trang, sau đó nhấp vào nút biểu tượng "
+"Chọn trang. Bạn có thể tải lên logo thương hiệu ở đây."
+
+#: includes/Admin/Assets.php:256
+msgid ""
+"In the left sidebar, find the Media button. Click on the Library button to "
+"see all the images you have uploaded to your website."
+msgstr ""
+"Trên thanh bên trái, tìm nút Phương tiện. Nhấp vào nút Thư viện để xem tất "
+"cả hình ảnh bạn đã tải lên trang web."
+
+#: includes/Admin/Assets.php:279
+#| msgid ""
+#| "In the left sidebar, find the Pages menu and click on Add New button. You "
+#| "will see the WordPress page editor. Each paragraph, image, or video in "
+#| "the WordPress editor is presented as a “block” of content."
+msgid ""
+"In the left sidebar, find the Pages menu and click on Add New button. You "
+"will see the WordPress page editor. Each paragraph, image, or video in the "
+"WordPress editor is presented as a \"block\" of content."
+msgstr ""
+"Trên thanh bên trái, tìm menu Trang và nhấp vào nút Thêm mới. Bạn sẽ thấy "
+"trình chỉnh sửa trang WordPress. Mỗi đoạn văn, hình ảnh hoặc video trong "
+"trình chỉnh sửa WordPress đại diện cho một khối nội dung."
+
+#: includes/Admin/Assets.php:250
+msgid ""
+"In the left sidebar, find the Posts button. Click on the All Posts button "
+"and find the post for which you want to change the description."
+msgstr ""
+"Trên thanh bên trái, tìm nút Bài đăng. Nhấp vào nút Tất cả bài đăng và tìm "
+"bài đăng mà bạn muốn thay đổi mô tả."
+
+#: includes/Admin/Assets.php:195
+msgid ""
+"Increase your sites visibility by enabling its discoverability in the Google "
+"search engine."
+msgstr ""
+"Tăng cường hiển thị trang bằng cách bật cho phép tìm kiếm trong công cụ tìm "
+"kiếm Google."
+
+#: includes/Admin/Assets.php:446
+#, fuzzy
+msgid "Install"
+msgstr "Cài đặt"
+
+#: includes/Admin/Assets.php:439
+#, fuzzy
+msgid "Install Hostinger Agent"
+msgstr "Cài đặt Hostinger Agent"
+
+#: includes/Admin/Assets.php:432
+msgid "Install me, so I can help you:"
+msgstr "Hãy cài đặt tôi để tôi có thể giúp bạn:"
+
+#: includes/Admin/Assets.php:162
+msgid "Install plugin"
+msgstr "Cài đặt plugin"
+
+#: includes/Admin/Onboarding/Onboarding.php:360
+#, fuzzy
+msgid "Install plugins"
+msgstr "Cài đặt tiện ích mở rộng"
+
+#: includes/Admin/Onboarding/Onboarding.php:358
+#, fuzzy
+msgid ""
+"Install recommended plugins to add powerful features to your WordPress site."
+msgstr ""
+"Hãy cài đặt các plugin được đề xuất để bổ sung các tính năng mạnh mẽ cho "
+"trang WordPress của bạn."
+
+#: includes/Admin/Assets.php:144
+msgid "Installation failed"
+msgstr "Cài đặt thất bại"
+
+#: includes/Admin/Assets.php:241 includes/Admin/Assets.php:273
+msgid "Installed"
+msgstr "Đã cài đặt"
+
+#: includes/Admin/Assets.php:206
+msgid "Invite a Friend, Earn Up to $100"
+msgstr "Mời bạn bè, kiếm lên đến 100$"
+
+#: includes/Admin/Assets.php:307
+msgid "Is shipping cost taxable?"
+msgstr "Chi phí vận chuyển có phải chịu thuế không?"
+
+#: includes/Admin/Onboarding/PluginManager.php:42
+msgid ""
+"It enables a WooCommerce site to accept payments through UPI apps like BHIM, "
+"Google Pay, Paytm, PhonePe or any Banking UPI app. Avoid payment gateway "
+"charges."
+msgstr ""
+"Nó cho phép trang WooCommerce chấp nhận thanh toán thông qua ứng dụng UPI "
+"như BHIM, Google Pay, Paytm, PhonePe hoặc các ứng dụng UPI Ngân hàng. Tránh "
+"được các cổng thanh toán thu phí."
+
+#: includes/Admin/Assets.php:431
+#, fuzzy
+msgid "I’m Hostinger Agent – your AI WordPress assistant"
+msgstr ""
+"Tôi là Hostinger Agent – trợ lý WordPress dựa trên trí tuệ nhân tạo của bạn"
+
+#: includes/Admin/Hooks.php:568
+msgid "Just a few more steps to launch your online store"
+msgstr "Chỉ còn vài bước để xuất bản cửa hàng trực tuyến của bạn"
+
+#: includes/Admin/Assets.php:351
+msgid "Knowledge Base"
+msgstr "Kiến thức Cơ bản"
+
+#: includes/Admin/Assets.php:361
+#, fuzzy
+msgid "Knowledge base"
+msgstr "Cơ sở kiến thức"
+
+#: includes/Admin/Assets.php:388
+msgid "Learn more"
+msgstr "Tìm hiểu thêm"
+
+#: includes/Admin/Assets.php:355
+msgid "Learn WordPress"
+msgstr "Học WordPress"
+
+#: includes/Admin/Assets.php:412
+msgid "Let AI build a website that fit your business needs."
+msgstr ""
+"Hãy để AI xây dựng một trang web phù hợp với nhu cầu kinh doanh của bạn."
+
+#: includes/Admin/Onboarding/Onboarding.php:515
+msgid ""
+"Let AI explore, understand, and interact with your site. All content updates "
+"are auto-tracked so AI tools stay in sync with your site’s latest version."
+msgstr ""
+"Hãy để AI khám phá, hiểu và tương tác với trang web của bạn. Tất cả các cập "
+"nhật nội dung đều được theo dõi tự động để các công cụ AI luôn đồng bộ với "
+"phiên bản mới nhất của trang web."
+
+#: includes/Admin/Onboarding/Onboarding.php:470
+#, fuzzy
+msgid ""
+"Link your Amazon or Mercado Livre affiliate account in just a few clicks, "
+"start promoting products, and earn rewards."
+msgstr ""
+"Chỉ với vài cú nhấp chuột, bạn có thể liên kết tài khoản liên kết của mình "
+"trên Amazon hoặc Mercado Livre, bắt đầu quảng bá sản phẩm và nhận phần "
+"thưởng."
+
+#: includes/Admin/Assets.php:465
+#, fuzzy
+msgid "List users with their roles"
+msgstr "Liệt kê danh sách người dùng cùng với vai trò của họ"
+
+#: includes/Admin/Assets.php:347
+msgid "LiteSpeed Cache: How to Get 100% WordPress Optimization"
+msgstr "LiteSpeed Cache: Các để tối ưu hóa WordPress 100%"
+
+#: includes/Admin/Assets.php:495
+#, fuzzy
+msgid "Live"
+msgstr "Trực tiếp"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:27
+msgid "Loading..."
+msgstr "Đang tải..."
+
+#: includes/Admin/Assets.php:396
+msgid "Loading…"
+msgstr "Đang tải…"
+
+#: includes/Admin/Assets.php:299
+msgid "Local pickup"
+msgstr "Nhận hàng tại cửa hàng"
+
+#: includes/Admin/Onboarding/Onboarding.php:694
+msgid ""
+"Make sure that your website shows up when visitors are looking for your "
+"business on Google."
+msgstr ""
+"Đảm bảo trang web hiển thị khi khách hàng đang tìm kiếm doanh nghiệp của bạn "
+"trên Google."
+
+#: includes/Admin/Onboarding/Onboarding.php:513
+msgid "Make your site discoverable by AI"
+msgstr "Giúp trang web của bạn dễ dàng được tìm thấy bởi AI"
+
+#: includes/Admin/Assets.php:378 includes/Admin/Onboarding/Onboarding.php:706
+msgid "Manage"
+msgstr "Quản lý"
+
+#: includes/Admin/Assets.php:507
+#, fuzzy
+msgid "Manage plan"
+msgstr "Quản lý gói dịch vụ"
+
+#: includes/Admin/Assets.php:508
+#, fuzzy
+msgid "Manage resources"
+msgstr "Quản lý tài nguyên"
+
+#: includes/Admin/Assets.php:176 includes/Admin/Assets.php:302
+#: includes/Admin/Onboarding/Onboarding.php:614
+msgid "Manage shipping"
+msgstr "Quản lý vận chuyển"
+
+#: includes/Admin/Assets.php:436
+msgid "Manage users and permissions"
+msgstr "Quản lý người dùng và quyền"
+
+#: includes/Admin/Assets.php:175
+msgid "Market your business"
+msgstr "Tiếp thị doanh nghiệp"
+
+#: includes/Admin/Assets.php:434
+#, fuzzy
+msgid "Meet Hostinger Agent, the AI WordPress assistant"
+msgstr ""
+"Hãy làm quen với Hostinger Agent, trợ lý WordPress dựa trên trí tuệ nhân tạo"
+
+#: includes/Admin/Onboarding/PluginManager.php:58
+msgid ""
+"Midtrans-WooCommerce is official plugin from Midtrans. Midtrans is an online "
+"payment gateway."
+msgstr ""
+"Midtrans-WooCommerce là plugin chính thức của Midtrans. Midtrans là cổng "
+"thanh toán trực tuyến."
+
+#: includes/Admin/Assets.php:308
+msgid "Minimum spend for free shipping"
+msgstr "Số tiền tối thiểu để được miễn phí vận chuyển"
+
+#: includes/Admin/Assets.php:408
+msgid "More info"
+msgstr "Thông tin thêm"
+
+#: includes/Admin/Assets.php:456
+#, fuzzy
+msgid "Morning. Good time to check in on your site."
+msgstr ""
+"Chào buổi sáng. Đây là thời điểm thích hợp để kiểm tra trang web của bạn."
+
+#: includes/Admin/Assets.php:306
+msgid "Most popular"
+msgstr "Phổ biến nhất"
+
+#: includes/Admin/Assets.php:199
+msgid "Nameserver"
+msgstr "Máy chủ tên miền"
+
+#: includes/Rest/StepRoutes.php:303
+msgid "No default theme available to switch to."
+msgstr "Không có chủ đề mặc định nào để chuyển sang."
+
+#: includes/Admin/Assets.php:525
+#, fuzzy
+msgid "No domain yet"
+msgstr "Chưa có tên miền"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:33
+msgid "No pages found."
+msgstr "Không tìm thấy trang nào."
+
+#: includes/Helper.php:321
+msgid "No PHP files found in plugin directory"
+msgstr "Không tìm thấy tệp PHP nào trong thư mục plugin"
+
+#: includes/Admin/Assets.php:424
+msgid "No plugin image"
+msgstr "Không có hình ảnh plugin"
+
+#: includes/Admin/Assets.php:422
+msgid "No plugins found"
+msgstr "Không tìm thấy plugin nào"
+
+#: includes/Admin/Assets.php:309
+msgid "No requirement"
+msgstr "Không có yêu cầu"
+
+#: includes/Admin/Assets.php:387
+msgid "Not connected"
+msgstr "Không kết nối"
+
+#: includes/Admin/Assets.php:158 includes/Admin/Assets.php:164
+msgid "Not interested"
+msgstr "Không thích"
+
+#: includes/Admin/Onboarding/Onboarding.php:208
+#: includes/Admin/Onboarding/Onboarding.php:366
+#: includes/Admin/Onboarding/Onboarding.php:396
+#: includes/Admin/Onboarding/Onboarding.php:528
+#: includes/Admin/Onboarding/Onboarding.php:630
+#: includes/Admin/Onboarding/Onboarding.php:674
+#: includes/Admin/Onboarding/Onboarding.php:709
+msgid "Not needed"
+msgstr "Không cần thiết"
+
+#: includes/Admin/Onboarding/Onboarding.php:581
+msgid "Not now"
+msgstr "Không phải bây giờ"
+
+#: includes/Admin/Assets.php:390
+msgid "Not purchased"
+msgstr "Chưa mua"
+
+#: includes/Admin/Assets.php:400
+msgid "Not registered"
+msgstr "Chưa đăng ký"
+
+#: includes/Admin/Assets.php:421
+msgid "Nothing found"
+msgstr "Không tìm thấy gì"
+
+#: includes/Admin/Assets.php:242
+#| msgid "Now <strong>finish setting up</strong> the plugins you’ve installed."
+msgid "Now <strong>finish setting up</strong> the plugins you've installed."
+msgstr ""
+"Bây giờ hãy <strong>hoàn tất thiết lập</strong> plugin mà bạn đã cài đặt."
+
+#: includes/Admin/Assets.php:236
+msgid "Onboarding"
+msgstr "Nhập môn"
+
+#: includes/Admin/Assets.php:172 includes/Admin/Onboarding/Onboarding.php:287
+msgid "Online store setup"
+msgstr "Thiết lập cửa hàng trực tuyến"
+
+#: includes/Admin/Assets.php:362
+msgid ""
+"Opt-in to receive tips, discounts, and recommendations from the WooCommerce "
+"team directly in your inbox."
+msgstr ""
+"Chọn tham gia để nhận các mẹo, giảm giá và đề xuất trực tiếp đến hộp thư từ "
+"đội ngũ WooCommerce."
+
+#: includes/Admin/Assets.php:323
+msgid "Or use payment plugins"
+msgstr "Hoặc dùng các plugin thanh toán"
+
+#: includes/Admin/Assets.php:324
+msgid "Or use shipping plugins"
+msgstr "Hoặc dùng các plugin vận chuyển"
+
+#: includes/Admin/Assets.php:290
+msgid "Other"
+msgstr "Khác"
+
+#: includes/Admin/Assets.php:497
+#, fuzzy
+msgid "Overview"
+msgstr "Tổng quan"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:41
+msgid "Page title:"
+msgstr "Tiêu đề trang:"
+
+#: includes/Admin/Assets.php:282
+msgid "Payment plugins"
+msgstr "Plugin thanh toán"
+
+#: includes/Admin/Assets.php:286
+msgid "Payment settings"
+msgstr "Thiết lập thanh toán"
+
+#: includes/Admin/Onboarding/PluginManager.php:27
+msgid ""
+"PayPal's latest complete payments processing solution. Accept PayPal, Pay "
+"Later, credit/debit cards, alternative digital wallets local payment types "
+"and bank accounts."
+msgstr ""
+"Giải pháp xử lý thanh toán hoàn chỉnh mới nhất của PayPal. Chấp nhận PayPal, "
+"Pay Later, thẻ tín dụng/ghi nợ, các loại thanh toán ví điện tử tại địa "
+"phương và tài khoản ngân hàng."
+
+#: includes/Admin/Assets.php:405
+msgid "Pending email verification"
+msgstr "Đang chờ xác minh email"
+
+#: includes/Admin/Assets.php:406
+msgid "Pending phone verification"
+msgstr "Đang chờ xác minh số điện thoại"
+
+#: includes/Admin/Assets.php:487
+#, fuzzy
+msgid "PHP version"
+msgstr "Phiên bản PHP"
+
+#: includes/Admin/Assets.php:315
+msgid "Pickup cost"
+msgstr "Chi phí nhận hàng"
+
+#: includes/Admin/Assets.php:509
+#, fuzzy
+msgid "Plan"
+msgstr "Kế hoạch"
+
+#: includes/Admin/Assets.php:506
+#, fuzzy
+msgid "Plan essentials"
+msgstr "Những nội dung cơ bản của kế hoạch"
+
+#: includes/Admin/Assets.php:204
+msgid "Play on YouTube"
+msgstr "Xem trên YouTube"
+
+#: includes/Admin/Assets.php:157
+msgid "Plugin activation failed"
+msgstr "Kích hoạt plugin thất bại"
+
+#: includes/Helper.php:316
+msgid "Plugin directory not found"
+msgstr "Không tìm thấy thư mục plugin"
+
+#: includes/Admin/Assets.php:153
+msgid "Plugin has been succesfully installed and activated"
+msgstr "Plugin đã cài đặt và kích hoạt thành công"
+
+#: includes/Admin/Assets.php:155
+msgid "Plugin installation failed"
+msgstr "Cài đặt plugin thất bại"
+
+#: includes/Helper.php:331
+msgid "Plugin main file not found"
+msgstr "Không tìm thấy tệp chính plugin"
+
+#: includes/Admin/Assets.php:426
+#, fuzzy
+msgid "plugin selected"
+msgstr "đã chọn plugin"
+
+#: includes/Admin/Assets.php:152
+msgid "Plugin sucessfully activated"
+msgstr "Plugin đã kích hoạt thành công"
+
+#: includes/Admin/Assets.php:150
+msgid "Plugin sucessfully installed"
+msgstr "Plugin đã cài đặt thành công"
+
+#: includes/Admin/Assets.php:490
+#, fuzzy
+msgid "Plugins"
+msgstr "Plugin"
+
+#: includes/Admin/Assets.php:443
+#, fuzzy
+msgid "Plugins add new features and functionality to your WordPress site."
+msgstr ""
+"Các plugin bổ sung các tính năng và chức năng mới cho trang WordPress của "
+"bạn."
+
+#: includes/Admin/Assets.php:427
+#, fuzzy
+msgid "plugins selected"
+msgstr "các plugin đã chọn"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PreviewPageButton.js:37
+msgid "Preview"
+msgstr "Xem trước"
+
+#: includes/Admin/Assets.php:369
+msgid "Preview site"
+msgstr "Xem trước trang"
+
+#: includes/Admin/Assets.php:173
+msgid "Preview website"
+msgstr "Xem trước trang web"
+
+#: includes/Admin/Onboarding/Onboarding.php:462
+msgid "Promote products on your site"
+msgstr "Quảng bá sản phẩm trên trang của bạn"
+
+#: includes/Admin/Assets.php:330
+msgid "Publish the page"
+msgstr "Xuất bản trang"
+
+#: includes/Admin/Assets.php:289
+msgid "Recommended for you"
+msgstr "Đề xuất dành cho bạn"
+
+#: includes/Admin/Assets.php:414
+msgid "Recommended plugins"
+msgstr "Các plugin được đề xuất"
+
+#: includes/Admin/Assets.php:391
+msgid "Registered at another provider"
+msgstr "Đã đăng ký tại nhà cung cấp khác"
+
+#: includes/Admin/Assets.php:394
+msgid "Registering"
+msgstr "Đang đăng ký"
+
+#: includes/Admin/Assets.php:539
+#, fuzzy
+msgid "Registering your domain"
+msgstr "Đăng ký tên miền của bạn"
+
+#: includes/Admin/Assets.php:503
+#, fuzzy
+msgid "Registration"
+msgstr "Đăng ký"
+
+#: includes/Admin/Assets.php:393
+msgid "Registration didn't work"
+msgstr "Đăng ký không thành công"
+
+#: includes/Admin/Assets.php:441
+msgid "Remind me later"
+msgstr "Nhắc tôi sau nhé"
+
+#: includes/Admin/Assets.php:377
+msgid "Renew"
+msgstr "Làm mới"
+
+#: includes/Admin/Assets.php:505
+#, fuzzy
+msgid "Resources"
+msgstr "Tài nguyên"
+
+#: includes/Admin/Assets.php:401
+msgid "Restore"
+msgstr "Khôi phục"
+
+#: includes/Admin/Assets.php:464
+#, fuzzy
+msgid "Retrieve detailed information about my WordPress site"
+msgstr "Lấy thông tin chi tiết về trang WordPress của tôi"
+
+#: includes/Admin/Assets.php:489
+#, fuzzy
+msgid "Review"
+msgstr "Đánh giá"
+
+#: includes/Admin/Assets.php:535
+#, fuzzy
+msgid "Reviewing your domain"
+msgstr "Kiểm tra tên miền của bạn"
+
+#: includes/Admin/Assets.php:276 includes/Admin/Onboarding/WelcomeCards.php:27
+msgid "Run an Amazon Affiliate site"
+msgstr "Chạy một trang Amazon Affiliate"
+
+#: includes/Admin/Assets.php:177
+msgid "Run email marketing campaigns"
+msgstr "Chạy chiến dịch tiếp thị email"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:62
+msgid "Save"
+msgstr "Lưu"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:59
+msgid "Saving"
+msgstr "Đang lưu"
+
+#: includes/Admin/Assets.php:471
+#, fuzzy
+msgid "Search blog posts"
+msgstr "Tìm kiếm bài viết trên blog"
+
+#: includes/Admin/Assets.php:425
+msgid "Search for a plugin"
+msgstr "Tìm kiếm plugin"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/SearchBar.js:7
+#: gutenberg/edit-pages-panel/src/components/SearchBar.js:8
+msgid "Search pages"
+msgstr "Trang tìm kiếm"
+
+#: includes/Admin/Assets.php:472
+#, fuzzy
+msgid "Search posts on my WordPress website"
+msgstr "Tìm kiếm các bài viết trên trang web WordPress của tôi"
+
+#: includes/Admin/Assets.php:482
+#, fuzzy
+msgid "Search WooCommerce orders for my store"
+msgstr "Tìm kiếm các đơn hàng WooCommerce của cửa hàng tôi"
+
+#: includes/Admin/Assets.php:466
+#, fuzzy
+msgid "Search WordPress users on my website"
+msgstr "Tìm kiếm người dùng WordPress trên trang web của tôi"
+
+#: includes/Admin/Onboarding/PluginManager.php:36
+msgid ""
+"Securely accept payments, synchronize sales, and seamlessly manage inventory "
+"and product data between WooCommerce and Square POS."
+msgstr ""
+"Chấp nhận thanh toán bảo mật, đồng bộ hóa doanh số, dễ dàng quản lý dữ liệu "
+"sản phẩm và kho giữa WooCommerce và Square POS."
+
+#: includes/Admin/Assets.php:451
+#, fuzzy
+msgid "See all steps"
+msgstr "Xem tất cả các bước"
+
+#: includes/Admin/Assets.php:485
+#, fuzzy
+msgid "See details"
+msgstr "Xem chi tiết"
+
+#: includes/Admin/Assets.php:416
+msgid "Select all"
+msgstr "Chọn tất cả"
+
+#: includes/Admin/Assets.php:420
+msgid "Select one for best experience"
+msgstr "Chọn một tùy chọn để có trải nghiệm tốt nhất"
+
+#: includes/Admin/Assets.php:417
+msgid "Selected plugins conflict with each other"
+msgstr "Các plugin được chọn xung đột với nhau"
+
+#: includes/Admin/Onboarding/Onboarding.php:567
+msgid ""
+"Sell products, services and digital downloads. Set up and customize each "
+"item to fit your business needs."
+msgstr ""
+"Bán sản phẩm, dịch vụ và sản phẩm số tải về. Thiết lập và tùy chỉnh mỗi vật "
+"phẩm để phù hợp nhu cầu kinh doanh."
+
+#: includes/Admin/Assets.php:193
+msgid ""
+"Sell products, services, and digital downloads. Set up and customize each "
+"item to fit your business needs."
+msgstr ""
+"Bán sản phẩm, dịch vụ và sản phẩm số tải về. Thiết lập và tùy chỉnh mỗi vật "
+"phẩm để phù hợp nhu cầu kinh doanh."
+
+#: includes/Admin/Onboarding/Onboarding.php:704
+#, fuzzy
+msgid "Set up"
+msgstr "Thiết lập"
+
+#: includes/Admin/Onboarding/WelcomeCards.php:17
+msgid "Set up an online store"
+msgstr "Thiết lập cửa hàng trực tuyến"
+
+#: includes/Admin/Onboarding/Onboarding.php:699
+msgid "Set up Google Site Kit"
+msgstr "Thiết lập Google Site Kit"
+
+#: includes/Admin/Assets.php:190 includes/Admin/Onboarding/Onboarding.php:598
+msgid "Set up payment method"
+msgstr "Thiết lập phương thức thanh toán"
+
+#: includes/Admin/Assets.php:287 includes/Admin/Onboarding/Onboarding.php:594
+msgid "Set up payments"
+msgstr "Thiết lập thanh toán"
+
+#: includes/Admin/Onboarding/Onboarding.php:645
+#, fuzzy
+msgid "Set up professional email to build trust with your customers."
+msgstr ""
+"Thiết lập địa chỉ email chuyên nghiệp để xây dựng lòng tin với khách hàng."
+
+#: includes/Admin/Assets.php:332
+msgid "Set up shipping"
+msgstr "Thiết lập vận chuyển"
+
+#: includes/Admin/Onboarding/Onboarding.php:618
+msgid "Set up shipping method"
+msgstr "Thiết lập phương thức vận chuyển"
+
+#: includes/Admin/Assets.php:331
+msgid "Set up Site Kit"
+msgstr "Thiết lập Site Kit"
+
+#: includes/Admin/Onboarding/Onboarding.php:489
+msgid "Set up your online store"
+msgstr "Thiết lập website bán hàng"
+
+#: includes/Admin/Assets.php:321
+msgid "Set up your site"
+msgstr "Thiết lập trang web"
+
+#: includes/Admin/Assets.php:449
+#, fuzzy
+msgid "Set up your website"
+msgstr "Thiết lập trang web của bạn"
+
+#: includes/Admin/Assets.php:148
+msgid "Setting up..."
+msgstr "Cài đặt..."
+
+#: includes/Admin/Onboarding/WelcomeCards.php:19
+msgid ""
+"Setup <strong>WooCommerce</strong>, add products or services, and start "
+"selling today."
+msgstr ""
+"Thiết lập WooCommerce, thêm sản phẩn hoặc dịch vụ và bắt đầu bán hàng ngay "
+"hôm nay."
+
+#: includes/Admin/Assets.php:194
+msgid "Setup Google Site Kit"
+msgstr "Thiết lập Google Site Kit"
+
+#: includes/Admin/Assets.php:189 includes/Admin/Assets.php:227
+msgid "Setup my online store"
+msgstr "Thiết lập website bán hàng"
+
+#: includes/Admin/Assets.php:233
+msgid "Setup website"
+msgstr "Thiết lập trang web"
+
+#: includes/Admin/Assets.php:205
+msgid ""
+"Share your referral link with friends and family and <strong>receive 20% "
+"commission</strong> for every successful referral."
+msgstr ""
+"Chia sẻ đường dẫn giới thiệu với bạn bè, gia đình và <strong>nhận 20% hoa "
+"hồng</strong> cho mỗi giới thiệu thành công."
+
+#: includes/Admin/Assets.php:179
+msgid "Ship products with ease"
+msgstr "Vận chuyển sản phẩm dễ dàng"
+
+#: includes/Admin/Assets.php:314
+msgid "Shipping cost"
+msgstr "Phí vận chuyển"
+
+#: includes/Admin/Assets.php:320
+msgid "Shipping method saved successfully!"
+msgstr "Đã lưu thành công phương thức vận chuyển!"
+
+#: includes/Admin/Assets.php:180
+msgid "Shipping methods"
+msgstr "Phương thức vận chuyển"
+
+#: includes/Admin/Assets.php:304
+msgid "Shipping option"
+msgstr "Tùy chọn vận chuyển"
+
+#: includes/Admin/Assets.php:283
+msgid "Shipping plugins"
+msgstr "Plugin vận chuyển"
+
+#: includes/Admin/Assets.php:301
+msgid "Shipping settings"
+msgstr "Thiết lập vận chuyển"
+
+#: includes/Rest/WooRoutes.php:45
+msgid "Shop locale is empty, please setup store first"
+msgstr "Cửa hàng địa phương hiện đang trống, vui lòng thiết lập cửa hàng trước"
+
+#: includes/Admin/Assets.php:237
+msgid "Show list"
+msgstr "Hiển thị danh sách"
+
+#: includes/Admin/Onboarding/PluginManager.php:51
+msgid ""
+"Simpaisa is providing Easy To Integrate Jazzcash & Easypaisa Digital Payment "
+"Services."
+msgstr ""
+"Simpaisa cung cấp dịch vụ thanh toán kỹ thuật số Jazzcash & Easypaisa dễ "
+"dàng tích hợp."
+
+#: includes/Admin/Assets.php:226
+msgid "Skip"
+msgstr "Bỏ qua"
+
+#: includes/Admin/Assets.php:429
+#, fuzzy
+msgid "Skipped"
+msgstr "Bỏ qua"
+
+#: includes/Admin/Assets.php:409
+msgid "Something went wrong"
+msgstr "Có sự cố đã xảy ra"
+
+#: includes/Rest/StepRoutes.php:210
+msgid "Sorry, there are activation errors."
+msgstr "Xin lỗi, đã có lỗi kích hoạt."
+
+#: includes/Rest/StepRoutes.php:96 includes/Rest/StepRoutes.php:185
+#: includes/Rest/StepRoutes.php:196 includes/Rest/StepRoutes.php:247
+#: includes/Rest/StepRoutes.php:334 includes/Rest/StepRoutes.php:350
+#: includes/Rest/WooRoutes.php:51 includes/Rest/WooRoutes.php:94
+msgid "Sorry, there are validation errors."
+msgstr "Xin lỗi, đã có lỗi xác thực."
+
+#: includes/Admin/Menu.php:151
+#, fuzzy
+msgid "Sorry, you are not allowed to access this page."
+msgstr "Xin lỗi, bạn không được phép truy cập trang này."
+
+#: includes/Admin/Assets.php:284
+#| msgid "Started creating your site"
+msgid "Start creating your site"
+msgstr "Bắt đầu tạo trang web"
+
+#: includes/Admin/Assets.php:196
+msgid "Start earning"
+msgstr "Bắt đầu kiếm tiền"
+
+#: includes/Admin/Onboarding/Onboarding.php:466
+msgid "Start promoting"
+msgstr "Bắt đầu quảng bá"
+
+#: includes/Admin/Onboarding/Onboarding.php:464
+msgid ""
+"Start promoting affiliate products and earn rewards. It’s quick and easy to "
+"get started."
+msgstr ""
+"Bắt đầu quảng bá sản phẩm liên kết và kiếm thưởng. Bắt đầu nhanh chóng và dễ "
+"dàng."
+
+#: includes/Rest/StepRoutes.php:116
+msgid "Step category and/or step does not exist."
+msgstr "Danh mục bước và/hoặc bước không tồn tại"
+
+#: includes/Admin/Assets.php:450
+#, fuzzy
+msgid "steps completed"
+msgstr "các bước đã hoàn thành"
+
+#: includes/Admin/Assets.php:510
+#, fuzzy
+msgid "Storage"
+msgstr "Lưu trữ"
+
+#: includes/Admin/Assets.php:561
+#, fuzzy
+msgid "Storage is almost full"
+msgstr "Dung lượng lưu trữ gần đầy rồi"
+
+#: includes/Admin/Assets.php:563
+#, fuzzy
+msgid "Storage limit reached"
+msgstr "Đã đạt đến giới hạn dung lượng lưu trữ"
+
+#: includes/WooCommerce/SetupHandler.php:53
+msgid "Store location locale not found"
+msgstr "Không tìm thấy vị trí cửa hàng địa phương"
+
+#: includes/Admin/Assets.php:437
+msgid "Summarize your store or site performance"
+msgstr "Tóm tắt hiệu suất của cửa hàng hoặc trang web của bạn"
+
+#: includes/Admin/Assets.php:386
+msgid "Suspended"
+msgstr "Đã tạm ngưng"
+
+#: includes/Admin/Onboarding/PluginManager.php:24
+msgid "Take credit card payments on your store using Stripe."
+msgstr "Chấp nhận thanh toán thẻ tín dụng trên cửa hàng bằng Stripe"
+
+#: includes/Admin/Assets.php:224
+msgid "Take me there"
+msgstr "Đưa tôi đến đó"
+
+#: includes/Admin/Assets.php:292
+msgid "Take payments in cash upon delivery."
+msgstr "Thanh toán tiền mặt khi giao hàng."
+
+#: includes/Admin/Assets.php:294
+msgid "Take payments via bank transfer."
+msgstr "Thanh toán qua chuyển khoản ngân hàng."
+
+#: includes/Admin/Assets.php:363
+msgid "Tell us a bit about your business"
+msgstr "Nói cho chúng tôi biết một ít về doanh nghiệp của bạn"
+
+#: includes/Admin/Assets.php:389
+msgid "Temporary"
+msgstr "Tạm thời"
+
+#: includes/Admin/Assets.php:523
+#, fuzzy
+msgid "Temporary domain expired"
+msgstr "Tên miền tạm thời đã hết hạn"
+
+#: includes/Admin/Assets.php:169
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Amazing Friday</span> sale!"
+msgstr ""
+"Giảm giá <span style=\"color: #8C85FF\">Amazing Friday</span> lớn chưa từng "
+"có!"
+
+#: includes/Admin/Assets.php:167
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Black Friday</span> sale!"
+msgstr ""
+"Giảm giá <span style=\"color: #8C85FF\">Thứ Sáu Đen</span> lớn chưa từng có!"
+
+#: includes/Admin/Assets.php:170
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Blessed Friday</span> sale!"
+msgstr ""
+"Giảm giá <span style=\"color: #8C85FF\">Thứ Sáu May Mắn</span> lớn chưa từng "
+"có!"
+
+#: includes/Admin/Assets.php:166
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Cyber Monday</span> sale!"
+msgstr ""
+"Giảm giá <span style=\"color: #8C85FF\">Thứ Hai Điện Tử</span> lớn chưa từng "
+"có!"
+
+#: includes/Admin/Assets.php:171
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">End of the year</span> sale!"
+msgstr ""
+"Giảm giá <span style=\"color: #8C85FF\">Cuối năm</span> lớn chưa từng có!"
+
+#: includes/Admin/Assets.php:168
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">White Friday</span> sale!"
+msgstr ""
+"Giảm giá <span style=\"color: #8C85FF\">Thứ Sáu Trắng</span> lớn chưa từng "
+"có!"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:81
+#, fuzzy, php-format
+#| msgid ""
+#| "The Hostinger Easy Onboarding plugin requires minimum PHP version of <b>"
+#| "%s</b>. "
+msgid "The Hostinger Hub plugin requires minimum PHP version of <b>%s</b>. "
+msgstr ""
+"Plugin Hostinger Nhập môn Dễ dàng yêu cầu tối thiểu phiên bản PHP <b>%s</b>."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:49
+msgid "The page was deleted!"
+msgstr "Trang đã bị xóa!"
+
+#: includes/Admin/Onboarding/PluginManager.php:54
+msgid "The plugin allows you to accept digital payments from Satispay users."
+msgstr ""
+"Plugin này cho phép bạn chấp nhận thanh toán kỹ thuật số từ người dùng "
+"Satispay."
+
+#: includes/Admin/Assets.php:530
+#, fuzzy
+msgid ""
+"The renewal window has passed, but you can still recover your domain for a "
+"limited time for an extra fee. Restore it now before it’s released to the "
+"public."
+msgstr ""
+"Thời hạn gia hạn đã hết, nhưng bạn vẫn có thể khôi phục tên miền của mình "
+"trong một khoảng thời gian giới hạn với một khoản phí bổ sung. Hãy khôi phục "
+"tên miền ngay bây giờ trước khi nó được đưa ra công khai."
+
+#: includes/Admin/Assets.php:524
+#, fuzzy
+msgid ""
+"The temporary address for your website has expired and is no longer working. "
+"Connect your own domain to make your site reachable again."
+msgstr ""
+"Địa chỉ tạm thời của trang web của bạn đã hết hạn và không còn hoạt động nữa."
+" Hãy kết nối tên miền riêng của bạn để trang web có thể truy cập được trở "
+"lại."
+
+#: includes/Admin/Onboarding/PluginManager.php:76
+msgid ""
+"The USPS Simple plugin calculates rates for domestic shipping dynamically "
+"using USPS API during checkout."
+msgstr ""
+"Plugin USPS Simple tính toán chi phí linh động cho vận chuyển nội địa bằng "
+"API USPS trong khi thanh toán."
+
+#: includes/Admin/Assets.php:156
+msgid "Theme activation failed"
+msgstr "Kích hoạt chủ đề thất bại"
+
+#: includes/Admin/Assets.php:145
+msgid "Theme has been succesfully activated"
+msgstr "Chủ đề đã kích hoạt thành công"
+
+#: includes/Admin/Assets.php:146
+msgid "Theme has been succesfully installed"
+msgstr "Chủ đề đã cài đặt thành công"
+
+#: includes/Admin/Assets.php:147
+msgid "Theme has been succesfully installed and activated"
+msgstr "Chủ đề đã cài đặt và kích hoạt thành công"
+
+#: includes/Admin/Assets.php:154
+msgid "Theme installation failed"
+msgstr "Cài đặt chủ đề thất bại"
+
+#: includes/Admin/Assets.php:151
+msgid "Theme sucessfully activated"
+msgstr "Kích hoạt chủ đề thành công"
+
+#: includes/Admin/Assets.php:149
+msgid "Theme sucessfully installed"
+msgstr "Cài đặt chủ đề thành công"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:62
+msgid "There was an error."
+msgstr "Đã xảy ra lỗi."
+
+#: includes/Admin/Onboarding/PluginManager.php:57
+msgid ""
+"This enables you to accept various payments via Xendit with just a few "
+"clicks."
+msgstr ""
+"Điều này cho phép bạn chấp nhận các nhiều hình thức thanh toán thông qua "
+"Xendit chỉ với vài nhấp chuột."
+
+#: includes/Admin/Onboarding/PluginManager.php:73
+msgid ""
+"This extension gives you the possibility to use the Colissimo shipping "
+"methods in WooCommerce"
+msgstr ""
+"Bản mở rộng này giúp bạn có thể sử dụng phương thức vận chuyển Colissimo "
+"trong WooCommerce"
+
+#: includes/Admin/Assets.php:368
+msgid "This field is required"
+msgstr "Trường này là bắt buộc"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:41
+msgid "Title"
+msgstr "Tiêu đề"
+
+#: includes/Admin/Assets.php:258
+msgid ""
+"To upload a new image, click on Add New button on the Media Library page and "
+"select files."
+msgstr ""
+"Để tải ảnh mới lên, nhấp vào nút Thêm mới trên trang Thư viên Phương tiện và "
+"chọn tệp."
+
+#: includes/Admin/Assets.php:403
+msgid "Transfer"
+msgstr "Chuyển nhượng"
+
+#: includes/Admin/Assets.php:404
+msgid "Try again"
+msgstr "Thử lại"
+
+#: includes/Admin/Assets.php:423
+msgid "Try another search term."
+msgstr "Hãy thử cụm từ tìm kiếm khác."
+
+#: includes/Admin/Assets.php:181
+msgid "Try Omnisend"
+msgstr "Thử Omnisend"
+
+#: includes/Admin/Onboarding/Onboarding.php:517
+msgid "Turn on"
+msgstr "Bật"
+
+#: includes/Admin/Assets.php:160
+msgid "Turn site visitors into loyal customers"
+msgstr "Biến khách truy cập trang web thành khách hàng trung thành"
+
+#: includes/Admin/Onboarding/Onboarding.php:380
+msgid "Turn site visitors into subscribers"
+msgstr "Biến khách truy cập trang web thành người đăng ký"
+
+#: includes/Admin/Assets.php:238
+msgid "Tutorials"
+msgstr "Hướng dẫn"
+
+#: includes/Admin/Assets.php:455
+#, fuzzy
+msgid "Type what you’re looking for or ask a question"
+msgstr "Hãy nhập từ khóa bạn đang tìm kiếm hoặc đặt câu hỏi"
+
+#: includes/Errors.php:31
+msgid "Unknown error code."
+msgstr "Mã lỗi không rõ."
+
+#: includes/Admin/Assets.php:493
+#, fuzzy
+msgid "Up to date"
+msgstr "Cập nhật mới nhất"
+
+#: includes/Admin/Assets.php:491
+#, fuzzy
+msgid "update"
+msgstr "cập nhật"
+
+#: includes/Admin/Assets.php:476
+#, fuzzy
+msgid "Update a post category on my WordPress website"
+msgstr "Cập nhật danh mục bài viết trên trang web WordPress của tôi"
+
+#: includes/Admin/Assets.php:474
+#, fuzzy
+msgid "Update a post tag on my WordPress website"
+msgstr "Cập nhật thẻ bài viết trên trang web WordPress của tôi"
+
+#: includes/Admin/Assets.php:462
+#, fuzzy
+msgid "Update an existing page on my WordPress website"
+msgstr "Cập nhật một trang hiện có trên trang web WordPress của tôi"
+
+#: includes/Admin/Assets.php:470
+#, fuzzy
+msgid "Update an existing post on my WordPress site"
+msgstr "Cập nhật một bài đăng hiện có trên trang WordPress của tôi"
+
+#: includes/Admin/Assets.php:469
+#, fuzzy
+msgid "Update blog post"
+msgstr "Cập nhật bài viết trên blog"
+
+#: includes/Admin/Assets.php:475
+#, fuzzy
+msgid "Update post category"
+msgstr "Cập nhật danh mục bài viết"
+
+#: includes/Admin/Assets.php:473
+#, fuzzy
+msgid "Update post tag"
+msgstr "Cập nhật thẻ bài viết"
+
+#: includes/Admin/Assets.php:461
+#, fuzzy
+msgid "Update WordPress page"
+msgstr "Cập nhật trang WordPress"
+
+#: includes/Admin/Assets.php:492
+#, fuzzy
+msgid "updates"
+msgstr "cập nhật"
+
+#: includes/Admin/Assets.php:215 includes/Admin/Assets.php:257
+msgid "Upload an image"
+msgstr "Tải ảnh lên"
+
+#: includes/Admin/Assets.php:208 includes/Admin/Assets.php:222
+msgid "Upload your logo"
+msgstr "Tải logo lên"
+
+#: includes/Admin/Onboarding/Onboarding.php:186
+#, fuzzy
+msgid ""
+"Use AI to build your website in minutes — just answer a few questions and "
+"we'll generate a site tailored to your needs."
+msgstr ""
+"Sử dụng trí tuệ nhân tạo (AI) để tạo trang web của bạn chỉ trong vài phút — "
+"chỉ cần trả lời một vài câu hỏi và chúng tôi sẽ tạo ra một trang web phù hợp "
+"với nhu cầu của bạn."
+
+#: includes/Admin/Hooks.php:386
+msgid ""
+"Use the special discount code <b>ONLYHOSTINGER30</b> to get 30% off on "
+"Omnisend for 6 months when you upgrade."
+msgstr ""
+"Sử dụng mã giảm giá đặc biệt <b>ONLYHOSTINGER30</b> để nhận giảm giá 30% "
+"trên Omnisend cho 6 tháng khi bạn nâng cấp."
+
+#: includes/Admin/Assets.php:521
+#, fuzzy
+msgid "Using a temporary domain"
+msgstr "Sử dụng tên miền tạm thời"
+
+#: includes/Admin/Assets.php:407
+msgid "Verify phone"
+msgstr "Xác minh số điện thoại"
+
+#: includes/Admin/Assets.php:547
+#, fuzzy
+msgid "Verify your email address"
+msgstr "Xác minh địa chỉ email của bạn"
+
+#: includes/Admin/Assets.php:549
+#, fuzzy
+msgid "Verify your phone number"
+msgstr "Xác minh số điện thoại của bạn"
+
+#: includes/Admin/Assets.php:358
+#, fuzzy
+msgid "Version"
+msgstr "Phiên bản"
+
+#: includes/Admin/Hooks.php:584
+msgid "View checklist"
+msgstr "Xem danh sách kiểm tra"
+
+#: includes/Admin/Assets.php:245
+msgid "View completed"
+msgstr "Xem đã hoàn thành"
+
+#: includes/Admin/Assets.php:318
+msgid "View less"
+msgstr "Thu gọn"
+
+#: includes/Admin/Onboarding/Onboarding.php:498
+msgid "View list"
+msgstr "Xem danh sách"
+
+#: includes/Admin/Assets.php:317
+msgid "View more"
+msgstr "Xem thêm"
+
+#: includes/Admin/Assets.php:243
+msgid "View plugins"
+msgstr "Xem plugin"
+
+#: includes/Admin/Assets.php:444
+#, fuzzy
+msgid "Visit site"
+msgstr "Truy cập trang web"
+
+#: includes/Admin/Assets.php:198
+msgid "Wait for domain propagation"
+msgstr "Chờ tên miền lan truyền"
+
+#: includes/Errors.php:20
+msgid ""
+"We apologize for the inconvenience. The AI content generation process "
+"encountered a server error. Please try again later, and if the issue "
+"persists, kindly contact our support team for assistance."
+msgstr ""
+"Chúng tôi xin lỗi vì sự bất tiện. Quá trình tạo nội dung AI đã gặp lỗi máy "
+"chủ. Vui lòng thử lại sau, và nếu vấn đề vẫn tiếp tục xảy ra, hãy liên hệ "
+"đội hỗ trợ của chúng tôi để được giúp đỡ."
+
+#: includes/Admin/Assets.php:552
+#, fuzzy
+msgid ""
+"We couldn’t determine the current status of your domain. Refresh the page, "
+"or contact support if this keeps happening."
+msgstr ""
+"Chúng tôi không thể xác định được tình trạng hiện tại của tên miền của bạn. "
+"Vui lòng làm mới trang hoặc liên hệ với bộ phận hỗ trợ nếu tình trạng này "
+"tiếp tục xảy ra."
+
+#: includes/Admin/Assets.php:538
+#, fuzzy
+msgid ""
+"We couldn’t register your domain. Please try again, and contact support if "
+"the problem continues."
+msgstr ""
+"Chúng tôi không thể đăng ký tên miền của bạn. Vui lòng thử lại và liên hệ "
+"với bộ phận hỗ trợ nếu sự cố vẫn tiếp diễn."
+
+#: includes/Admin/Assets.php:364 includes/Admin/Onboarding/Onboarding.php:543
+msgid "We'll use this information to help you set up your store faster."
+msgstr ""
+"Chúng tôi sẽ dùng thông tin này để hỗ trợ bạn thiết lập cửa hàng nhanh hơn."
+
+#: includes/Admin/Onboarding/Onboarding.php:250
+msgid "Website setup"
+msgstr "Thiết lập trang web"
+
+#: includes/Admin/Assets.php:210
+msgid "Website URL"
+msgstr "URL trang web"
+
+#: includes/Admin/Assets.php:454
+#, fuzzy
+msgid "Welcome back"
+msgstr "Chào mừng trở lại"
+
+#: includes/Admin/Assets.php:366
+msgid "Welcome to WordPress!"
+msgstr "Chào mừng đến WordPress!"
+
+#: includes/Admin/Assets.php:536
+#, fuzzy
+msgid ""
+"We’re checking the details of your domain registration. This is usually "
+"quick, and we’ll let you know once it’s done."
+msgstr ""
+"Chúng tôi đang kiểm tra thông tin chi tiết về việc đăng ký tên miền của bạn. "
+"Quá trình này thường diễn ra nhanh chóng, và chúng tôi sẽ thông báo cho bạn "
+"ngay khi hoàn tất."
+
+#: includes/Admin/Assets.php:544
+#, fuzzy
+msgid "We’re loading your domain details. This will only take a moment."
+msgstr ""
+"Chúng tôi đang tải thông tin tên miền của bạn. Quá trình này sẽ chỉ mất một "
+"lát."
+
+#: includes/Admin/Assets.php:540
+#, fuzzy
+msgid ""
+"We’re registering your domain now. This usually takes a few minutes, so no "
+"action is needed right now."
+msgstr ""
+"Chúng tôi đang tiến hành đăng ký tên miền của bạn. Quá trình này thường mất "
+"vài phút, vì vậy hiện tại bạn không cần thực hiện bất kỳ thao tác nào."
+
+#: includes/Admin/Assets.php:185
+msgid "What type of products or services will you sell?"
+msgstr "Bạn sẽ bán loại sản phẩm hoặc dịch vụ gì?"
+
+#: includes/Admin/Assets.php:184
+msgid "Where is your store located?"
+msgstr "Cửa hàng của bạn ở đâu?"
+
+#: includes/Admin/Assets.php:354
+msgid "WordPress tutorials"
+msgstr "Hướng dẫn WordPress"
+
+#: includes/Admin/Assets.php:486
+#, fuzzy
+msgid "WordPress version"
+msgstr "Phiên bản WordPress"
+
+#: includes/Admin/Assets.php:360
+#, fuzzy
+msgid "WP tutorials"
+msgstr "Hướng dẫn về WordPress"
+
+#: includes/Admin/Assets.php:334
+msgid "Yes, skip step"
+msgstr "Có, bỏ qua bước"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:85
+#, php-format
+msgid "You are running <b>%s</b> PHP version."
+msgstr "Bạn đang chạy phiên bản PHP <b>%s</b>"
+
+#: includes/Admin/Assets.php:322
+msgid ""
+"You can also set up a shipping method without installing additional plugins."
+msgstr ""
+"Bạn cũng có thể thiết lập phương thức vận chuyển mà không cần cài thêm "
+"plugin."
+
+#: includes/Admin/Assets.php:201
+#| msgid ""
+#| "You can connect domain to Hostinger by changing the nameservers. "
+#| "Different domain providers are have unique procedures for changing "
+#| "nameservers. Here are Hostinger's nameservers:"
+msgid ""
+"You can connect a domain to Hostinger by changing the nameservers. Different "
+"domain providers are have unique procedures for changing nameservers. Here "
+"are Hostinger's nameservers:"
+msgstr ""
+"Bạn có thể kết nối tên miền đến Hostinger bằng cách thay đổi máy chủ tên "
+"miền. Các nhà cung cấp tên miền khác nhau sẽ có các thủ tục riêng biệt để "
+"thay đổi máy chủ tên miền. Đây là máy chủ tên miền của Hostinger:"
+
+#: includes/Admin/Assets.php:254
+msgid ""
+"You can see the whole post in the editor. Find the description part and "
+"change it to your preferences."
+msgstr ""
+"Bạn có thể xem toàn bộ bài đăng trong trình chỉnh sửa. Tìm phần mô tả và "
+"thay đổi nó theo ý thích."
+
+#: includes/Admin/Assets.php:526
+#, fuzzy
+msgid ""
+"You haven’t added a domain to your website. Buy or connect one to give your "
+"site its own web address."
+msgstr ""
+"Bạn chưa thêm tên miền vào trang web của mình. Hãy mua hoặc kết nối một tên "
+"miền để trang web của bạn có địa chỉ web riêng."
+
+#: includes/Admin/Assets.php:212
+msgid ""
+"You need to purchase a domain for your website before the preview domain "
+"becomes inaccessible. Find a desired website name using a <a style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\" target=\"_blank\" "
+"href=\"https://hpanel.hostinger.com/domains/domain-checker\" >domain name "
+"searcher.</a >"
+msgstr ""
+"Bạn cần mua tên miền cho trang web trước khi tên miền xem trước không thể "
+"truy cập được nữa. Tìm tên trang web ưa thích bằng <a style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\" target=\"_blank\" "
+"href=\"https://hpanel.hostinger.com/domains/domain-checker\" >công cụ tìm "
+"kiếm tên miền</a >."
+
+#: includes/Admin/Assets.php:165
+#| msgid "You’ll love these great deals that were handpicked just for you."
+msgid "You'll love these great deals that were handpicked just for you."
+msgstr ""
+"Bạn chắc chắn sẽ thích các ưu đãi đặc biệt được chọn riêng dành cho bạn."
+
+#: includes/Admin/Assets.php:244
+#| msgid "You’re done setting up your online store!"
+msgid "You're done setting up your online store!"
+msgstr "Bạn đã hoàn tất thiết lập website bán hàng!"
+
+#: includes/Admin/Assets.php:183
+msgid "Your business email"
+msgstr "Email doanh nghiệp của bạn"
+
+#: includes/Admin/Assets.php:572
+#, fuzzy
+msgid ""
+"Your database has reached its size limit. Clean up unused data or upgrade "
+"your plan so your website can keep running smoothly."
+msgstr ""
+"Cơ sở dữ liệu của bạn đã đạt đến giới hạn dung lượng. Hãy dọn dẹp dữ liệu "
+"không sử dụng hoặc nâng cấp gói dịch vụ để trang web của bạn có thể tiếp tục "
+"hoạt động trơn tru."
+
+#: includes/Admin/Assets.php:570
+#, fuzzy
+msgid ""
+"Your database is close to its size limit. Clean up unused data or upgrade "
+"your plan to avoid issues."
+msgstr ""
+"Cơ sở dữ liệu của bạn sắp đạt đến giới hạn dung lượng. Hãy xóa bớt dữ liệu "
+"không sử dụng hoặc nâng cấp gói dịch vụ để tránh gặp sự cố."
+
+#: includes/Admin/Assets.php:500
+#, fuzzy
+msgid "Your domain"
+msgstr "Tên miền của bạn"
+
+#: includes/Admin/Assets.php:548
+#, fuzzy
+msgid ""
+"Your domain can’t go live until you confirm your email address. Check your "
+"inbox and click the verification link we sent you."
+msgstr ""
+"Tên miền của bạn sẽ không thể hoạt động cho đến khi bạn xác nhận địa chỉ "
+"email của mình. Vui lòng kiểm tra hộp thư đến và nhấp vào liên kết xác minh "
+"mà chúng tôi đã gửi cho bạn."
+
+#: includes/Admin/Assets.php:550
+#, fuzzy
+msgid ""
+"Your domain can’t go live until you confirm your phone number. Follow the "
+"verification steps to finish setting it up."
+msgstr ""
+"Tên miền của bạn sẽ không thể hoạt động cho đến khi bạn xác nhận số điện "
+"thoại. Hãy làm theo các bước xác minh để hoàn tất việc thiết lập."
+
+#: includes/Admin/Assets.php:546
+#, fuzzy
+msgid ""
+"Your domain expired and your website can no longer be reached at this "
+"address. Renew it to bring your site back online."
+msgstr ""
+"Tên miền của bạn đã hết hạn và trang web của bạn không còn truy cập được tại "
+"địa chỉ này nữa. Hãy gia hạn tên miền để trang web của bạn hoạt động trở lại."
+
+#: includes/Admin/Assets.php:528
+#, fuzzy
+msgid ""
+"Your domain expired but can still be renewed at the normal price for a short "
+"time. Renew it now to keep your address and avoid losing it."
+msgstr ""
+"Tên miền của bạn đã hết hạn nhưng vẫn có thể được gia hạn với mức giá thông "
+"thường trong một khoảng thời gian ngắn. Hãy gia hạn ngay bây giờ để giữ lại "
+"địa chỉ của bạn và tránh bị mất tên miền."
+
+#: includes/Admin/Assets.php:531
+#, fuzzy
+msgid "Your domain expires soon"
+msgstr "Tên miền của bạn sắp hết hạn"
+
+#: includes/Admin/Assets.php:516
+#, fuzzy
+msgid ""
+"Your domain has been temporarily disabled, so your website can’t be reached. "
+"This usually happens when required details need to be confirmed. Contact "
+"support to get it reactivated."
+msgstr ""
+"Tên miền của bạn đã bị vô hiệu hóa tạm thời, do đó không thể truy cập vào "
+"trang web của bạn. Tình trạng này thường xảy ra khi cần xác nhận các thông "
+"tin cần thiết. Vui lòng liên hệ với bộ phận hỗ trợ để kích hoạt lại tên miền."
+
+#: includes/Admin/Assets.php:527 includes/Admin/Assets.php:545
+#, fuzzy
+msgid "Your domain has expired"
+msgstr "Tên miền của bạn đã hết hạn"
+
+#: includes/Admin/Assets.php:532
+#, fuzzy
+msgid ""
+"Your domain is about to expire. Renew it now to keep your website online and "
+"avoid any interruption."
+msgstr ""
+"Tên miền của bạn sắp hết hạn. Hãy gia hạn ngay để trang web của bạn tiếp tục "
+"hoạt động và tránh mọi sự gián đoạn."
+
+#: includes/Admin/Assets.php:513
+#, fuzzy
+msgid "Your domain is active"
+msgstr "Tên miền của bạn đang hoạt động"
+
+#: includes/Admin/Assets.php:518
+#, fuzzy
+msgid ""
+"Your domain is registered with another provider and isn’t pointing to your "
+"website yet. Update its nameservers or DNS records to connect it."
+msgstr ""
+"Tên miền của bạn đã được đăng ký tại một nhà cung cấp khác và hiện chưa trỏ "
+"đến trang web của bạn. Hãy cập nhật máy chủ tên miền (nameservers) hoặc bản "
+"ghi DNS để kết nối tên miền này."
+
+#: includes/Admin/Assets.php:534
+#, fuzzy
+msgid ""
+"Your domain is registered with another provider. Transfer it to Hostinger to "
+"manage your domain and website in one place."
+msgstr ""
+"Tên miền của bạn hiện đang được đăng ký tại một nhà cung cấp khác. Hãy "
+"chuyển tên miền sang Hostinger để quản lý tên miền và trang web của bạn tại "
+"một nơi duy nhất."
+
+#: includes/Admin/Assets.php:514
+#, fuzzy
+msgid ""
+"Your domain is set up and pointing to your website. Visitors can reach your "
+"site at this address."
+msgstr ""
+"Tên miền của bạn đã được thiết lập và trỏ đến trang web của bạn. Khách truy "
+"cập có thể truy cập trang web của bạn tại địa chỉ này."
+
+#: includes/Admin/Assets.php:515
+#, fuzzy
+msgid "Your domain is suspended"
+msgstr "Tên miền của bạn đã bị tạm ngưng"
+
+#: includes/Admin/Assets.php:520
+#, fuzzy
+msgid ""
+"Your domain isn’t pointing to this website yet. Finish connecting it so "
+"visitors can reach your site at this address."
+msgstr ""
+"Tên miền của bạn hiện vẫn chưa trỏ đến trang web này. Hãy hoàn tất việc kết "
+"nối để người truy cập có thể truy cập trang web của bạn tại địa chỉ này."
+
+#: includes/Admin/Assets.php:529
+#, fuzzy
+msgid "Your domain needs to be restored"
+msgstr "Tên miền của bạn cần được khôi phục"
+
+#: includes/Admin/Assets.php:542
+#, fuzzy
+msgid ""
+"Your domain registration needs a few more details from you to be completed. "
+"Finish the remaining steps to activate it."
+msgstr ""
+"Việc đăng ký tên miền của bạn cần thêm một số thông tin từ bạn để hoàn tất. "
+"Hãy hoàn thành các bước còn lại để kích hoạt tên miền."
+
+#: includes/Admin/Assets.php:560
+#, fuzzy
+msgid ""
+"Your hosting plan expired and your website may go offline. Renew it now to "
+"bring your site back online and keep it running."
+msgstr ""
+"Gói dịch vụ lưu trữ của bạn đã hết hạn và trang web của bạn có thể sẽ ngừng "
+"hoạt động. Hãy gia hạn ngay bây giờ để trang web của bạn hoạt động trở lại "
+"và tiếp tục vận hành bình thường."
+
+#: includes/Admin/Assets.php:555
+#, fuzzy
+msgid "Your hosting plan expires in a few days"
+msgstr "Gói dịch vụ lưu trữ của bạn sẽ hết hạn trong vài ngày nữa"
+
+#: includes/Admin/Assets.php:556
+#, fuzzy
+msgid ""
+"Your hosting plan expires in just a few days. Renew it now so your website "
+"stays online without interruption."
+msgstr ""
+"Gói dịch vụ lưu trữ của bạn sẽ hết hạn chỉ trong vài ngày nữa. Hãy gia hạn "
+"ngay bây giờ để trang web của bạn tiếp tục hoạt động mà không bị gián đoạn."
+
+#: includes/Admin/Assets.php:553
+#, fuzzy
+msgid "Your hosting plan expires soon"
+msgstr "Gói dịch vụ lưu trữ của bạn sắp hết hạn"
+
+#: includes/Admin/Assets.php:557
+#, fuzzy
+msgid "Your hosting plan expires very soon"
+msgstr "Gói dịch vụ lưu trữ của bạn sẽ hết hạn trong thời gian rất ngắn nữa"
+
+#: includes/Admin/Assets.php:559
+#, fuzzy
+msgid "Your hosting plan has expired"
+msgstr "Gói dịch vụ lưu trữ của bạn đã hết hạn"
+
+#: includes/Admin/Assets.php:558
+#, fuzzy
+msgid ""
+"Your hosting plan is about to expire and your website could go offline at "
+"any moment. Renew it now to keep your site running."
+msgstr ""
+"Gói dịch vụ lưu trữ của bạn sắp hết hạn và trang web của bạn có thể ngừng "
+"hoạt động bất cứ lúc nào. Hãy gia hạn ngay bây giờ để trang web của bạn tiếp "
+"tục hoạt động."
+
+#: includes/Admin/Assets.php:573
+#, fuzzy
+msgid "Your hosting plan is active"
+msgstr "Gói dịch vụ lưu trữ của bạn hiện đang hoạt động"
+
+#: includes/Admin/Assets.php:554
+#, fuzzy
+msgid ""
+"Your hosting plan is approaching its renewal date. Renew it now to keep your "
+"website online and avoid any interruption."
+msgstr ""
+"Gói dịch vụ lưu trữ của bạn sắp đến hạn gia hạn. Hãy gia hạn ngay bây giờ để "
+"trang web của bạn tiếp tục hoạt động và tránh mọi sự gián đoạn."
+
+#: includes/Admin/Assets.php:574
+#, fuzzy
+msgid "Your hosting plan is running normally. No action is needed right now."
+msgstr ""
+"Gói dịch vụ lưu trữ của bạn đang hoạt động bình thường. Hiện tại không cần "
+"thực hiện bất kỳ thao tác nào."
+
+#: includes/Admin/Assets.php:188 includes/Admin/Assets.php:229
+msgid "Your progress"
+msgstr "Tiến trình"
+
+#: includes/Admin/Assets.php:182
+msgid "Your store name"
+msgstr "Tên cửa hàng"
+
+#: includes/Admin/Assets.php:494
+#, fuzzy
+msgid "Your website"
+msgstr "Trang web của bạn"
+
+#: includes/Admin/Assets.php:568
+#, fuzzy
+msgid ""
+"Your website has reached its file limit. Remove unused files or upgrade your "
+"plan so new files can be added."
+msgstr ""
+"Trang web của bạn đã đạt đến giới hạn dung lượng tệp. Vui lòng xóa các tệp "
+"không sử dụng hoặc nâng cấp gói dịch vụ để có thể thêm các tệp mới."
+
+#: includes/Admin/Assets.php:564
+#, fuzzy
+msgid ""
+"Your website has used all available storage. Free up space or upgrade your "
+"plan so new files can be saved."
+msgstr ""
+"Trang web của bạn đã sử dụng hết dung lượng lưu trữ hiện có. Hãy giải phóng "
+"dung lượng hoặc nâng cấp gói dịch vụ để có thể lưu các tệp mới."
+
+#: includes/Admin/Assets.php:211
+msgid ""
+"Your website is already published and can be accessed using Hostinger free "
+"temporary subdomain right now. Here is the current URL of your website:"
+msgstr ""
+"Trang web của bạn đã xuất bản và có thể truy cập bằng tên miền phụ tạm thời "
+"của Hostinger ngay bây giờ. Đây là URL hiện tại của trang web:"
+
+#: includes/Admin/Assets.php:566
+#, fuzzy
+msgid ""
+"Your website is close to its file limit. Remove unused files or upgrade your "
+"plan to stay within the limit."
+msgstr ""
+"Trang web của bạn sắp đạt đến giới hạn dung lượng tệp. Vui lòng xóa các tệp "
+"không sử dụng hoặc nâng cấp gói dịch vụ để đảm bảo không vượt quá giới hạn."
+
+#: includes/Admin/Assets.php:562
+#, fuzzy
+msgid ""
+"Your website is close to its storage limit. Free up space or upgrade your "
+"plan to keep everything running smoothly."
+msgstr ""
+"Trang web của bạn sắp đạt đến giới hạn dung lượng lưu trữ. Hãy giải phóng "
+"dung lượng hoặc nâng cấp gói dịch vụ để mọi thứ tiếp tục hoạt động trơn tru."
+
+#: includes/Admin/Assets.php:522
+#, fuzzy
+msgid ""
+"Your website is live on a temporary address for now. Connect your own domain "
+"to give your site a permanent web address."
+msgstr ""
+"Hiện tại, trang web của bạn đang hoạt động tại một địa chỉ tạm thời. Hãy kết "
+"nối tên miền của riêng bạn để trang web có một địa chỉ web cố định."
+
+#: includes/Admin/Assets.php:209
+msgid "👋 Welcome to WordPress"
+msgstr "👋 Chào mừng đến với WordPress"

@@ -1,0 +1,2466 @@
+# Translation of Plugins - WPvivid — Backup, Migration &amp; Staging - Stable (latest release) in Persian
+# This file is distributed under the same license as the Plugins - WPvivid — Backup, Migration &amp; Staging - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-07-30 01:04:07+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fa\n"
+"Project-Id-Version: Plugins - WPvivid — Backup, Migration &amp; Staging - Stable (latest release)\n"
+
+#: admin/partials/wpvivid-settings-page-display.php:734
+msgid "This mode allows fine-tuning of backup parameters. Incorrect configuration can lead to backup failures. It is recommended to use only with specific guidance from our support team."
+msgstr "این حالت امکان تنظیم دقیق پارامترهای پشتیبان را فراهم می کند. پیکربندی نادرست می تواند منجر به خرابی پشتیبان شود. توصیه می شود فقط با راهنمایی خاص از تیم پشتیبانی ما استفاده کنید."
+
+#: admin/partials/wpvivid-settings-page-display.php:722
+msgid "This mode offers a good balance between backup speed and resource usage. It's suitable for most web hosting environments."
+msgstr "این حالت تعادل خوبی بین سرعت پشتیبان گیری و استفاده از منابع ارائه می دهد. برای اکثر محیط های میزبانی وب مناسب است."
+
+#: admin/partials/wpvivid-settings-page-display.php:716
+msgid "Use this default setting for minimal server resource usage, but expect longer backup times. Best for shared hosting or limited resources. Backups are split into 200MB chunks."
+msgstr "از این تنظیم پیش‌فرض برای حداقل استفاده از منابع سرور استفاده کنید، اما انتظار زمان‌های پشتیبان‌گیری طولانی‌تری را داشته باشید. بهترین برای میزبانی مشترک یا منابع محدود. نسخه های پشتیبان به قطعات 200 مگابایتی تقسیم می شوند."
+
+#: admin/partials/wpvivid-settings-page-display.php:711
+msgid "Backup performance mode."
+msgstr "حالت عملکرد پشتیبان."
+
+#: admin/partials/wpvivid-settings-page-display.php:150
+msgid "Back up symlink folders. Including symlink folders may cause backup/migration failure. Uncheck this option unless you know how symlink folders work."
+msgstr "از پوشه های symlink پشتیبان بگیرید. گنجاندن پوشه‌های پیوند نمادین ممکن است باعث شکست پشتیبان‌گیری/مهاجرت شود. تیک این گزینه را بردارید مگر اینکه بدانید پوشه های symlink چگونه کار می کنند."
+
+#. Author of the plugin
+#: wpvivid-backuprestore.php
+msgid "WPvivid Backup & Migration"
+msgstr "پشتیبان گیری و مهاجرت WPvivid"
+
+#: admin/partials/wpvivid-settings-page-display.php:798
+msgid "Specify the number of files to be extracted per request. The lower the number is, the slower the restoration, but the lower the chance of a timeout error or restore failure."
+msgstr "تعداد فایل هایی که در هر درخواست باید استخراج شوند را مشخص کنید. هرچه این عدد کمتر باشد، بازیابی کندتر است، اما احتمال خطای تایم اوت یا خرابی بازیابی کمتر است."
+
+#: admin/partials/wpvivid-settings-page-display.php:796
+msgid "Extract files by index for restoration"
+msgstr "استخراج فایل ها بر اساس فهرست برای بازیابی"
+
+#: admin/partials/wpvivid-settings-page-display.php:821
+msgid "Maximum rows of data to be processed per request."
+msgstr "حداکثر ردیف داده برای پردازش در هر درخواست."
+
+#: includes/class-wpvivid.php:5942
+msgid "The value of 'Maximum size of sql file to be imported per request for restoration' can't be empty."
+msgstr "مقدار \"حداکثر اندازه فایل sql برای وارد کردن در هر درخواست برای بازیابی\" نمی تواند خالی باشد."
+
+#: includes/staging/class-wpvivid-staging-setting.php:159
+#: includes/staging/class-wpvivid-staging-setting.php:338
+msgid "Retrying"
+msgstr "در حال تلاش مجدد"
+
+#: admin/partials/wpvivid-schedule-page-display.php:165
+#: includes/class-wpvivid.php:7252
+msgid "Send backups to remote storage (You can choose whether to keep the backup in localhost after it is uploaded to cloud storage in Settings.)"
+msgstr "ارسال نسخه‌های پشتیبان به فضای ذخیره‌سازی راه دور (شما می‌توانید انتخاب کنید که آیا پشتیبان‌گیری پس از آپلود در فضای ذخیره‌سازی ابری در تنظیمات، در لوکال هاست نگهداری شود یا خیر.)"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1083
+msgid "Are you sure to remove the selected backups? These backups will be deleted permanently."
+msgstr "آیا مطمئن هستید که نسخه های پشتیبان انتخاب شده را حذف می کنید؟  این نسخه های پشتیبان برای همیشه حذف خواهند شد."
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1031
+msgid "Are you sure to remove this backup? This backup will be deleted permanently."
+msgstr "آیا مطمئن هستید که این نسخه پشتیبان را حذف می کنید؟  این نسخه پشتیبان برای همیشه حذف خواهد شد."
+
+#: includes/customclass/class-wpvivid-one-drive.php:411
+msgid "Click to get Microsoft authentication."
+msgstr "برای دریافت احراز هویت مایکروسافت کلیک کنید."
+
+#: includes/customclass/class-wpvivid-one-drive.php:399
+msgid "To add OneDrive, please get Microsoft authentication first. Once authenticated, you will be redirected to this page, then you can add storage information and save it"
+msgstr "برای افزودن OneDrive، لطفاً ابتدا احراز هویت مایکروسافت را دریافت کنید.  پس از احراز هویت، به این صفحه هدایت می شوید، سپس می توانید اطلاعات ذخیره سازی را اضافه کرده و ذخیره کنید"
+
+#: includes/customclass/class-wpvivid-google-drive.php:486
+msgid "Click to get Google authentication."
+msgstr "برای دریافت احراز هویت گوگل کلیک کنید."
+
+#: includes/customclass/class-wpvivid-google-drive.php:474
+msgid "To add Google Drive, please get Google authentication first. Once authenticated, you will be redirected to this page, then you can add storage information and save it"
+msgstr "برای افزودن Google Drive، لطفاً ابتدا احراز هویت Google را دریافت کنید.  پس از احراز هویت، به این صفحه هدایت می شوید، سپس می توانید اطلاعات ذخیره سازی را اضافه کرده و ذخیره کنید"
+
+#: includes/customclass/class-wpvivid-dropbox.php:722
+msgid "To add Dropbox, please get Dropbox authentication first. Once authenticated, you will be redirected to this page, then you can add storage information and save it"
+msgstr "برای افزودن Dropbox، لطفاً ابتدا احراز هویت Dropbox را دریافت کنید.  پس از احراز هویت، به این صفحه هدایت می شوید، سپس می توانید اطلاعات ذخیره سازی را اضافه کرده و ذخیره کنید"
+
+#: includes/customclass/class-wpvivid-dropbox.php:697
+msgid "Click to get Dropbox authentication."
+msgstr "برای دریافت احراز هویت Dropbox کلیک کنید."
+
+#: includes/customclass/class-wpvivid-dropbox.php:571
+#: includes/customclass/class-wpvivid-google-drive.php:323
+#: includes/customclass/class-wpvivid-one-drive.php:282
+msgid "Click the button to add the storage."
+msgstr "برای افزودن فضای ذخیره سازی روی دکمه کلیک کنید."
+
+#: includes/customclass/class-wpvivid-dropbox.php:566
+#: includes/customclass/class-wpvivid-google-drive.php:318
+#: includes/customclass/class-wpvivid-one-drive.php:277
+msgid "Add Now"
+msgstr "اکنون اضافه کنید"
+
+#: includes/class-wpvivid.php:6038 includes/class-wpvivid.php:6043
+msgid "The value of 'Delay Between Requests' can't be empty."
+msgstr "مقدار «تاخیر بین درخواست‌ها» نمی‌تواند خالی باشد."
+
+#: includes/class-wpvivid.php:6027 includes/class-wpvivid.php:6032
+msgid "The value of 'PHP Scripts Execution Timeout' can't be empty."
+msgstr "مقدار \"وقفه اجرای اسکریپت های PHP\" نمی تواند خالی باشد."
+
+#: includes/class-wpvivid.php:5994 includes/class-wpvivid.php:5999
+msgid "The value of 'File Copy Count' can't be empty."
+msgstr "مقدار \"تعداد کپی فایل\" نمی تواند خالی باشد."
+
+#: includes/class-wpvivid.php:5983 includes/class-wpvivid.php:5988
+msgid "The value of 'DB Replace Count' can't be empty."
+msgstr "مقدار \"تعداد جایگزینی DB\" نمی تواند خالی باشد."
+
+#: includes/class-wpvivid.php:5972 includes/class-wpvivid.php:5977
+msgid "The value of 'DB Copy Count' can't be empty."
+msgstr "مقدار \"تعداد کپی DB\" نمی تواند خالی باشد."
+
+#: includes/class-wpvivid.php:5959 includes/class-wpvivid.php:5964
+msgid "The value of 'Media Files Quantity Processed Per Request' can't be empty."
+msgstr "مقدار \"تعداد فایل های رسانه ای پردازش شده در هر درخواست\" نمی تواند خالی باشد."
+
+#: includes/class-wpvivid.php:5948 includes/class-wpvivid.php:5953
+msgid "The value of 'Posts Quantity Processed Per Request' can't be empty."
+msgstr "مقدار «تعداد پست‌های پردازش شده در هر درخواست» نمی‌تواند خالی باشد."
+
+#: includes/class-wpvivid.php:5909 includes/class-wpvivid.php:5914
+msgid "The value of 'Chunk Size' can't be empty."
+msgstr "مقدار \"اندازه تکه\" نمی تواند خالی باشد."
+
+#: includes/class-wpvivid.php:5898 includes/class-wpvivid.php:5903
+msgid "The value of 'PHP memory limit for restoration' can't be empty."
+msgstr "مقدار \"محدودیت حافظه PHP برای بازیابی\" نمی تواند خالی باشد."
+
+#: includes/class-wpvivid.php:5887 includes/class-wpvivid.php:5892
+msgid "The value of 'PHP memory limit for backup' can't be empty."
+msgstr "مقدار «محدودیت حافظه PHP برای پشتیبان‌گیری» نمی‌تواند خالی باشد."
+
+#: includes/class-wpvivid.php:5876 includes/class-wpvivid.php:5881
+msgid "The value of 'PHP scripts execution timeout for restore' can't be empty."
+msgstr "مقدار «وقفه اجرای اسکریپت‌های PHP برای بازیابی» نمی‌تواند خالی باشد."
+
+#: includes/class-wpvivid.php:5863 includes/class-wpvivid.php:5870
+msgid "The value of 'PHP scripts execution timeout for backup' can't be empty."
+msgstr "مقدار «وقفه اجرای اسکریپت‌های PHP برای پشتیبان‌گیری» نمی‌تواند خالی باشد"
+
+#: includes/class-wpvivid.php:5836 includes/class-wpvivid.php:5844
+msgid "The value of 'Compress file every' can't be empty."
+msgstr "مقدار \"فشرده‌سازی فایل در هر\" نمی تواند خالی باشد."
+
+#: includes/class-wpvivid.php:6016 includes/class-wpvivid.php:6021
+msgid "The value of 'Staging Memory Limit' can't be empty."
+msgstr "مقدار \"محدودیت حافظه همسان\" نمی تواند خالی باشد."
+
+#: includes/class-wpvivid-export-import.php:2343
+msgid "Back"
+msgstr "برگشت"
+
+#: admin/class-wpvivid-admin.php:862
+msgid "Because Dropbox has upgraded their API on September 30, 2021, the new API is no longer compatible with the previous app's settings. Please re-add your Dropbox storage to ensure that it works properly."
+msgstr "از آنجایی که Dropbox API خود را در 30 سپتامبر 2021 ارتقا داده است، API جدید دیگر با تنظیمات برنامه قبلی سازگار نیست.  لطفاً فضای ذخیره‌سازی Dropbox خود را مجدداً اضافه کنید تا مطمئن شوید که به درستی کار می‌کند."
+
+#: admin/class-wpvivid-admin.php:933
+msgid "In order to execute the scheduled backups properly, please set the DISABLE_WP_CRON constant to false. If you are using an external cron system, simply click 'X' to dismiss this message."
+msgstr "برای اجرای درست پشتیبان‌گیری‌های برنامه‌ریزی شده، لطفاً مقدار DISABLE_WP_CRON constant را روی false تنظیم کنید. اگر از CRON خارج از وردپرس استفاده میکنید، با کلیک بر روی 'X' این پیام را نادیده بگیرید."
+
+#: includes/class-wpvivid-migrate.php:1579
+msgid "<strong>Tips: </strong>Some web hosts may restrict the connection between the two sites, so you may get a 403 error or unstable connection issue when performing auto migration. In that case, it is recommended to manually transfer the site."
+msgstr "<strong>نکات</strong>: برخی از میزبان های وب ممکن است ارتباط بین دو سایت را محدود کنند ، بنابراین هنگام انجام انتقال خودکار ممکن است خطای 403 یا مشکل اتصال ناپایدار دریافت کنید. در این صورت ، توصیه می شود سایت را به صورت دستی منتقل کنید."
+
+#: includes/staging/class-wpvivid-staging.php:102
+msgid "Create A Fresh WordPress Install"
+msgstr "یک وردپرس جدید نصب کنید"
+
+#: includes/staging/class-wpvivid-staging-sites-list.php:351
+#: includes/staging/class-wpvivid-staging-sites-list.php:722
+msgid "Subsite Title"
+msgstr "عنوان زیرسایت"
+
+#: includes/staging/class-wpvivid-staging-sites-list.php:350
+msgid "Subsite Tables/Folders"
+msgstr "زیرسایت جداول/پوشه‌ها"
+
+#: includes/staging/class-wpvivid-staging-sites-list.php:349
+#: includes/staging/class-wpvivid-staging-sites-list.php:720
+msgid "Subsite URL"
+msgstr "URL زیرسایت"
+
+#: includes/staging/class-wpvivid-staging-setting.php:149
+#: includes/staging/class-wpvivid-staging-setting.php:328
+msgid "Delay Between Requests"
+msgstr "تاخیر بین درخواست ها"
+
+#: includes/staging/class-wpvivid-staging-setting.php:138
+#: includes/staging/class-wpvivid-staging-setting.php:317
+msgid "PHP Script Execution Timeout"
+msgstr "مهلت اجرای اسکریپت PHP"
+
+#: includes/staging/class-wpvivid-staging-sites-list.php:352
+#: includes/staging/class-wpvivid-staging-sites-list.php:723
+msgid "Subsite Description"
+msgstr "توضیحات زیرسایت"
+
+#: includes/staging/class-wpvivid-staging-setting.php:188
+#: includes/staging/class-wpvivid-staging-setting.php:367
+msgid "Keep permalink when transferring website"
+msgstr "هنگام انتقال وب سایت، پیوند ثابت را حفظ کنید"
+
+#: includes/staging/class-wpvivid-staging.php:231
+#: includes/staging/class-wpvivid-staging.php:244
+msgid "Staging"
+msgstr "همسان"
+
+#: includes/staging/class-wpvivid-staging.php:101
+msgid "Create A Staging Site"
+msgstr "ساخت سایت همسان"
+
+#: includes/staging/class-wpvivid-staging-ui-display.php:1302
+msgid "WPvivid Plugins - Staging"
+msgstr "افزونه Wpvivid - همسان‌سازی"
+
+#: includes/staging/class-wpvivid-staging-setting.php:199
+#: includes/staging/class-wpvivid-staging-setting.php:378
+msgid "Keep staging sites when deleting the plugin"
+msgstr "هنگام حذف افزونه، سایت همسان‌ را نگه دارید"
+
+#: includes/staging/class-wpvivid-staging-setting.php:177
+#: includes/staging/class-wpvivid-staging-setting.php:356
+msgid "Anyone can visit the staging site"
+msgstr "هر کسی می تواند از سایت همسان‌ دیدن کند"
+
+#: includes/staging/class-wpvivid-staging-setting.php:171
+#: includes/staging/class-wpvivid-staging-setting.php:350
+msgid " times when encountering a time-out error"
+msgstr " زمان هایی که با خطای تایم اوت مواجه می شوید"
+
+#: includes/staging/class-wpvivid-staging-setting.php:155
+#: includes/staging/class-wpvivid-staging-setting.php:334
+msgid "A lower value will help speed up the process of creating a staging site. However, if your server has a limit on the number of requests, a higher value is recommended."
+msgstr "مقدار کمتر به روند ایجاد یک سایت همسان کمک می کند. با این حال ، اگر سرور شما محدودیتی در تعداد درخواست ها دارد ، مقدار بیشتری توصیه می شود."
+
+#: includes/staging/class-wpvivid-staging-setting.php:144
+#: includes/staging/class-wpvivid-staging-setting.php:323
+msgid ""
+"The time-out is not your server PHP time-out. With the execution time exhausted, our plugin will shut down the progress of \n"
+"                creating a staging site. If the progress  encounters a time-out, that means you have a medium or large sized website. Please try to \n"
+"                scale the value bigger."
+msgstr ""
+"تایم اوت PHP سرور شما نیست. با اتمام زمان اجرا ، افزونه ما پیشرفت برنامه را متوقف می کند\n"
+"                ایجاد یک سایت همسان اگر پیشرفت با وقفه زمانی مواجه شد ، به این معنی است که شما یک وب سایت با اندازه متوسط ​​یا بزرگ دارید. لطفا سعی کنید\n"
+"                مقدار را بزرگتر کنید."
+
+#: includes/staging/class-wpvivid-staging-setting.php:133
+#: includes/staging/class-wpvivid-staging-setting.php:312
+msgid ""
+"Adjust this value to apply for a temporary PHP memory limit for the plugin to create a staging site. \n"
+"                We set this value to 256M by default. Increase the value if you encounter a memory exhausted error. Note: some \n"
+"                web hosting providers may not support this."
+msgstr ""
+"این مقدار را برای اعمال محدودیت موقت حافظه PHP برای افزونه برای ایجاد یک سایت همسان تنظیم کنید. \n"
+"                ما این مقدار را به طور پیش فرض روی 256M تنظیم کرده ایم. در صورت مواجه شدن با خطای خالی از حافظه مقدار را افزایش دهید. توجه: برخی\n"
+"                ممکن است ارائه دهندگان میزبانی وب از این پشتیبانی نکنند."
+
+#: includes/staging/class-wpvivid-staging-setting.php:118
+#: includes/staging/class-wpvivid-staging-setting.php:297
+msgid "Max File Size"
+msgstr "حداکثر حجم فایل"
+
+#: includes/staging/class-wpvivid-staging-setting.php:114
+#: includes/staging/class-wpvivid-staging-setting.php:293
+msgid ""
+"Number of files to copy that will be copied within one ajax request. The higher value makes the file copy process faster. \n"
+"                Please try a high value to find out the highest possible value. If you encounter timeout errors, try lower values until no more errors occur."
+msgstr ""
+"تعداد فایل های کپی که در یک درخواست ajax کپی می شوند. مقدار بالاتر باعث می شود روند کپی فایل سریعتر انجام شود. \n"
+"                لطفاً مقدار بالایی را امتحان کنید تا بالاترین مقدار ممکن را پیدا کنید. اگر با خطاهای تایم تایم مواجه شدید ، مقادیر کمتر را امتحان کنید تا خطای دیگری رخ ندهد."
+
+#: includes/staging/class-wpvivid-staging-setting.php:108
+#: includes/staging/class-wpvivid-staging-setting.php:287
+msgid "File Copy Count"
+msgstr "تعداد کپی فایل"
+
+#: includes/staging/class-wpvivid-staging-setting.php:98
+#: includes/staging/class-wpvivid-staging-setting.php:277
+msgid "DB Replace Count"
+msgstr "تعداد جایگزین DB"
+
+#: includes/staging/class-wpvivid-staging-setting.php:87
+#: includes/staging/class-wpvivid-staging-setting.php:266
+msgid "DB Copy Count"
+msgstr "تعداد کپی DB"
+
+#: includes/staging/class-wpvivid-staging-log-page.php:28
+msgid "Action\t"
+msgstr "عمل\t"
+
+#: includes/staging/class-wpvivid-staging-setting.php:104
+#: includes/staging/class-wpvivid-staging-setting.php:283
+msgid ""
+"Number of DB rows, that are processed within one ajax query. The higher value makes the DB replacement process faster. \n"
+"                If timeout erros occur, decrease the value because this process consumes a lot of memory."
+msgstr ""
+"تعداد سطرهای DB که در یک پرس و جو ajax پردازش می شوند. مقدار بالاتر باعث می شود فرآیند جایگزینی DB سریعتر انجام شود. \n"
+"                در صورت وقوع اشتباهات زمانی ، مقدار را کاهش دهید زیرا این فرآیند حافظه زیادی را مصرف می کند."
+
+#: includes/staging/class-wpvivid-staging-setting.php:93
+#: includes/staging/class-wpvivid-staging-setting.php:272
+msgid ""
+"Number of DB rows, that are copied within one ajax query. The higher value makes the database copy process faster. \n"
+"                Please try a high value to find out the highest possible value. If you encounter timeout errors, try lower values until no \n"
+"                more errors occur."
+msgstr ""
+"تعداد سطرهای DB ، که در یک پرس و جو ajax کپی می شوند. مقدار بالاتر باعث می شود روند کپی پایگاه داده سریعتر انجام شود. \n"
+"                لطفاً مقدار بالایی را امتحان کنید تا بالاترین مقدار ممکن را پیدا کنید. اگر با خطاهای تایم تایم روبرو شدید ، مقادیر کمتر را تا no امتحان کنید\n"
+"                خطاهای بیشتری رخ می دهد."
+
+#: includes/staging/class-wpvivid-staging-log-page.php:27
+msgid "Log File Name\t"
+msgstr "نام فایل Log "
+
+#: includes/staging/class-wpvivid-staging-setting.php:127
+#: includes/staging/class-wpvivid-staging-setting.php:306
+msgid "Staging Memory Limit"
+msgstr "محدودیت حافظه همسان"
+
+#: includes/staging/class-wpvivid-staging-setting.php:124
+#: includes/staging/class-wpvivid-staging-setting.php:303
+msgid "Maximum size of the files copied to a staging site. All files larger than this value will be ignored. If you set the value of 0 MB, all files will be copied to a staging site."
+msgstr "حداکثر اندازه فایل های کپی شده در یک سایت همسان. همه فایلهای بزرگتر از این مقدار نادیده گرفته می شوند. اگر مقدار 0 مگابایت را تعیین کنید ، همه فایلها در یک سایت استیجینگ کپی می شوند."
+
+#: includes/staging/class-wpvivid-staging-setting.php:29
+msgid "Staging Settings"
+msgstr "تنظیمات همسان"
+
+#: includes/staging/class-wpvivid-staging-log-page.php:313
+msgid "Staging Logs"
+msgstr "گزارشات همسان"
+
+#: admin/class-wpvivid-admin.php:1221
+msgid "Backup Logs"
+msgstr "گزارش پشتیبان گیری"
+
+#: admin/class-wpvivid-admin.php:1827
+msgid "Up to 50 domains"
+msgstr "حداکثر 50 دامنه"
+
+#: admin/class-wpvivid-admin.php:1819
+msgid "Up to 10 domains"
+msgstr "حداکثر 10 دامنه"
+
+#: admin/class-wpvivid-admin.php:1811
+msgid "2 domains"
+msgstr "2 دامنه"
+
+#: admin/class-wpvivid-admin.php:1808
+msgid "Roles & Capabilities"
+msgstr "نقشها و قابلیتها"
+
+#: admin/class-wpvivid-admin.php:1807
+msgid "White Label"
+msgstr "برچسب سفید"
+
+#: admin/class-wpvivid-admin.php:1805
+msgid "Mulitsite Support"
+msgstr "پشتیبانی از مولتی‌سایت"
+
+#: admin/class-wpvivid-admin.php:1804
+msgid "Backup & Migration Pro"
+msgstr "پشتیبان و مهاجرت پرو"
+
+#: admin/class-wpvivid-admin.php:1803
+msgid "Domains"
+msgstr "دامنه‌ها"
+
+#: admin/class-wpvivid-admin.php:1796
+msgid "Small Business"
+msgstr "مشاغل کوچک"
+
+#: admin/class-wpvivid-admin.php:1794
+msgid "Blogger"
+msgstr "بلاگر"
+
+#: admin/class-wpvivid-admin.php:1793
+msgid "Features"
+msgstr "ویژگیها"
+
+#: admin/class-wpvivid-admin.php:1806
+msgid "Staging Pro"
+msgstr "همسان پرو"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:49
+msgid "File not found"
+msgstr "پرونده یافت نشد"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:32
+msgid "File"
+msgstr "فایل"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:45
+#: admin/partials/wpvivid-backup-restore-page-display.php:53
+#: admin/partials/wpvivid-backup-restore-page-display.php:58
+#: admin/partials/wpvivid-backup-restore-page-display.php:70
+#: admin/partials/wpvivid-backup-restore-page-display.php:79
+#: includes/class-wpvivid.php:2906 includes/class-wpvivid.php:2911
+#: includes/class-wpvivid.php:2920
+msgid "File Size: "
+msgstr "حجم پرونده: "
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2404
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2583
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2675
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2767
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2823
+msgid "Scanned:"
+msgstr "اسکن شده:"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2400
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2579
+msgid "Total Posts:"
+msgstr "کل پستها:"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1101
+msgid "Please don't refresh the page while running a scan."
+msgstr "لطفاً در هنگام اجرای اسکن صفحه را ریفرش نکنید."
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1076
+msgid "Scan"
+msgstr "اسکن"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:55
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:463
+msgid "Size"
+msgstr "اندازه"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:53
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:461
+msgid "Path"
+msgstr "مسیر"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:52
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:460
+msgid "Thumbnail"
+msgstr "بند انگشتی"
+
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:847
+msgid "Set how many media files to process per request. The value should be set depending on your server performance and the recommended value is 100."
+msgstr "تنظیم کنید که هر پرونده چند رسانه را پردازش کند. مقدار باید بسته به عملکرد سرور شما تنظیم شود و مقدار توصیه شده 100 است."
+
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:842
+msgid "Media Files Quantity Processed Per Request"
+msgstr "تعداد پرونده های رسانه ای در هر درخواست پردازش می شود"
+
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:840
+msgid "Set how many posts to process per request. The value should be set depending on your server performance and the recommended value is 20."
+msgstr "تنظیم کنید که چند پست برای هر درخواست پردازش شود. مقدار باید بسته به عملکرد سرور شما تنظیم شود و مقدار توصیه شده 20 است."
+
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:835
+msgid "Posts Quantity Processed Per Request"
+msgstr "تعداد ارسال در هر درخواست پردازش می شود"
+
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:830
+msgid "With this option checked, when the image is deleted, the corresponding image url in the database that is not used anywhere on your website will also be deleted."
+msgstr "با علامت گذاری این گزینه ، هنگام حذف تصویر ، url تصویر مربوطه در پایگاه داده که در هیچ کجای وب سایت شما استفاده نمی شود نیز حذف خواهد شد."
+
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:826
+msgid "Delete Image URL"
+msgstr "URL تصویر را حذف کنید"
+
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:821
+msgid "Checking this option will speed up your scans but may produce lower accuracy."
+msgstr "بررسی این گزینه اسکن شما را تسریع می کند اما ممکن است دقت کمتری ایجاد کند."
+
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:817
+msgid "Enable Quick Scan"
+msgstr "اسکن سریع را فعال کنید"
+
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:743
+msgid "Media Cleaner Settings"
+msgstr "تنظیمات پاک کننده رسانه"
+
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:382
+msgid "Post Type"
+msgstr "نوع نوشته"
+
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:50
+msgid "File Regex"
+msgstr "فایل Regex"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2887
+msgid "Tip:"
+msgstr "نکته:"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1013
+msgid "WPvivid Image Cleaner"
+msgstr "پاک کننده تصاویر  Wpvivid"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:935
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:948
+msgid "Image Cleaner"
+msgstr "پاک کننده تصاویر"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2671
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2763
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2819
+msgid "Total Folders:"
+msgstr "کل پوشه‌ها:"
+
+#: admin/class-wpvivid-admin.php:147 admin/class-wpvivid-admin.php:161
+#: admin/class-wpvivid-admin.php:1191
+msgid "Backup & Restore"
+msgstr "پشتیبان‌گیری و بازنشانی"
+
+#: admin/class-wpvivid-admin.php:170 admin/class-wpvivid-admin.php:521
+#: admin/class-wpvivid-admin.php:527 admin/class-wpvivid-admin.php:536
+#: admin/class-wpvivid-admin.php:542 admin/class-wpvivid-admin.php:1209
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: admin/class-wpvivid-admin.php:187
+#: includes/snapshot/class-wpvivid-snapshot.php:1627
+#: includes/staging/class-wpvivid-staging.php:75
+msgid "Current Version: "
+msgstr "نسخه فعلی:"
+
+#: admin/class-wpvivid-admin.php:190
+#: includes/snapshot/class-wpvivid-snapshot.php:1630
+#: includes/staging/class-wpvivid-staging.php:78
+msgid "ChangeLog"
+msgstr "گزارش تغییرات"
+
+#: admin/class-wpvivid-admin.php:205
+#: includes/snapshot/class-wpvivid-snapshot.php:1637
+#: includes/staging/class-wpvivid-staging.php:85
+msgid "Troubleshooting"
+msgstr "عیب یابی"
+
+#: admin/class-wpvivid-admin.php:228
+#: includes/staging/class-wpvivid-staging.php:97
+msgid "How-to"
+msgstr "چگونه استفاده کنم"
+
+#: admin/class-wpvivid-admin.php:232
+msgid "WPvivid Backup Settings"
+msgstr "تنظیمات پشتیبان WPvivid"
+
+#: admin/class-wpvivid-admin.php:233
+msgid "Create a Manual Backup"
+msgstr "ایجاد یک نسخه پشتیبان دستی"
+
+#: admin/class-wpvivid-admin.php:234
+msgid "Restore Your Site from a Backup"
+msgstr "سایت خود را با استفاده از نسخه پشتیبان، بازنشانی کنید"
+
+#: admin/class-wpvivid-admin.php:235
+msgid "Migrate WordPress"
+msgstr "انتقال وردپرس"
+
+#: admin/class-wpvivid-admin.php:275
+#: includes/customclass/class-wpvivid-ftpclass.php:302
+#: includes/customclass/class-wpvivid-ftpclass.php:310
+msgid "Warning: An alias for remote storage is required."
+msgstr "یک نام مستعار برای ذخیره‌سازی ابری نیاز است."
+
+#: admin/class-wpvivid-admin.php:276
+msgid "Warning: The alias already exists in storage list."
+msgstr "هشدار: این نام مستعار از قبل در ذخیره شما موجود است."
+
+#: admin/class-wpvivid-admin.php:279
+msgid "Calculating the size of files, folder and database timed out. If you continue to receive this error, please go to the plugin settings, uncheck 'Calculate the size of files, folder and database before backing up', save changes, then try again."
+msgstr "زمان محاسبه اندازه پرونده ها ، پوشه و پایگاه داده به پایان رسیده است. اگر همچنان این خطا را دریافت کردید ، لطفاً به تنظیمات افزونه بروید ، علامت \"محاسبه اندازه پرونده ها ، پوشه و پایگاه داده را قبل از پشتیبان گیری\" بردارید ، تغییرات را ذخیره کنید ، سپس دوباره امتحان کنید."
+
+#: admin/class-wpvivid-admin.php:599
+msgid "Migration is complete and htaccess file is replaced. In order to successfully complete the migration, you'd better reinstall 301 redirect plugin, firewall and security plugin, and caching plugin if they exist."
+msgstr "مهاجرت کامل شده و پرونده htaccess جایگزین می شود. برای تکمیل موفقیت آمیز انتقال ، بهتر است 301 پلاگین تغییر مسیر ، فایروال و پلاگین امنیتی و پلاگین حافظه پنهان را در صورت وجود دوباره نصب کنید."
+
+#: admin/class-wpvivid-admin.php:615
+msgid "Cheers! WPvivid Backup plugin has restored successfully your website. If you found WPvivid Backup plugin helpful, a 5-star rating would be highly appreciated, which motivates us to keep providing new features."
+msgstr "به سلامتی! افزونه WPvivid Backup با موفقیت وب سایت شما را بازیابی کرد. اگر افزونه WPvivid Backup را مفید دانستید ، از یک امتیاز 5 ستاره بسیار استقبال خواهید کرد ، که ما را وادار به ادامه ارائه ویژگی های جدید می کند."
+
+#: admin/class-wpvivid-admin.php:621
+#: admin/partials/wpvivid-backup-restore-page-display.php:1642
+#: admin/partials/wpvivid-backup-restore-page-display.php:1655
+#: admin/partials/wpvivid-backup-restore-page-display.php:1666
+msgid "Restore completed successfully."
+msgstr "سایت خود را با استفاده از نسخه پشتیبان، بازنشانی کنید."
+
+#: admin/class-wpvivid-admin.php:789
+msgid "As Amazon S3 and DigitalOcean Space have upgraded their connection methods, please delete the previous connections and re-add your Amazon S3/DigitalOcean Space accounts to make sure the connections work."
+msgstr "از آنجا که Amazon S3 و DigitalOcean Space روش های اتصال خود را به روز کرده اند ، لطفاً اتصالات قبلی را حذف کرده و حساب های Amazon S3 / DigitalOcean Space خود را دوباره اضافه کنید تا مطمئن شوید که اتصالات کار می کنند."
+
+#: admin/class-wpvivid-admin.php:926
+msgid "Class PclZip is not detected. Please update or reinstall your WordPress."
+msgstr "کلاس PclZip شناسایی نمی شود. لطفا وردپرس خود را بروزرسانی یا دوباره نصب کنید."
+
+#: admin/class-wpvivid-admin.php:1203
+msgid "Remote Storage"
+msgstr "ذخیره سازی از راه دور"
+
+#: admin/class-wpvivid-admin.php:1215
+msgid "Debug"
+msgstr "اشکال زدایی"
+
+#: admin/class-wpvivid-admin.php:1423
+msgid "Logs"
+msgstr "گزارشات"
+
+#: admin/class-wpvivid-admin.php:1228
+#: admin/partials/wpvivid-backup-restore-page-display.php:433
+#: admin/partials/wpvivid-backup-restore-page-display.php:2312
+#: includes/class-wpvivid.php:6958 includes/class-wpvivid.php:7064
+msgid "Log"
+msgstr "گزارش"
+
+#: admin/class-wpvivid-admin.php:1239
+msgid "MainWP"
+msgstr "MainWP"
+
+#: admin/class-wpvivid-admin.php:1249
+msgid "Premium"
+msgstr "پرمیوم"
+
+#: admin/class-wpvivid-admin.php:1291 admin/class-wpvivid-admin.php:1378
+#: admin/partials/wpvivid-remote-storage-page-display.php:80
+#: admin/partials/wpvivid-remote-storage-page-display.php:437
+#: includes/customclass/class-wpvivid-amazons3-plus.php:297
+#: includes/customclass/class-wpvivid-dropbox.php:741
+#: includes/customclass/class-wpvivid-ftpclass.php:254
+#: includes/customclass/class-wpvivid-google-drive.php:555
+#: includes/customclass/class-wpvivid-one-drive.php:455
+#: includes/customclass/class-wpvivid-s3compat.php:618
+#: includes/customclass/class-wpvivid-sftpclass.php:244
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:763
+msgid "Save Changes"
+msgstr "ذخیره تغییرات"
+
+#: admin/class-wpvivid-admin.php:1454
+msgid "There are two ways available to send us the debug information. The first one is recommended."
+msgstr "برای ارسال اطلاعات اشکال زدایی به دو روش موجود است. اولین مورد توصیه می شود."
+
+#: admin/class-wpvivid-admin.php:1456
+msgid "Method 1."
+msgstr "روش 1."
+
+#: admin/class-wpvivid-admin.php:1456
+msgid "If you have configured SMTP on your site, enter your email address and click the button below to send us the relevant information (website info and errors logs) when you are encountering errors. This will help us figure out what happened. Once the issue is resolved, we will inform you by your email address."
+msgstr "اگر SMTP را در سایت خود پیکربندی کرده اید ، آدرس ایمیل خود را وارد کنید و دکمه زیر را کلیک کنید تا در هنگام مواجه شدن با خطا ، اطلاعات مربوطه (اطلاعات وب سایت و گزارش خطاها) را برای ما ارسال کنید. این به ما کمک می کند تا بفهمیم چه اتفاقی افتاده است. پس از حل مشکل ، ما از طریق آدرس ایمیل شما را مطلع خواهیم کرد."
+
+#: admin/class-wpvivid-admin.php:1459
+msgid "WPvivid support email:"
+msgstr "ایمیل پشتیبانی WPvivid:"
+
+#: admin/class-wpvivid-admin.php:1460
+msgid "Your email:"
+msgstr "ایمیل شما:"
+
+#: admin/class-wpvivid-admin.php:1465
+msgid "I am using:"
+msgstr "من با استفاده از:"
+
+#: admin/class-wpvivid-admin.php:1477
+msgid "My web hosting provider is:"
+msgstr "ارائه دهنده میزبانی وب من:"
+
+#: admin/class-wpvivid-admin.php:1486
+msgid "Please describe your problem here."
+msgstr "لطفا در اینجا مشکل خود را شرح دهید."
+
+#: admin/class-wpvivid-admin.php:1489
+msgid "Send Debug Information to Us"
+msgstr "اطلاعات اشکال زدایی را برای ما ارسال کنید"
+
+#: admin/class-wpvivid-admin.php:1493
+msgid "If you didn’t configure SMTP on your site, click the button below to download the relevant information (website info and error logs) to your PC when you are encountering some errors. Sending the files to us will help us diagnose what happened."
+msgstr "اگر SMTP را در سایت خود پیکربندی نکرده اید ، بر روی دکمه زیر کلیک کنید تا اطلاعات مربوطه (اطلاعات وب سایت و گزارش خطاها) را در رایانه خود بارگیری کنید ، وقتی با برخی از خطاها مواجه شدید. ارسال پرونده ها برای ما به ما کمک می کند تا اتفاقات رخ داده را تشخیص دهیم."
+
+#: admin/class-wpvivid-admin.php:1496
+#: admin/partials/wpvivid-backup-restore-page-display.php:45
+#: admin/partials/wpvivid-backup-restore-page-display.php:455
+#: admin/partials/wpvivid-backup-restore-page-display.php:493
+#: includes/class-wpvivid.php:2911 includes/class-wpvivid.php:6969
+#: includes/class-wpvivid.php:7105
+#: includes/staging/class-wpvivid-staging-log-page.php:29
+msgid "Download"
+msgstr "دانلود"
+
+#: admin/class-wpvivid-admin.php:1614 includes/class-wpvivid-exporter.php:111
+#: includes/staging/class-wpvivid-staging-log-page.php:25
+#: includes/staging/class-wpvivid-staging-log-page.php:328
+msgid "Date"
+msgstr "تاریخ"
+
+#: admin/class-wpvivid-admin.php:1615
+#: includes/staging/class-wpvivid-staging-log-page.php:26
+#: includes/staging/class-wpvivid-staging-log-page.php:329
+msgid "Log Type"
+msgstr "نوع گزارش"
+
+#: admin/class-wpvivid-admin.php:1616
+#: includes/staging/class-wpvivid-staging-log-page.php:330
+msgid "Log File Name"
+msgstr "نام فایل گزارش"
+
+#: admin/class-wpvivid-admin.php:1617 includes/class-wpvivid-importer.php:55
+#: includes/staging/class-wpvivid-staging-log-page.php:331
+msgid "Action"
+msgstr "عمل"
+
+#: admin/class-wpvivid-admin.php:1627
+#: includes/staging/class-wpvivid-staging-log-page.php:341
+msgid " < Pre page "
+msgstr " < صفحه قبل "
+
+#: admin/class-wpvivid-admin.php:1638
+#: includes/staging/class-wpvivid-staging-log-page.php:352
+msgid " Next page > "
+msgstr " صفحه بعدی> "
+
+#: admin/class-wpvivid-admin.php:1746
+msgid "If you are a MainWP user, you can set up and control WPvivid Backup Free and Pro for every child site directly from your MainWP dashboard, using our WPvivid Backup for MainWP extension."
+msgstr "اگر کاربر MainWP هستید ، می توانید WPvivid Backup Free و Pro را برای هر سایت کودک مستقیماً از داشبورد MainWP خود تنظیم و کنترل کنید ، با استفاده از پسوند WPvivid Backup برای MainWP."
+
+#: admin/class-wpvivid-admin.php:1749
+msgid "Download WPvivid Backup for MainWP"
+msgstr "بارگیری پشتیبان WPvivid برای MainWP"
+
+#: admin/class-wpvivid-admin.php:1752
+msgid "1. Create and download backups for a specific child site"
+msgstr "1. پشتیبان گیری را برای یک سایت خاص کودک ایجاد و بارگیری کنید"
+
+#: admin/class-wpvivid-admin.php:1755
+msgid "2. Set backup schedules for all child sites"
+msgstr "2. برای همه سایتهای کودک برنامه پشتیبان تنظیم کنید"
+
+#: admin/class-wpvivid-admin.php:1759
+msgid "3. Set WPvivid Backup Free and Pro settings for all child sites"
+msgstr "3. تنظیمات WPvivid Backup Free و Pro را برای همه سایتهای کودک تنظیم کنید"
+
+#: admin/class-wpvivid-admin.php:1764
+msgid "4. Install, claim and update WPvivid Backup Pro for child sites in bulk"
+msgstr "4. نصب ، ادعا و به روزرسانی WPvivid Backup Pro برای سایت های کودک به صورت عمده"
+
+#: admin/class-wpvivid-admin.php:1769
+msgid "5. Set up remote storage for child sites in bulk (for WPvivid Backup Pro only)"
+msgstr "5. تنظیم فضای ذخیره سازی از راه دور برای سایت های کودک (فقط برای WPvivid Backup Pro)"
+
+#: admin/class-wpvivid-admin.php:1795
+msgid "Freelancer"
+msgstr "فریلنسر"
+
+#: admin/class-wpvivid-admin.php:1797
+msgid "Ultimate"
+msgstr "نهایی"
+
+#: admin/partials/wpvivid-admin-display.php:62
+msgid "Warning: There is no default remote storage available for the scheduled backups, please set up it first."
+msgstr "هشدار: فضای ذخیره سازی پیش فرض از راه دور برای نسخه پشتیبان تهیه شده در دسترس نیست ، لطفاً ابتدا آن را تنظیم کنید."
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:349
+#: admin/partials/wpvivid-schedule-page-display.php:110
+#: includes/class-wpvivid-migrate.php:1593
+#: includes/class-wpvivid-migrate.php:1617
+msgid "Database + Files (WordPress Files)"
+msgstr "پایگاه داده + پرونده ها (پرونده های وردپرس)"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:353
+#: admin/partials/wpvivid-schedule-page-display.php:115
+#: includes/class-wpvivid-migrate.php:1597
+#: includes/class-wpvivid-migrate.php:1621
+msgid "WordPress Files (Exclude Database)"
+msgstr "فایلهای وردپرس (بجز پایگاه داده)"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:357
+#: admin/partials/wpvivid-schedule-page-display.php:120
+#: includes/class-wpvivid-migrate.php:1601
+#: includes/class-wpvivid-migrate.php:1625
+msgid "Only Database"
+msgstr "فقط پایگاه داده"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:365
+#: admin/partials/wpvivid-schedule-page-display.php:24
+#: admin/partials/wpvivid-schedule-page-display.php:36
+#: admin/partials/wpvivid-schedule-page-display.php:93
+#: admin/partials/wpvivid-schedule-page-display.php:130
+#: admin/partials/wpvivid-schedule-page-display.php:213
+#: includes/class-wpvivid-migrate.php:1609
+#: includes/class-wpvivid-migrate.php:1633
+#: includes/class-wpvivid-schedule.php:117
+msgid "Pro feature: learn more"
+msgstr "ویژگی حرفه ای: بیشتر بیاموزید"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:362
+#: admin/partials/wpvivid-schedule-page-display.php:89
+#: admin/partials/wpvivid-schedule-page-display.php:126
+#: includes/class-wpvivid-schedule.php:113
+msgid "Custom"
+msgstr "سفارشی"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:402
+#: admin/partials/wpvivid-backup-restore-page-display.php:470
+msgid "About backup download"
+msgstr "درباره بارگیری پشتیبان"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:405
+#: admin/partials/wpvivid-backup-restore-page-display.php:473
+msgid "->If backups are stored in web server, the plugin will list all relevant files immediately."
+msgstr "-> اگر نسخه های پشتیبان در وب سرور ذخیره شده باشند ، پلاگین بلافاصله همه پرونده های مربوطه را لیست می کند."
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:411
+#: admin/partials/wpvivid-backup-restore-page-display.php:479
+msgid "How to restore your website from a backup(scheduled, manual, uploaded and received backup)"
+msgstr "چگونه می توان وب سایت خود را از نسخه پشتیبان تهیه کرد (برنامه پشتیبان تهیه شده ، دستی ، بارگذاری شده و دریافت شده)"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:426
+msgid "Backups"
+msgstr "پشتیبان‌ها"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:444
+#: admin/partials/wpvivid-backup-restore-page-display.php:494
+#: admin/partials/wpvivid-backup-restore-page-display.php:1187
+#: includes/class-wpvivid.php:6977 includes/class-wpvivid.php:7113
+msgid "Restore"
+msgstr "بازیابی"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:491
+msgid "Backup"
+msgstr "پشتیبان"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:404
+#: admin/partials/wpvivid-backup-restore-page-display.php:472
+msgid "->If backups are stored in remote storage, our plugin will retrieve the backup to your web server first. This may take a little time depending on the size of backup files. Please be patient. Then you can download them to your PC."
+msgstr "-> اگر نسخه های پشتیبان در حافظه از راه دور ذخیره شده باشند ، افزونه ما ابتدا نسخه پشتیبان را در وب سرور شما بازیابی می کند. این ممکن است بسته به اندازه پرونده های پشتیبان کمی طول بکشد. لطفا صبور باشید. سپس می توانید آنها را در رایانه خود بارگیری کنید."
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:492
+msgid "Storage"
+msgstr "ذخیره سازی"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:495
+#: includes/class-wpvivid-migrate.php:1215
+#: includes/class-wpvivid-migrate.php:1353
+msgid "Delete"
+msgstr "حذف"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:506
+msgid "Delete the selected backups"
+msgstr "نسخه پشتیبان تهیه شده را حذف کنید"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1027
+msgid "This backup is locked, are you sure to remove it? This backup will be deleted permanently from your hosting (localhost) and remote storages."
+msgstr "این نسخه پشتیبان قفل شده است ، آیا مطمئن هستید که آن را حذف می کنید؟ این نسخه پشتیبان برای همیشه از میزبانی (localhost) و ذخیره سازی از راه دور حذف خواهد شد."
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1036
+msgid "This request will delete the backup being downloaded, are you sure you want to continue?"
+msgstr "این درخواست نسخه پشتیبان را بارگیری می کند ، آیا مطمئن هستید که می خواهید ادامه دهید؟"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1075
+#: includes/class-wpvivid-export-import.php:416
+#: includes/snapshot/class-wpvivid-snapshot.php:1052
+msgid "Please select at least one item."
+msgstr "لطفاً حداقل یک مورد را انتخاب کنید."
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1080
+#: admin/partials/wpvivid-backup-restore-page-display.php:2710
+msgid "This request might delete the backup being downloaded, are you sure you want to continue?"
+msgstr "این درخواست ممکن است نسخه پشتیبان در حال بارگیری را حذف کند ، آیا مطمئن هستید که می خواهید ادامه دهید؟"
+
+#: admin/class-wpvivid-admin.php:280
+msgid "Step One: In the backup list, click the 'Restore' button on the backup you want to restore. This will bring up the restore tab"
+msgstr "مرحله اول: در لیست پشتیبان گیری ، روی دکمه \"بازیابی\" در نسخه پشتیبان موردنظر برای بازیابی کلیک کنید. با این کار برگه بازیابی ظاهر می شود"
+
+#: admin/class-wpvivid-admin.php:281
+msgid "Step Two: Choose an option to complete restore, if any"
+msgstr "مرحله دوم: در صورت وجود گزینه ای برای تکمیل بازیابی انتخاب کنید"
+
+#: admin/class-wpvivid-admin.php:282
+msgid "Step Three: Click 'Restore' button"
+msgstr "مرحله سوم: روی دکمه \"بازیابی\" کلیک کنید"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1183
+msgid "Restore backup from:"
+msgstr "بازیابی نسخه پشتیبان از:"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1184
+msgid "Please do not close the page or switch to other pages when a restore task is running, as it could trigger some unexpected errors."
+msgstr "لطفاً هنگام اجرای یک کار بازگرداندن ، صفحه را نبندید یا به صفحات دیگر بروید ، زیرا این امر می تواند خطاهای غیر منتظره ای را ایجاد کند."
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1185
+msgid "Restore function will replace the current site's themes, plugins, uploads, database and/or other content directories with the existing equivalents in the selected backup."
+msgstr "عملکرد بازیابی ، معادل های موجود در نسخه پشتیبان انتخاب شده را جایگزین مضامین ، افزونه ها ، آپلودها ، پایگاه داده و یا سایر فهرست های محتوای سایت فعلی می کند."
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1189
+msgid "Retrieve the backup to localhost"
+msgstr "نسخه پشتیبان را در localhost بازیابی کنید"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1190
+msgid "The backup is stored on the remote storage, click on the button to download it to localhost."
+msgstr "نسخه پشتیبان در حافظه از راه دور ذخیره شده است ، بر روی دکمه کلیک کنید تا آن را در localhost بارگیری کنید."
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2300
+#: admin/partials/wpvivid-settings-page-display.php:330
+#: includes/class-wpvivid-migrate.php:1678 includes/class-wpvivid.php:4671
+#: includes/new_backup/class-wpvivid-backup2.php:1033
+#: includes/new_backup/class-wpvivid-backup2.php:1127
+msgid "Total Size:"
+msgstr "اندازه کل:"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2301
+#: includes/class-wpvivid-migrate.php:1679 includes/class-wpvivid.php:4672
+#: includes/new_backup/class-wpvivid-backup2.php:1034
+#: includes/new_backup/class-wpvivid-backup2.php:1128
+msgid "Uploaded:"
+msgstr "بارگذاری شده:"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2302
+#: includes/class-wpvivid-migrate.php:1680 includes/class-wpvivid.php:4673
+#: includes/new_backup/class-wpvivid-backup2.php:1035
+#: includes/new_backup/class-wpvivid-backup2.php:1129
+msgid "Speed:"
+msgstr "سرعت:"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2305
+#: includes/class-wpvivid-migrate.php:1683 includes/class-wpvivid.php:4676
+#: includes/new_backup/class-wpvivid-backup2.php:1038
+#: includes/new_backup/class-wpvivid-backup2.php:1132
+msgid "Network Connection:"
+msgstr "اتصال شبکه:"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2311
+#: includes/class-wpvivid-migrate.php:405
+#: includes/class-wpvivid-migrate.php:1689
+msgid "Cancel"
+msgstr "لغو"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2418
+msgid "Back Up Manually"
+msgstr "پشتیبان گیری دستی"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2423
+msgid "Local Storage Directory:"
+msgstr "فهرست محلی ذخیره سازی:"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2425
+msgid "rename directory"
+msgstr "تغییر نام دایرکتوری"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2453
+msgid "Save Backups to Local"
+msgstr "ذخیره پشتیبان گیری در محلی"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2457
+msgid "Send Backup to Remote Storage:"
+msgstr "ارسال پشتیبان برای ذخیره سازی از راه دور:"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2501
+msgid "Backup Now"
+msgstr "تهیه پشتیبان"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2506
+msgid "This backup can only be deleted manually"
+msgstr "این نسخه پشتیبان فقط به صورت دستی قابل حذف است"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2887
+msgid "The settings are only for manual backup, which won't affect schedule settings."
+msgstr "تنظیمات فقط برای تهیه پشتیبان دستی است ، که بر تنظیمات برنامه تأثیر نمی گذارد."
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2904
+msgid "Backup Schedule"
+msgstr "برنامه پشتیبان گیری"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2906
+msgid "Schedule Status: "
+msgstr "وضعیت برنامه "
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2908
+msgid "Server Time: "
+msgstr "زمان سرور "
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2910
+msgid "Next Backup: "
+msgstr "پشتیبان گیری بعدی "
+
+#: admin/partials/wpvivid-remote-storage-page-display.php:6
+#: admin/partials/wpvivid-remote-storage-page-display.php:410
+msgid "Storages"
+msgstr "انبارها"
+
+#: admin/partials/wpvivid-remote-storage-page-display.php:14
+#: admin/partials/wpvivid-remote-storage-page-display.php:412
+msgid "Storage Edit"
+msgstr "ویرایش ذخیره سازی"
+
+#: admin/partials/wpvivid-remote-storage-page-display.php:26
+#: admin/partials/wpvivid-remote-storage-page-display.php:419
+msgid "Please choose one storage to save your backups (remote storage)"
+msgstr "لطفاً برای ذخیره پشتیبان گیری خود ، یک فضای ذخیره سازی انتخاب کنید (فضای ذخیره سازی از راه دور)"
+
+#: admin/partials/wpvivid-remote-storage-page-display.php:34
+#: admin/partials/wpvivid-remote-storage-page-display.php:427
+msgid "Storage Provider"
+msgstr "ارائه دهنده ذخیره سازی"
+
+#: admin/partials/wpvivid-remote-storage-page-display.php:35
+#: admin/partials/wpvivid-remote-storage-page-display.php:428
+msgid "Remote Storage Alias"
+msgstr "نام مستعار ذخیره سازی از راه دور"
+
+#: admin/partials/wpvivid-remote-storage-page-display.php:36
+#: admin/partials/wpvivid-remote-storage-page-display.php:429
+#: includes/snapshot/class-wpvivid-snapshots-list.php:42
+msgid "Actions"
+msgstr "اقدامات"
+
+#: admin/partials/wpvivid-schedule-page-display.php:7
+msgid "Schedule Settings"
+msgstr "تنظیمات برنامه"
+
+#: admin/partials/wpvivid-schedule-page-display.php:15
+msgid "Enable backup schedule"
+msgstr "برنامه پشتیبان را فعال کنید"
+
+#: admin/partials/wpvivid-schedule-page-display.php:20
+msgid "Enable Incremental Backup"
+msgstr "پشتیبان گیری افزایشی را فعال کنید"
+
+#: admin/partials/wpvivid-schedule-page-display.php:173
+msgid "Highlighted icon illuminates that you have choosed a remote storage to store backups"
+msgstr "نماد برجسته روشن می کند که شما یک ذخیره سازی از راه دور برای ذخیره پشتیبان انتخاب کرده اید"
+
+#: admin/partials/wpvivid-schedule-page-display.php:210
+msgid "+ Add another schedule"
+msgstr "+ یک برنامه دیگر اضافه کنید"
+
+#: admin/partials/wpvivid-schedule-page-display.php:50
+msgid "Being subjected to mechanisms of PHP, a scheduled backup task for your site will be triggered only when the site receives at least a visit at any page."
+msgstr "گر تحت مکانیسم های PHP قرار بگیرید ، فقط درصورتی که سایت حداقل بازدید از هر صفحه را داشته باشد ، یک کار تهیه برنامه پشتیبان برای سایت شما آغاز می شود."
+
+#: admin/partials/wpvivid-settings-page-display.php:115
+msgid "backups retained"
+msgstr "پشتیبان گیری حفظ شد"
+
+#: admin/partials/wpvivid-settings-page-display.php:115
+msgid "Pro feature: Retain more backups"
+msgstr "ویژگی Pro: نسخه پشتیبان بیشتر تهیه کنید"
+
+#: admin/partials/wpvivid-settings-page-display.php:120
+msgid "Calculate the size of files, folder and database before backing up"
+msgstr "بل از تهیه نسخه پشتیبان ، اندازه پرونده ها ، پوشه و پایگاه داده را محاسبه کنید"
+
+#: admin/partials/wpvivid-settings-page-display.php:126
+msgid "Show WPvivid backup plugin on top admin bar"
+msgstr "پلاگین پشتیبان WPvivid را در نوار مدیر بالا نشان دهید"
+
+#: admin/partials/wpvivid-settings-page-display.php:138
+msgid "Keep storing the backups in localhost after uploading to remote storage"
+msgstr "پس از بارگذاری در حافظه از راه دور ، پشتیبان گیری را در localhost ذخیره کنید"
+
+#: admin/partials/wpvivid-settings-page-display.php:155
+msgid "Backup Folder"
+msgstr "پوشه پشتیبان"
+
+#: admin/partials/wpvivid-settings-page-display.php:157
+msgid "Name your folder, this folder must be writable for creating backup files."
+msgstr "پوشه خود را نامگذاری کنید ، این پوشه باید برای ایجاد پرونده های پشتیبان قابل نوشتن باشد."
+
+#: admin/partials/wpvivid-settings-page-display.php:159
+msgid "Local storage directory:"
+msgstr "فهرست محلی ذخیره سازی:"
+
+#: admin/partials/wpvivid-settings-page-display.php:164
+msgid "Display domain(url) of current site in backup name. (e.g. domain_wpvivid-5ceb938b6dca9_2019-05-27-07-36_backup_all.zip)"
+msgstr "دامنه (url) سایت فعلی را به نام پشتیبان نمایش دهید. (به عنوان مثال domain_wpvivid-5ceb938b6dca9_2019-05-27-07-36_backup_all.zip)"
+
+#: admin/partials/wpvivid-settings-page-display.php:169
+msgid "Remove out-of-date backups"
+msgstr "حذف پشتیبان‌های تاریخ گذشته"
+
+#: admin/partials/wpvivid-settings-page-display.php:173
+msgid "Web Server Directory:"
+msgstr "فهرست وب سرور:"
+
+#: admin/partials/wpvivid-settings-page-display.php:174
+msgid "Remote Storage Directory:"
+msgstr "فهرست ذخیره سازی از راه دور:"
+
+#: admin/partials/wpvivid-settings-page-display.php:186
+msgid "Remove"
+msgstr "برداشتن"
+
+#: admin/partials/wpvivid-settings-page-display.php:187
+msgid "The action is irreversible! It will remove all backups are out-of-date (including local web server and remote storage) if they exist."
+msgstr "این اقدام برگشت ناپذیر است ! تمام پشتیبانهای تاریخ‌گذشته حذف خواهند شد ( شامل لوکال هاست و ذخیره راه دور اگر موجود باشند.)"
+
+#: admin/partials/wpvivid-settings-page-display.php:252
+msgid "Enable email report"
+msgstr "گزارش ایمیل را فعال کنید"
+
+#: admin/partials/wpvivid-settings-page-display.php:266
+msgid "Test Email"
+msgstr "ایمیل تست"
+
+#: admin/partials/wpvivid-settings-page-display.php:271
+msgid "Always send an email notification when a backup is complete"
+msgstr "همیشه وقتی نسخه پشتیبان تهیه شد ، یک اعلان ایمیل ارسال کنید"
+
+#: admin/partials/wpvivid-settings-page-display.php:275
+msgid "Only send an email notification when a backup fails"
+msgstr "فقط در صورت عدم موفقیت در تهیه نسخه پشتیبان ، یک اعلان ایمیل ارسال کنید"
+
+#: admin/partials/wpvivid-settings-page-display.php:279
+msgid "Pro feature: Add another email address to get report"
+msgstr "ویژگی Pro: برای دریافت گزارش ، آدرس ایمیل دیگری اضافه کنید"
+
+#: admin/partials/wpvivid-settings-page-display.php:326
+msgid "Web-server disk space in use by WPvivid"
+msgstr "فضای دیسک وب سرور مورد استفاده توسط WPvivid"
+
+#: admin/partials/wpvivid-settings-page-display.php:334
+msgid "Calculate Sizes"
+msgstr "اندازه ها را محاسبه کنید"
+
+#: admin/partials/wpvivid-settings-page-display.php:358
+msgid "Empty"
+msgstr "خالی"
+
+#: admin/partials/wpvivid-settings-page-display.php:464
+msgid "Export"
+msgstr "صادر"
+
+#: admin/partials/wpvivid-settings-page-display.php:465
+msgid "Click 'Export' button to save WPvivid settings on your local computer."
+msgstr "برای ذخیره تنظیمات WPvivid در رایانه محلی خود ، دکمه \"صادرات\" را کلیک کنید."
+
+#: admin/partials/wpvivid-settings-page-display.php:469
+#: includes/class-wpvivid-export-import.php:2342
+#: includes/class-wpvivid-importer.php:161
+msgid "Import"
+msgstr "وارد كردن"
+
+#: admin/partials/wpvivid-settings-page-display.php:470
+msgid "Importing the json file can help you set WPvivid's configuration on another wordpress site quickly."
+msgstr "وارد کردن فایل json می تواند به شما کمک کند تنظیمات WPvivid را به سرعت در یک سایت وردپرس دیگر قرار دهید."
+
+#: admin/partials/wpvivid-settings-page-display.php:676
+msgid "Database access method."
+msgstr "روش دسترسی به پایگاه داده."
+
+#: admin/partials/wpvivid-settings-page-display.php:681
+msgid "WPDB option has a better compatibility, but the speed of backup and restore is slower."
+msgstr "گزینه WPDB سازگاری بهتری دارد اما سرعت تهیه نسخه پشتیبان و بازیابی کندتر است."
+
+#: admin/partials/wpvivid-settings-page-display.php:687
+msgid "It is recommended to choose PDO option if pdo_mysql extension is installed on your server, which lets you backup and restore your site faster."
+msgstr "اگر پسوند pdo_mysql بر روی سرور شما نصب شده باشد ، به شما امکان می دهد سریعتر از سایت خود پشتیبان تهیه و بازیابی کنید ، توصیه می شود گزینه PDO را انتخاب کنید."
+
+#: admin/partials/wpvivid-settings-page-display.php:738
+msgid "Compress Files Every"
+msgstr "فشرده سازی پرونده ها در هر"
+
+#: admin/partials/wpvivid-settings-page-display.php:743
+msgid "Exclude the files which are larger than"
+msgstr "خارج کردن فایل‌هایی که بزرگتر هستن از"
+
+#: admin/partials/wpvivid-settings-page-display.php:746
+msgid "Using the option will ignore the file larger than the certain size in MB when backing up, '0' (zero) means unlimited."
+msgstr "با استفاده از گزینه ، پرونده بزرگتر از اندازه مشخص در MB هنگام پشتیبان گیری نادیده گرفته می شود   '0' (صفر) به معنای نامحدود است."
+
+#: admin/partials/wpvivid-settings-page-display.php:748
+msgid "PHP script execution timeout for backup"
+msgstr "زمان اجرای اسکریپت php برای پشتیبان‌گیری از دست رفت"
+
+#: admin/partials/wpvivid-settings-page-display.php:751
+msgid "The time-out is not your server PHP time-out. With the execution time exhausted, our plugin will shut the process of backup down. If the progress of backup encounters a time-out, that means you have a medium or large sized website, please try to scale the value bigger."
+msgstr "تایم اتم ، PHP سرور شما نیست. با اتمام زمان اجرا ، افزونه ما روند خاموش کردن نسخه پشتیبان را متوقف می کند. اگر پیشرفت نسخه پشتیبان با وقفه زمانی روبرو شد ، این بدان معناست که شما یک وب سایت متوسط ​​یا بزرگ دارید ، لطفا سعی کنید مقادیر را بزرگتر کنید."
+
+#: admin/partials/wpvivid-settings-page-display.php:803
+msgid "PHP script execution timeout for restore"
+msgstr "زمان اجرا برای اجرای اسکریپت PHP برای بازیابی از دست رفت"
+
+#: admin/partials/wpvivid-settings-page-display.php:806
+msgid "The time-out is not your server PHP time-out. With the execution time exhausted, our plugin will shut the process of restore down. If the progress of restore encounters a time-out, that means you have a medium or large sized website, please try to scale the value bigger."
+msgstr "تایم اتم ، PHP سرور شما نیست. با اتمام زمان اجرا ، افزونه ما روند بازیابی را متوقف می کند. اگر پیشرفت در بازگرداندن با وقفه زمانی روبرو شد ، این بدان معنی است که شما یک وب سایت متوسط ​​یا بزرگ دارید ، لطفا سعی کنید مقادیر را بزرگتر کنید."
+
+#: admin/partials/wpvivid-settings-page-display.php:753
+msgid "PHP Memory Limit for backup"
+msgstr "PHP Memory Limit برای پشتیبان گیری"
+
+#: admin/partials/wpvivid-settings-page-display.php:756
+msgid "Adjust this value to apply for a temporary PHP memory limit for WPvivid backup plugin to run a backup. We set this value to 256M by default. Increase the value if you encounter a memory exhausted error. Note: some web hosting providers may not support this."
+msgstr "این مقدار را تنظیم کنید تا برای اجرای نسخه پشتیبان از محدودیت حافظه PHP موقت برای افزونه پشتیبان گیری WPvivid استفاده کنید. ما این مقدار را به طور پیش فرض روی 256M تنظیم کردیم. اگر با خطای تمام شده حافظه مواجه شدید ، مقدار را افزایش دهید. توجه: ممکن است برخی از ارائه دهندگان خدمات میزبانی وب از این پشتیبانی نکنند."
+
+#: admin/partials/wpvivid-settings-page-display.php:808
+msgid "PHP Memory Limit for restoration"
+msgstr "محدودیت حافظه PHP برای ترمیم"
+
+#: admin/partials/wpvivid-settings-page-display.php:768
+msgid "Chunk Size"
+msgstr "اندازه تکه"
+
+#: admin/partials/wpvivid-settings-page-display.php:835
+msgid "General Settings"
+msgstr "تنظیمات عمومی"
+
+#: admin/partials/wpvivid-settings-page-display.php:841
+msgid "Advanced Settings"
+msgstr "تنظیمات پیشرفته"
+
+#: includes/class-wpvivid-backup-uploader.php:771
+msgid "Tips: Click the button below to scan all uploaded or received backups in directory"
+msgstr "نکات: برای اسکن کلیه نسخه های پشتیبان بارگذاری شده یا دریافت شده در فهرست ، روی دکمه زیر کلیک کنید"
+
+#: includes/class-wpvivid-backup-uploader.php:774
+msgid "Scan uploaded backup or received backup"
+msgstr "پشتیبان بارگذاری شده یا پشتیبان دریافت شده را اسکن کنید"
+
+#: admin/partials/wpvivid-settings-page-display.php:811
+msgid "Adjust this value to apply for a temporary PHP memory limit for WPvivid backup plugin in restore process. We set this value to 256M by default. Increase the value if you encounter a memory exhausted error. Note: some web hosting providers may not support this."
+msgstr "این مقدار را برای درخواست محدودیت حافظه PHP موقت برای افزونه پشتیبان گیری WPvivid در روند بازیابی تنظیم کنید. ما این مقدار را به طور پیش فرض روی 256M تنظیم کردیم. اگر با خطای تمام شده حافظه مواجه شدید ، مقدار را افزایش دهید. توجه: ممکن است برخی از ارائه دهندگان خدمات میزبانی وب از این پشتیبانی نکنند."
+
+#: includes/class-wpvivid-backup-uploader.php:832
+msgid "Drop files here"
+msgstr "فایلها را اینجا رها کنید"
+
+#: includes/class-wpvivid-backup-uploader.php:834
+msgid "Select Files"
+msgstr "فایلها را انتخاب کنید"
+
+#: includes/class-wpvivid-backup.php:1113
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2769
+msgid "Ready to backup. Progress: 0%, running time: 0second."
+msgstr "آماده پشتیبان گیری پیشرفت: 0٪ ، زمان اجرا: 0 ثانیه."
+
+#: includes/class-wpvivid-backup.php:1148
+#: includes/class-wpvivid-backup.php:1161
+#: includes/class-wpvivid-export-import.php:1976
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2805
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2818
+msgid "Progress: "
+msgstr "پیش رفتن "
+
+#: includes/class-wpvivid-backup.php:1148
+#: includes/class-wpvivid-backup.php:1161
+#: includes/class-wpvivid-export-import.php:1976
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2805
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2818
+msgid "running time: "
+msgstr "زمان اجرا "
+
+#: includes/class-wpvivid-backup.php:1167
+#: includes/class-wpvivid-backup.php:1184
+#: includes/class-wpvivid-function-realize.php:56
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2824
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2844
+msgid "The backup will be canceled after backing up the current chunk ends."
+msgstr "پس از پایان نسخه پشتیبان تهیه نسخه پشتیبان ، لغو نسخه پشتیبان تهیه می شود."
+
+#: includes/class-wpvivid-export-import.php:141
+#: includes/class-wpvivid-export-import.php:2296
+msgid "Learn more"
+msgstr "بیشتر بدانید"
+
+#: includes/class-wpvivid-export-import.php:144
+msgid "This will contain all of your posts, pages, comments, terms and images (original images, featured images and thumbnails)."
+msgstr "این شامل همه پست ها ، صفحات ، نظرات ، شرایط و تصاویر شما (تصاویر اصلی ، تصاویر برجسته و تصاویر کوچک) خواهد بود."
+
+#: includes/class-wpvivid-export-import.php:145
+#: includes/class-wpvivid-export-import.php:2299
+msgid "Note:"
+msgstr "توجه داشته باشید:"
+
+#: includes/class-wpvivid-export-import.php:145
+msgid "Try to select fewer items when you are facing a shortage of server resources (typically presented as a timeout error)."
+msgstr "سعی کنید موارد کمتری را انتخاب کنید که با کمبود منابع سرور روبرو هستید (که معمولاً به عنوان خطای وقفه ارائه می شود)."
+
+#: includes/class-wpvivid-export-import.php:161
+msgid "Choose post type"
+msgstr "نوع پست را انتخاب کنید"
+
+#: includes/class-wpvivid-export-import.php:167
+msgid "Post"
+msgstr "پست"
+
+#: includes/class-wpvivid-export-import.php:170
+msgid "Page"
+msgstr "صفحه"
+
+#: includes/class-wpvivid-export-import.php:173
+msgid "More post types coming soon..."
+msgstr "انواع دیگر پست ها به زودی ..."
+
+#: includes/class-wpvivid-export-import.php:178
+#: includes/class-wpvivid-export-import.php:201
+msgid "Next Step"
+msgstr "گام بعدی"
+
+#: includes/class-wpvivid-export-import.php:709
+msgid "Choose what to export"
+msgstr "انتخاب کنید چه چیزی صادر شود"
+
+#: includes/class-wpvivid-export-import.php:720
+msgid "Filter Posts/Pages"
+msgstr "فیلتر کردن پست ها / صفحات"
+
+#: includes/class-wpvivid-export-import.php:740
+msgid "All Categories"
+msgstr "همه دسته بندی ها"
+
+#: includes/class-wpvivid-export-import.php:782
+msgid "All Authors"
+msgstr "همه نویسندگان"
+
+#: includes/class-wpvivid-export-import.php:812
+#: includes/class-wpvivid-export-import.php:841
+msgid "&mdash; Select &mdash;"
+msgstr "& mdash؛ & mdash را انتخاب کنید;"
+
+#: includes/class-wpvivid-export-import.php:952
+msgid "Only letters (except for wpvivid) and numbers are allowed."
+msgstr "فقط حروف (به جز wpvivid) و اعداد مجاز هستند."
+
+#: includes/class-wpvivid-export-import.php:960
+msgid "Sample:"
+msgstr "نمونه:"
+
+#: includes/class-wpvivid-export-import.php:1746
+#: includes/class-wpvivid-export-import.php:1796
+#: includes/class-wpvivid-interface-mainwp.php:156
+#: includes/class-wpvivid-migrate.php:855 includes/class-wpvivid.php:741
+#: includes/class-wpvivid.php:1089 includes/class-wpvivid.php:1433
+#: includes/new_backup/class-wpvivid-backup2.php:130
+#: includes/new_backup/class-wpvivid-backup2.php:1707
+msgid "A task is already running. Please wait until the running task is complete, and try again."
+msgstr "یک کار در حال اجرا است. لطفا صبر کنید تا کار در حال انجام کامل شود ، و دوباره امتحان کنید."
+
+#: includes/class-wpvivid-export-import.php:2049
+msgid "Task time out."
+msgstr "وقت پایان کار."
+
+#: includes/class-wpvivid-export-import.php:2253
+msgid "File size not match. please retry again."
+msgstr "اندازه پرونده مطابقت ندارد لطفا دوباره امتحان کنید."
+
+#: includes/class-wpvivid-export-import.php:2294
+msgid "Import posts or pages with images in bulk."
+msgstr "پستها یا صفحات دارای تصاویر را به صورت انبوه وارد کنید."
+
+#: includes/class-wpvivid-export-import.php:2327
+msgid "Assign author"
+msgstr "اختصاص دادن نویسنده"
+
+#: includes/class-wpvivid-export-import.php:2329
+msgid "Select an existing author:"
+msgstr "نویسنده موجود را انتخاب کنید:"
+
+#: includes/class-wpvivid-export-import.php:2330
+msgid "- Select -"
+msgstr "- انتخاب کنید -"
+
+#: includes/class-wpvivid-export-import.php:2332
+msgid "Import Setting"
+msgstr "وارد کردن تنظیمات"
+
+#: includes/class-wpvivid-export-import.php:2336
+msgid "Overwrite existing pages"
+msgstr "بازنویسی صفحات موجود"
+
+#: includes/class-wpvivid-exporter.php:77
+msgid "Author"
+msgstr "نویسنده"
+
+#: includes/class-wpvivid-exporter.php:109
+msgid "Comments"
+msgstr "نظرات"
+
+#: includes/class-wpvivid-exporter.php:224
+msgid "Unpublished"
+msgstr "منتشر نشده"
+
+#: includes/class-wpvivid-exporter.php:241
+msgid "Published"
+msgstr "منتشر شده"
+
+#: includes/class-wpvivid-exporter.php:244
+msgid "Missed schedule"
+msgstr "برنامه از دست رفته"
+
+#: includes/class-wpvivid-exporter.php:246
+msgid "Scheduled"
+msgstr "برنامه ریزی شده"
+
+#: includes/class-wpvivid-exporter.php:249
+msgid "Last Modified"
+msgstr "آخرین اصلاح شده"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:219
+#: includes/class-wpvivid-exporter.php:500
+#: includes/class-wpvivid-importer.php:272
+#: includes/snapshot/class-wpvivid-snapshots-list.php:233
+#: includes/staging/class-wpvivid-staging-log-page.php:202
+#: includes/staging/class-wpvivid-staging-sites-list.php:553
+#: includes/staging/class-wpvivid-staging-sites-list.php:924
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:194
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:526
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:258
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:668
+msgid "First page"
+msgstr "صفحه اول"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:230
+#: includes/class-wpvivid-exporter.php:511
+#: includes/class-wpvivid-importer.php:283
+#: includes/snapshot/class-wpvivid-snapshots-list.php:244
+#: includes/staging/class-wpvivid-staging-log-page.php:213
+#: includes/staging/class-wpvivid-staging-sites-list.php:564
+#: includes/staging/class-wpvivid-staging-sites-list.php:935
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:205
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:537
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:269
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:679
+msgid "Previous page"
+msgstr "صفحه قبلی"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:237
+#: admin/partials/wpvivid-backup-restore-page-display.php:241
+#: includes/class-wpvivid-exporter.php:518
+#: includes/class-wpvivid-exporter.php:522
+#: includes/class-wpvivid-importer.php:290
+#: includes/class-wpvivid-importer.php:294
+#: includes/snapshot/class-wpvivid-snapshots-list.php:251
+#: includes/snapshot/class-wpvivid-snapshots-list.php:255
+#: includes/staging/class-wpvivid-staging-log-page.php:220
+#: includes/staging/class-wpvivid-staging-log-page.php:224
+#: includes/staging/class-wpvivid-staging-sites-list.php:571
+#: includes/staging/class-wpvivid-staging-sites-list.php:575
+#: includes/staging/class-wpvivid-staging-sites-list.php:942
+#: includes/staging/class-wpvivid-staging-sites-list.php:946
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:212
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:216
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:544
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:548
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:276
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:280
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:686
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:690
+msgid "Current Page"
+msgstr "صفحه فعلی"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:255
+#: includes/class-wpvivid-exporter.php:536
+#: includes/class-wpvivid-importer.php:308
+#: includes/snapshot/class-wpvivid-snapshots-list.php:269
+#: includes/staging/class-wpvivid-staging-log-page.php:238
+#: includes/staging/class-wpvivid-staging-sites-list.php:589
+#: includes/staging/class-wpvivid-staging-sites-list.php:960
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:230
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:562
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:294
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:704
+msgid "Next page"
+msgstr "صفحه بعدی>"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:265
+#: includes/class-wpvivid-exporter.php:546
+#: includes/class-wpvivid-importer.php:318
+#: includes/snapshot/class-wpvivid-snapshots-list.php:279
+#: includes/staging/class-wpvivid-staging-log-page.php:248
+#: includes/staging/class-wpvivid-staging-sites-list.php:599
+#: includes/staging/class-wpvivid-staging-sites-list.php:970
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:240
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:572
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:304
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:714
+msgid "Last page"
+msgstr "آخرین صفحه"
+
+#: includes/class-wpvivid-function-realize.php:156
+#: includes/class-wpvivid-function-realize.php:193
+#: includes/class-wpvivid.php:784 includes/class-wpvivid.php:920
+msgid "Retrieving the backup information failed while showing log. Please try again later."
+msgstr "هنگام نمایش گزارش ، بازیابی اطلاعات پشتیبان انجام نشد. لطفاً بعداً دوباره امتحان کنید."
+
+#: includes/class-wpvivid-function-realize.php:161
+#: includes/class-wpvivid-function-realize.php:182
+#: includes/class-wpvivid-function-realize.php:199
+#: includes/class-wpvivid.php:792 includes/class-wpvivid.php:868
+#: includes/class-wpvivid.php:929 includes/class-wpvivid.php:6658
+#: includes/staging/class-wpvivid-staging-log-page.php:857
+#: includes/staging/class-wpvivid-staging-log-page.php:867
+#: includes/staging/class-wpvivid-staging-log-page.php:1068
+#: includes/staging/class-wpvivid-staging-log-page.php:1082
+msgid "The log not found."
+msgstr "گزارش یافت نشد."
+
+#: includes/class-wpvivid-importer.php:51
+msgid "File Name"
+msgstr "نام فایل"
+
+#: includes/class-wpvivid-importer.php:52
+msgid "Post Types"
+msgstr "انواع ارسال"
+
+#: includes/class-wpvivid-importer.php:53
+msgid "Count"
+msgstr "شمردن"
+
+#: includes/class-wpvivid-importer.php:54
+msgid "Media Files Size"
+msgstr "اندازه پرونده های رسانه"
+
+#: includes/class-wpvivid-importer.php:1730
+#: includes/class-wpvivid-importer.php:1831
+msgid "Sorry, this file type is not permitted for security reasons."
+msgstr "متأسفیم ، این نوع پرونده به دلایل امنیتی مجاز نیست."
+
+#: includes/class-wpvivid-importer.php:1778
+msgid "Fetching attachments is not enabled"
+msgstr "واکشی پیوست ها فعال نیست"
+
+#: includes/class-wpvivid-importer.php:1791
+msgid "Invalid file type"
+msgstr "نوع پرونده نامعتبر است"
+
+#: includes/class-wpvivid-importer.php:1936
+#: includes/class-wpvivid-importer.php:1981
+#: includes/class-wpvivid-importer.php:1989
+msgid "There was an error when reading this WXR file"
+msgstr "هنگام خواندن این پرونده WXR خطایی روی داد"
+
+#: includes/class-wpvivid-importer.php:1937
+msgid "Details are shown above. The importer will now try again with a different parser..."
+msgstr "جزئیات در بالا نشان داده شده است. وارد کننده اکنون با تجزیه کننده دیگری دوباره امتحان می کند ..."
+
+#: includes/class-wpvivid-importer.php:1993
+#: includes/class-wpvivid-importer.php:1998
+#: includes/class-wpvivid-importer.php:2223
+#: includes/class-wpvivid-importer.php:2419
+msgid "This does not appear to be a WXR file, missing/invalid WXR version number"
+msgstr "به نظر نمی رسد این یک پرونده WXR باشد ، شماره نسخه WXR از دست رفته / نامعتبر باشد"
+
+#: includes/class-wpvivid-interface-mainwp.php:181
+#: includes/class-wpvivid-migrate.php:908 includes/class-wpvivid.php:732
+msgid "Error occurred while parsing the request data. Please try to run backup again."
+msgstr "هنگام تجزیه و تحلیل داده های درخواست ، خطایی روی داد. لطفاً دوباره سعی کنید نسخه پشتیبان تهیه کنید."
+
+#: includes/class-wpvivid-interface-mainwp.php:299
+#: includes/class-wpvivid-public-interface.php:195
+#: includes/class-wpvivid.php:819 includes/class-wpvivid.php:849
+#: includes/class-wpvivid.php:954 includes/class-wpvivid.php:6683
+#: includes/staging/class-wpvivid-staging-log-page.php:892
+#: includes/staging/class-wpvivid-staging-log-page.php:1145
+msgid "Reading the log failed. Please try again."
+msgstr "خواندن گزارش ناموفق بود. لطفا دوباره تلاش کنید."
+
+#: includes/class-wpvivid-mail-report.php:1110 includes/class-wpvivid.php:6255
+msgid "Unable to send email. Please check the configuration of email server."
+msgstr "ارسال ایمیل امکان پذیر نیست. لطفا پیکربندی سرور ایمیل را بررسی کنید."
+
+#: includes/class-wpvivid-migrate.php:52
+msgid "Auto-Migration"
+msgstr "مهاجرت خودکار"
+
+#: includes/class-wpvivid-migrate.php:59
+msgid "Key"
+msgstr "کلید"
+
+#: includes/class-wpvivid-migrate.php:465
+msgid "The key will expire in "
+msgstr "کلید منقضی می شود "
+
+#: includes/class-wpvivid-migrate.php:472
+msgid "Tips: For security reason, please choose an appropriate expiration time for the key."
+msgstr "نکات: به دلایل امنیتی ، لطفاً زمان انقضا مناسب کلید را انتخاب کنید."
+
+#: includes/class-wpvivid-migrate.php:474
+msgid "Generate"
+msgstr "تولید می کنند"
+
+#: includes/class-wpvivid-migrate.php:1191
+#: includes/class-wpvivid-migrate.php:1329
+msgid "How to get a site key?"
+msgstr "چگونه می توان کلید سایت را دریافت کرد؟"
+
+#: admin/class-wpvivid-admin.php:283
+msgid "1. Visit Key tab page of WPvivid backup plugin of destination site."
+msgstr "1. به صفحه برگه Key افزونه پشتیبان گیری WPvivid سایت مقصد مراجعه کنید."
+
+#: admin/class-wpvivid-admin.php:284
+msgid "2. Generate a key by clicking Generate button and copy it."
+msgstr "2. با کلیک بر روی دکمه Generate ، یک کلید ایجاد کرده و آن را کپی کنید."
+
+#: includes/class-wpvivid-migrate.php:463
+msgid "In order to allow another site to send a backup to this site, please generate a key below. Once the key is generated, this site is ready to receive a backup from another site. Then, please copy and paste the key in sending site and save it."
+msgstr "برای اینکه به سایت دیگری اجازه دهید نسخه پشتیبان را به این سایت بفرستد ، لطفاً در زیر یک کلید ایجاد کنید. پس از تولید کلید ، این سایت آماده دریافت نسخه پشتیبان از سایت دیگری است. سپس ، لطفاً کلید را در ارسال سایت کپی و جایگذاری کنید و آن را ذخیره کنید."
+
+#: admin/class-wpvivid-admin.php:285
+msgid "3. Go back to this page and paste the key in key box below. Lastly, click Save button."
+msgstr "3. به این صفحه برگردید و کلید را در جعبه کلید زیر وارد کنید. در آخر ، روی دکمه ذخیره کلیک کنید."
+
+#: includes/class-wpvivid-migrate.php:392
+#: includes/class-wpvivid-migrate.php:1464
+msgid "The feature can help you transfer a Wordpress site to a new domain(site). It would be a convenient way to migrate your WP site from dev environment to live server or from old server to the new."
+msgstr "این ویژگی می تواند به شما کمک کند یک سایت وردپرس را به یک دامنه (سایت) جدید منتقل کنید. این یک روش مناسب برای انتقال سایت WP شما از محیط dev به سرور زنده یا از سرور قدیمی به جدید است."
+
+#: includes/class-wpvivid-migrate.php:416
+#: includes/class-wpvivid-migrate.php:1474
+msgid "Choose the content you want to transfer"
+msgstr "محتوایی را که می خواهید منتقل کنید انتخاب کنید"
+
+#: includes/class-wpvivid-migrate.php:429
+#: includes/class-wpvivid-migrate.php:1571
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:772
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:810
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1100
+msgid "Note: "
+msgstr "توجه داشته باشید: "
+
+#: includes/class-wpvivid-migrate.php:441
+#: includes/class-wpvivid-migrate.php:1580
+msgid "How to migrate Wordpress site manually to a new domain(site) with WPvivid backup plugin?"
+msgstr "چگونه می توان سایت وردپرس را به صورت دستی به یک دامنه (سایت) جدید با پلاگین پشتیبان WPvivid منتقل کرد؟"
+
+#: includes/class-wpvivid-migrate.php:442
+#: includes/class-wpvivid-migrate.php:1581
+msgid "1. Download a backup in backups list to your computer."
+msgstr "1. پشتیبان گیری را در لیست پشتیبان گیری در رایانه خود بارگیری کنید."
+
+#: includes/class-wpvivid-migrate.php:443
+#: includes/class-wpvivid-migrate.php:1582
+msgid "2. Upload the backup to destination site. There are two ways available to use:"
+msgstr "2. نسخه پشتیبان را در سایت مقصد بارگذاری کنید. دو روش برای استفاده در دسترس است:"
+
+#: includes/class-wpvivid-migrate.php:444
+#: includes/class-wpvivid-migrate.php:1583
+msgid "2.1 Upload the backup to the upload section of WPvivid backup plugin in destination site."
+msgstr "2.1 نسخه پشتیبان را در قسمت بارگذاری افزونه پشتیبان گیری WPvivid در سایت مقصد بارگذاری کنید."
+
+#: includes/class-wpvivid-migrate.php:446
+#: includes/class-wpvivid-migrate.php:1585
+msgid "3. Once done, the backup appears in backups list. Then, restore the backup."
+msgstr "3. پس از اتمام ، پشتیبان گیری در لیست پشتیبان ها ظاهر می شود. سپس ، پشتیبان گیری را بازیابی کنید."
+
+#: includes/class-wpvivid-migrate.php:1697
+msgid "Transfer succeeded. Please scan the backup list on the destination site to display the backup, then restore the backup."
+msgstr "انتقال موفقیت آمیز بود. لطفاً لیست پشتیبان را در سایت مقصد اسکن کنید تا نسخه پشتیبان نمایش داده شود ، سپس نسخه پشتیبان تهیه کنید."
+
+#: includes/class-wpvivid-migrate.php:1757
+msgid "Upload"
+msgstr "بارگذاری"
+
+#: includes/class-wpvivid-migrate.php:1770
+msgid "Note: The files you want to upload must be a backup created by WPvivid backup plugin. Make sure that uploading every part of a backup to the directory if the backup is split into many parts"
+msgstr "توجه: پرونده هایی که می خواهید بارگذاری کنید باید پشتیبان تهیه شده توسط افزونه پشتیبان گیری WPvivid باشد. مطمئن شوید که اگر نسخه پشتیبان به قسمتهای زیادی تقسیم شده باشد ، هر قسمت از نسخه پشتیبان را در فهرست بارگذاری کنید"
+
+#: includes/class-wpvivid-schedule.php:34
+msgid "12 Hours"
+msgstr "12 ساعت"
+
+#: admin/partials/wpvivid-schedule-page-display.php:70
+#: includes/class-wpvivid-schedule.php:40
+#: includes/class-wpvivid-schedule.php:94
+msgid "Daily"
+msgstr "روزانه"
+
+#: admin/partials/wpvivid-schedule-page-display.php:73
+#: includes/class-wpvivid-schedule.php:46
+#: includes/class-wpvivid-schedule.php:97
+msgid "Weekly"
+msgstr "هفتگی"
+
+#: admin/partials/wpvivid-schedule-page-display.php:76
+#: includes/class-wpvivid-schedule.php:52
+#: includes/class-wpvivid-schedule.php:100
+msgid "Fortnightly"
+msgstr "هر دو هفته"
+
+#: admin/partials/wpvivid-schedule-page-display.php:79
+#: includes/class-wpvivid-schedule.php:58
+#: includes/class-wpvivid-schedule.php:103
+msgid "Monthly"
+msgstr "ماهانه"
+
+#: admin/partials/wpvivid-schedule-page-display.php:67
+#: includes/class-wpvivid-schedule.php:91
+msgid "12Hours"
+msgstr "12 ساعت"
+
+#: includes/class-wpvivid-schedule.php:286
+#: includes/class-wpvivid-schedule.php:300
+msgid "Creating scheduled tasks failed. Please try again later."
+msgstr "ایجاد وظایف برنامه ریزی شده انجام نشد. لطفاً بعداً دوباره امتحان کنید."
+
+#: includes/class-wpvivid-interface-mainwp.php:118
+#: includes/class-wpvivid.php:643 includes/class-wpvivid.php:651
+#: includes/new_backup/class-wpvivid-backup2.php:88
+msgid "A backup type is required."
+msgstr "نوع پشتیبان لازم است."
+
+#: includes/class-wpvivid-interface-mainwp.php:125
+#: includes/class-wpvivid-interface-mainwp.php:132
+#: includes/class-wpvivid.php:657 includes/class-wpvivid.php:666
+#: includes/new_backup/class-wpvivid-backup2.php:96
+#: includes/new_backup/class-wpvivid-backup2.php:104
+msgid "Choose at least one storage location for backups."
+msgstr "حداقل یک مکان ذخیره سازی برای پشتیبان گیری انتخاب کنید."
+
+#: admin/partials/wpvivid-remote-storage-page-display.php:267
+#: admin/partials/wpvivid-schedule-page-display.php:295
+#: includes/class-wpvivid-interface-mainwp.php:142
+#: includes/class-wpvivid.php:677 includes/class-wpvivid.php:6108
+#: includes/new_backup/class-wpvivid-backup2.php:115
+msgid "There is no default remote storage configured. Please set it up first."
+msgstr "هیچ پیش فرض حافظه از راه دور پیکربندی نشده است. لطفاً ابتدا آن را تنظیم کنید."
+
+#: includes/class-wpvivid.php:1819 includes/class-wpvivid.php:1841
+#: includes/class-wpvivid.php:1867 includes/class-wpvivid.php:1992
+#: includes/class-wpvivid.php:2118
+#: includes/new_backup/class-wpvivid-backup2.php:926
+#: includes/new_backup/class-wpvivid-backup2.php:1333
+msgid "Too many resumption attempts."
+msgstr "تلاش های زیادی برای از سرگیری."
+
+#: includes/class-wpvivid.php:2000 includes/class-wpvivid.php:2126
+#: includes/new_backup/class-wpvivid-backup2.php:935
+#: includes/new_backup/class-wpvivid-backup2.php:1341
+msgid "Task timed out."
+msgstr "زمان کار تمام شد."
+
+#: includes/class-wpvivid.php:3217
+msgid "Retrieving the backup(s) information failed while deleting the selected backup(s). Please try again later."
+msgstr "هنگام حذف نسخه پشتیبان (های) انتخاب شده ، بازیابی اطلاعات پشتیبان (ها) ناموفق بود. لطفاً بعداً دوباره امتحان کنید."
+
+#: includes/class-wpvivid.php:3227
+msgid "Unable to delete the locked backup. Please unlock it first and try again."
+msgstr "حذف پشتیبان قفل شده امکان پذیر نیست. لطفاً ابتدا قفل آن را باز کنید و دوباره امتحان کنید."
+
+#: includes/class-wpvivid.php:3343
+#: includes/customclass/class-wpvivid-dropbox.php:883
+#: includes/customclass/class-wpvivid-google-drive.php:1466
+#: includes/customclass/class-wpvivid-one-drive.php:1622
+msgid "You have successfully added a remote storage."
+msgstr "شما با موفقیت یک حافظه از راه دور اضافه کردید."
+
+#: includes/class-wpvivid.php:3435
+msgid "Failed to get the remote storage information. Please try again later."
+msgstr "اطلاعات حافظه از راه دور بدست نیامد. لطفاً بعداً دوباره امتحان کنید."
+
+#: includes/class-wpvivid.php:4353
+msgid "restore failed error unknown"
+msgstr "بازگرداندن خطای ناموفق ناشناخته"
+
+#: includes/class-wpvivid.php:4407
+msgid "The restore file not found. Please verify the file exists."
+msgstr "پرونده بازیابی یافت نشد. لطفاً فایل را بررسی کنید."
+
+#: includes/class-wpvivid.php:4533 includes/class-wpvivid.php:4543
+#: includes/class-wpvivid.php:4555 includes/class-wpvivid.php:4589
+msgid "The last backup message not found."
+msgstr "آخرین پیام پشتیبان یافت نشد."
+
+#: includes/class-wpvivid.php:4546 includes/class-wpvivid.php:4555
+#: includes/class-wpvivid.php:4578 includes/class-wpvivid.php:4589
+msgid "Last Backup: "
+msgstr "آخرین پشتیبان: "
+
+#: includes/class-wpvivid.php:4791
+msgid "Getting backup directory failed. Please try again later."
+msgstr "دریافت پوشه پشتیبان انجام نشد. لطفاً بعداً دوباره امتحان کنید."
+
+#: includes/class-wpvivid.php:5478
+msgid "Choose one storage from the list to be the default storage."
+msgstr "از فهرست یک فضای ذخیره سازی انتخاب کنید تا به عنوان فضای ذخیره سازی پیش فرض باشد."
+
+#: includes/class-wpvivid.php:6050
+msgid "The local storage path is required."
+msgstr "مسیر ذخیره محلی لازم است."
+
+#: includes/class-wpvivid.php:6073
+msgid "An email address is required."
+msgstr "آدرس ایمیل لازم است."
+
+#: includes/class-wpvivid.php:6082 includes/class-wpvivid.php:6086
+msgid "The pdo_mysql extension is not detected. Please install the extension first or choose wpdb option for Database connection method."
+msgstr "پسوند pdo_mysql شناسایی نشده است. لطفا ابتدا پسوند را نصب کنید یا گزینه wpdb را برای روش اتصال به پایگاه داده انتخاب کنید."
+
+#: includes/class-wpvivid.php:6219
+msgid "The selected file is not the setting file for WPvivid. Please upload the right file."
+msgstr "پرونده انتخاب شده پرونده تنظیمات WPvivid نیست. لطفا فایل مناسب را بارگذاری کنید."
+
+#: includes/class-wpvivid.php:6247
+msgid "Invalid email address"
+msgstr "آدرس ایمیل نامعتبر است"
+
+#: includes/class-wpvivid.php:6957
+msgid "Type:"
+msgstr "نوع:"
+
+#: admin/partials/wpvivid-schedule-page-display.php:161
+#: includes/class-wpvivid.php:7248
+msgid "Save backups on localhost (web server)"
+msgstr "ذخیره پشتیبان گیری در localhost (وب سرور)"
+
+#: includes/class-wpvivid.php:7446
+msgid "User's email address is required."
+msgstr "آدرس ایمیل کاربر لازم است."
+
+#: includes/class-wpvivid.php:7451
+msgid "Please enter a valid email address."
+msgstr "لطفا یک آدرس ایمیل معتبر وارد کنید."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:44
+msgid "Amazon S3"
+msgstr "آمازون S3"
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:62
+#: includes/customclass/class-wpvivid-amazons3-plus.php:200
+msgid "Enter Your Amazon S3 Account"
+msgstr "حساب Amazon S3 خود را وارد کنید"
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:70
+#: includes/customclass/class-wpvivid-amazons3-plus.php:208
+msgid "Enter a unique alias: e.g. Amazon S3-001"
+msgstr "یک نام مستعار منحصر به فرد وارد کنید: به عنوان مثال آمازون S3-001"
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:75
+#: includes/customclass/class-wpvivid-amazons3-plus.php:213
+#: includes/customclass/class-wpvivid-dropbox.php:521
+#: includes/customclass/class-wpvivid-dropbox.php:734
+#: includes/customclass/class-wpvivid-ftpclass.php:57
+#: includes/customclass/class-wpvivid-ftpclass.php:184
+#: includes/customclass/class-wpvivid-google-drive.php:249
+#: includes/customclass/class-wpvivid-google-drive.php:524
+#: includes/customclass/class-wpvivid-one-drive.php:232
+#: includes/customclass/class-wpvivid-one-drive.php:448
+#: includes/customclass/class-wpvivid-s3compat.php:435
+#: includes/customclass/class-wpvivid-s3compat.php:550
+#: includes/customclass/class-wpvivid-sftpclass.php:61
+#: includes/customclass/class-wpvivid-sftpclass.php:176
+msgid "A name to help you identify the storage if you have multiple remote storage connected."
+msgstr "اگر چندین حافظه از راه دور متصل شده اید ، نامی برای کمک به شما در شناسایی فضای ذخیره سازی است."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:82
+#: includes/customclass/class-wpvivid-amazons3-plus.php:220
+msgid "Amazon S3 access key"
+msgstr "کلید دسترسی Amazon S3"
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:87
+#: includes/customclass/class-wpvivid-amazons3-plus.php:225
+msgid "Enter your Amazon S3 access key."
+msgstr "کلید دسترسی Amazon S3 خود را وارد کنید."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:87
+#: includes/customclass/class-wpvivid-amazons3-plus.php:225
+msgid "How to get an AmazonS3 access key."
+msgstr "نحوه دریافت کلید دسترسی AmazonS3."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:94
+#: includes/customclass/class-wpvivid-amazons3-plus.php:232
+msgid "Amazon S3 secret key"
+msgstr "کلید مخفی آمازون S3"
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:99
+#: includes/customclass/class-wpvivid-amazons3-plus.php:237
+msgid "Enter your Amazon S3 secret key."
+msgstr "کلید مخفی Amazon S3 خود را وارد کنید."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:106
+#: includes/customclass/class-wpvivid-amazons3-plus.php:244
+msgid "Amazon S3 Bucket Name(e.g. test)"
+msgstr "نام سطل آمازون S3 (به عنوان مثال آزمون)"
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:111
+#: includes/customclass/class-wpvivid-amazons3-plus.php:249
+msgid "Enter an existed Bucket to create a custom backup storage directory."
+msgstr "برای ایجاد پوشه ذخیره سازی سفارشی پشتیبان ، یک سطل موجود وارد کنید."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:118
+#: includes/customclass/class-wpvivid-amazons3-plus.php:256
+#: includes/customclass/class-wpvivid-s3compat.php:478
+#: includes/customclass/class-wpvivid-s3compat.php:593
+msgid "Custom Path"
+msgstr "مسیر سفارشی"
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:123
+#: includes/customclass/class-wpvivid-amazons3-plus.php:261
+msgid "Customize the directory where you want to store backups within the Bucket."
+msgstr "دایرکتوری را که می خواهید پشتیبان گیری را درون سطل ذخیره کنید ، سفارشی کنید."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:131
+#: includes/customclass/class-wpvivid-dropbox.php:553
+#: includes/customclass/class-wpvivid-ftpclass.php:125
+#: includes/customclass/class-wpvivid-google-drive.php:305
+#: includes/customclass/class-wpvivid-one-drive.php:264
+#: includes/customclass/class-wpvivid-s3compat.php:503
+#: includes/customclass/class-wpvivid-sftpclass.php:129
+msgid "Set as the default remote storage."
+msgstr "به عنوان ذخیره سازی پیش فرض از راه دور تنظیم کنید."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:145
+#: includes/customclass/class-wpvivid-amazons3-plus.php:269
+msgid "Storage class: Standard (infrequent access)."
+msgstr "کلاس ذخیره سازی: استاندارد (دسترسی نادر)."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:151
+#: includes/customclass/class-wpvivid-amazons3-plus.php:275
+msgid "Check the option to use Amazon S3 Standard-Infrequent Access (S3 Standard-IA) storage class for data transfer."
+msgstr "گزینه استفاده از کلاس ذخیره سازی Amazon S3 Standard-Infrequent Access (S3 Standard-IA) برای انتقال داده را علامت بزنید."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:137
+#: includes/customclass/class-wpvivid-dropbox.php:559
+#: includes/customclass/class-wpvivid-ftpclass.php:131
+#: includes/customclass/class-wpvivid-google-drive.php:311
+#: includes/customclass/class-wpvivid-one-drive.php:270
+#: includes/customclass/class-wpvivid-s3compat.php:509
+#: includes/customclass/class-wpvivid-sftpclass.php:135
+msgid "Once checked, all this sites backups sent to a remote storage destination will be uploaded to this storage by default."
+msgstr "پس از بررسی ، همه پشتیبان های این سایت ها که به یک مکان ذخیره سازی از راه دور ارسال می شوند ، به طور پیش فرض در این حافظه بارگذاری می شوند."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:159
+#: includes/customclass/class-wpvivid-amazons3-plus.php:283
+msgid "Server-side encryption."
+msgstr "رمزگذاری سمت سرور."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:165
+#: includes/customclass/class-wpvivid-amazons3-plus.php:289
+msgid "Check the option to use Amazon S3 server-side encryption to protect data."
+msgstr "گزینه استفاده از رمزگذاری سمت سرور Amazon S3 برای محافظت از داده ها را علامت بزنید."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:173
+#: includes/customclass/class-wpvivid-ftpclass.php:153
+#: includes/customclass/class-wpvivid-s3compat.php:517
+#: includes/customclass/class-wpvivid-sftpclass.php:143
+msgid "Test and Add"
+msgstr "تست کنید و اضافه کنید"
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:178
+msgid "Click the button to connect to Amazon S3 storage and add it to the storage list below."
+msgstr "برای اتصال به فضای ذخیره سازی Amazon S3 روی دکمه کلیک کنید و آن را به لیست ذخیره سازی زیر اضافه کنید."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:187
+msgid "The simplexml extension is not detected. Please install the extension first."
+msgstr "پسوند Simplexml شناسایی نشده است. لطفا ابتدا پسوند را نصب کنید."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:302
+#: includes/customclass/class-wpvivid-dropbox.php:746
+#: includes/customclass/class-wpvivid-ftpclass.php:259
+#: includes/customclass/class-wpvivid-google-drive.php:560
+#: includes/customclass/class-wpvivid-one-drive.php:460
+#: includes/customclass/class-wpvivid-s3compat.php:623
+#: includes/customclass/class-wpvivid-sftpclass.php:249
+msgid "Click the button to save the changes."
+msgstr "برای ذخیره تغییرات روی دکمه کلیک کنید."
+
+#: includes/customclass/class-wpvivid-dropbox.php:489
+msgid "Dropbox"
+msgstr "دراپ باکس"
+
+#: includes/customclass/class-wpvivid-dropbox.php:509
+msgid "Enter Your Dropbox Information"
+msgstr "اطلاعات Dropbox خود را وارد کنید"
+
+#: includes/customclass/class-wpvivid-dropbox.php:516
+#: includes/customclass/class-wpvivid-dropbox.php:729
+msgid "Enter a unique alias: e.g. Dropbox-001"
+msgstr "یک نام مستعار منحصر به فرد وارد کنید: به عنوان مثال Dropbox-001"
+
+#: includes/customclass/class-wpvivid-dropbox.php:533
+#: includes/customclass/class-wpvivid-google-drive.php:261
+#: includes/customclass/class-wpvivid-one-drive.php:244
+msgid "All backups will be uploaded to this directory."
+msgstr "همه نسخه های پشتیبان در این فهرست بارگذاری می شوند."
+
+#: includes/customclass/class-wpvivid-dropbox.php:545
+#: includes/customclass/class-wpvivid-google-drive.php:273
+#: includes/customclass/class-wpvivid-one-drive.php:256
+msgid "Pro feature: Create a directory for storing the backups of the site"
+msgstr "ویژگی حرفه ای: یک دایرکتوری برای ذخیره نسخه های پشتیبان سایت ایجاد کنید"
+
+#: includes/customclass/class-wpvivid-dropbox.php:692
+msgid "Authenticate with Dropbox"
+msgstr "با Dropbox احراز هویت شوید"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:36
+msgid "FTP"
+msgstr "FTP"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:45
+#: includes/customclass/class-wpvivid-ftpclass.php:172
+msgid "Enter Your FTP Account"
+msgstr "حساب FTP خود را وارد کنید"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:52
+#: includes/customclass/class-wpvivid-ftpclass.php:179
+msgid "Enter an unique alias: e.g. FTP-001"
+msgstr "یک نام مستعار منحصر به فرد وارد کنید: به عنوان مثال FTP-001"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:64
+#: includes/customclass/class-wpvivid-ftpclass.php:191
+msgid "FTP server (server's port 21)"
+msgstr "سرور FTP (پورت 21 سرور)"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:69
+#: includes/customclass/class-wpvivid-ftpclass.php:196
+msgid "Enter the FTP server."
+msgstr "وارد سرور FTP شوید."
+
+#: includes/customclass/class-wpvivid-ftpclass.php:81
+msgid "Pro feature: Change the FTP default port number"
+msgstr "ویژگی Pro: شماره پورت پیش فرض FTP را تغییر دهید"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:88
+#: includes/customclass/class-wpvivid-ftpclass.php:203
+msgid "FTP login"
+msgstr "ورود به سیستم FTP"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:93
+#: includes/customclass/class-wpvivid-ftpclass.php:208
+msgid "Enter your FTP server user name."
+msgstr "نام کاربری سرور FTP خود را وارد کنید."
+
+#: includes/customclass/class-wpvivid-ftpclass.php:100
+#: includes/customclass/class-wpvivid-ftpclass.php:215
+msgid "FTP password"
+msgstr "رمز عبور FTP"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:105
+#: includes/customclass/class-wpvivid-ftpclass.php:220
+msgid "Enter the FTP server password."
+msgstr "رمز عبور سرور FTP را وارد کنید."
+
+#: includes/customclass/class-wpvivid-ftpclass.php:112
+#: includes/customclass/class-wpvivid-ftpclass.php:227
+msgid "Absolute path must exist(e.g. /home/username)"
+msgstr "مسیر مطلق باید وجود داشته باشد (به عنوان مثال / خانه / نام کاربری)"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:117
+#: includes/customclass/class-wpvivid-ftpclass.php:232
+msgid "Enter an absolute path and a custom subdirectory (optional) for holding the backups of current website. For example, /home/username/customfolder"
+msgstr "یک مسیر مطلق و یک زیر شاخه سفارشی (اختیاری) برای نگهداری نسخه های پشتیبان از وب سایت فعلی وارد کنید. به عنوان مثال ، / خانه / نام کاربری / پوشه سفارشی"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:145
+#: includes/customclass/class-wpvivid-ftpclass.php:246
+msgid "Uncheck the option to use FTP active mode when transferring files. Make sure the FTP server you are configuring supports the active FTP mode."
+msgstr "گزینه استفاده از حالت فعال FTP هنگام انتقال پرونده ها را بردارید. اطمینان حاصل کنید که سرور FTP که پیکربندی می کنید از حالت فعال FTP پشتیبانی می کند."
+
+#: includes/customclass/class-wpvivid-ftpclass.php:158
+msgid "Click the button to connect to FTP server and add it to the storage list below."
+msgstr "برای اتصال به سرور FTP روی دکمه کلیک کنید و آن را به لیست ذخیره سازی زیر اضافه کنید."
+
+#: includes/customclass/class-wpvivid-google-drive.php:110
+msgid "Authentication failed, the client_secrets.json file is missing. Please make sure the client_secrets.json file is in wpvivid-backuprestore\\includes\\customclass directory."
+msgstr "احراز هویت ناموفق بود ، پرونده client_secrets.json وجود ندارد. لطفا مطمئن شوید که پرونده client_secrets.json در دایرکتوری wpvivid-backuprestore \\ شامل \\ customclass باشد."
+
+#: includes/customclass/class-wpvivid-google-drive.php:114
+msgid "Authentication failed, the format of the client_secrets.json file is incorrect. Please delete and re-install the plugin to recreate the file."
+msgstr "احراز هویت ناموفق بود ، قالب فایل client_secrets.json نادرست است. لطفاً پلاگین را حذف و دوباره نصب کنید تا پرونده دوباره ایجاد شود."
+
+#: includes/customclass/class-wpvivid-google-drive.php:149
+#: includes/customclass/class-wpvivid-google-drive.php:204
+msgid "You have authenticated the Google Drive account as your remote storage."
+msgstr "شما اعتبار Google Drive را به عنوان حافظه از راه دور احراز هویت کرده اید."
+
+#: includes/customclass/class-wpvivid-google-drive.php:217
+msgid "Google Drive"
+msgstr "Google Drive"
+
+#: includes/customclass/class-wpvivid-google-drive.php:244
+#: includes/customclass/class-wpvivid-google-drive.php:519
+msgid "Enter a unique alias: e.g. Google Drive-001"
+msgstr "یک نام مستعار منحصر به فرد وارد کنید: به عنوان مثال Google Drive-001"
+
+#: includes/customclass/class-wpvivid-google-drive.php:481
+msgid "Authenticate with Google Drive"
+msgstr "با Google Drive احراز هویت شوید"
+
+#: includes/customclass/class-wpvivid-one-drive.php:136
+#: includes/customclass/class-wpvivid-one-drive.php:187
+msgid "You have authenticated the Microsoft OneDrive account as your remote storage."
+msgstr "شما اعتبار Microsoft OneDrive را به عنوان حافظه از راه دور احراز هویت کرده اید."
+
+#: includes/customclass/class-wpvivid-one-drive.php:220
+#: includes/customclass/class-wpvivid-one-drive.php:436
+msgid "Enter Your Microsoft OneDrive Information"
+msgstr "اطلاعات Microsoft OneDrive خود را وارد کنید"
+
+#: includes/customclass/class-wpvivid-one-drive.php:227
+#: includes/customclass/class-wpvivid-one-drive.php:443
+msgid "Enter a unique alias: e.g. OneDrive-001"
+msgstr "یک نام مستعار منحصر به فرد وارد کنید: به عنوان مثال OneDrive-001"
+
+#: includes/customclass/class-wpvivid-one-drive.php:406
+msgid "Authenticate with Microsoft OneDrive"
+msgstr "با Microsoft OneDrive احراز هویت شوید"
+
+#: includes/customclass/class-wpvivid-s3compat.php:413
+msgid "DigitalOcean Spaces"
+msgstr "فضاهای DigitalOcean"
+
+#: includes/customclass/class-wpvivid-s3compat.php:422
+#: includes/customclass/class-wpvivid-s3compat.php:537
+msgid "Enter Your DigitalOcean Spaces Account"
+msgstr "حساب DigitalOcean Spaces خود را وارد کنید"
+
+#: includes/customclass/class-wpvivid-s3compat.php:430
+#: includes/customclass/class-wpvivid-s3compat.php:545
+msgid "Enter a unique alias: e.g. DOS-001"
+msgstr "یک نام مستعار منحصر به فرد وارد کنید: به عنوان مثال DOS-001"
+
+#: includes/customclass/class-wpvivid-s3compat.php:442
+#: includes/customclass/class-wpvivid-s3compat.php:557
+msgid "DigitalOcean Spaces access key"
+msgstr "کلید دسترسی DigitalOcean Spaces"
+
+#: includes/customclass/class-wpvivid-s3compat.php:447
+#: includes/customclass/class-wpvivid-s3compat.php:562
+msgid "Enter your DigitalOcean Spaces access key"
+msgstr "کلید دسترسی DigitalOcean Spaces خود را وارد کنید"
+
+#: includes/customclass/class-wpvivid-s3compat.php:454
+#: includes/customclass/class-wpvivid-s3compat.php:569
+msgid "DigitalOcean Spaces secret key"
+msgstr "کلید مخفی DigitalOcean Spaces"
+
+#: includes/customclass/class-wpvivid-s3compat.php:459
+#: includes/customclass/class-wpvivid-s3compat.php:574
+msgid "Enter your DigitalOcean Spaces secret key"
+msgstr "کلید مخفی DigitalOcean Spaces خود را وارد کنید"
+
+#: includes/customclass/class-wpvivid-s3compat.php:466
+#: includes/customclass/class-wpvivid-s3compat.php:581
+msgid "Space Name(e.g. test)"
+msgstr "نام فضا (به عنوان مثال آزمون)"
+
+#: includes/customclass/class-wpvivid-s3compat.php:471
+#: includes/customclass/class-wpvivid-s3compat.php:586
+msgid "Enter an existed Space to create a custom backup storage directory."
+msgstr "برای ایجاد یک دایرکتوری ذخیره سازی پشتیبان سفارشی ، یک فضای موجود را وارد کنید."
+
+#: includes/customclass/class-wpvivid-s3compat.php:483
+#: includes/customclass/class-wpvivid-s3compat.php:598
+msgid "Customize the directory where you want to store backups within the Space."
+msgstr "دایرکتوری را که می خواهید نسخه پشتیبان تهیه کنید در Space ذخیره کنید."
+
+#: includes/customclass/class-wpvivid-s3compat.php:490
+#: includes/customclass/class-wpvivid-s3compat.php:605
+msgid "region.digitaloceanspaces.com"
+msgstr "region.digitaloceanspaces.com"
+
+#: includes/customclass/class-wpvivid-s3compat.php:495
+#: includes/customclass/class-wpvivid-s3compat.php:610
+msgid "Enter the DigitalOcean Endpoint for the storage"
+msgstr "برای ذخیره سازی ، DigitalOcean Endpoint را وارد کنید"
+
+#: includes/customclass/class-wpvivid-s3compat.php:522
+msgid "Click the button to connect to DigitalOcean Spaces storage and add it to the storage list below."
+msgstr "برای اتصال به فضای ذخیره سازی DigitalOcean Spaces روی دکمه کلیک کنید و آن را به لیست ذخیره سازی زیر اضافه کنید."
+
+#: includes/customclass/class-wpvivid-sftpclass.php:38
+msgid "SFTP"
+msgstr "SFTP"
+
+#: includes/customclass/class-wpvivid-sftpclass.php:48
+#: includes/customclass/class-wpvivid-sftpclass.php:163
+msgid "Enter Your SFTP Account"
+msgstr "حساب SFTP خود را وارد کنید"
+
+#: includes/customclass/class-wpvivid-sftpclass.php:56
+#: includes/customclass/class-wpvivid-sftpclass.php:171
+msgid "Enter a unique alias: e.g. SFTP-001"
+msgstr "یک نام مستعار منحصر به فرد وارد کنید: به عنوان مثال SFTP-001"
+
+#: includes/customclass/class-wpvivid-sftpclass.php:68
+#: includes/customclass/class-wpvivid-sftpclass.php:183
+msgid "Server Address"
+msgstr "آدرس سرور"
+
+#: includes/customclass/class-wpvivid-sftpclass.php:73
+#: includes/customclass/class-wpvivid-sftpclass.php:188
+msgid "Enter the server address."
+msgstr "آدرس سرور را وارد کنید."
+
+#: includes/customclass/class-wpvivid-sftpclass.php:80
+#: includes/customclass/class-wpvivid-sftpclass.php:195
+msgid "User Name"
+msgstr "نام کاربری"
+
+#: includes/customclass/class-wpvivid-sftpclass.php:85
+#: includes/customclass/class-wpvivid-sftpclass.php:200
+msgid "Enter the user name."
+msgstr "نام کاربری را وارد کنید."
+
+#: includes/customclass/class-wpvivid-sftpclass.php:92
+#: includes/customclass/class-wpvivid-sftpclass.php:207
+msgid "User Password"
+msgstr "رمز عبور کاربر"
+
+#: includes/customclass/class-wpvivid-sftpclass.php:97
+#: includes/customclass/class-wpvivid-sftpclass.php:212
+msgid "Enter the user password."
+msgstr "رمز ورود کاربر را وارد کنید."
+
+#: includes/customclass/class-wpvivid-sftpclass.php:116
+#: includes/customclass/class-wpvivid-sftpclass.php:231
+msgid "Absolute path must exist(e.g. /var)"
+msgstr "مسیر مطلق باید وجود داشته باشد (به عنوان مثال / var)"
+
+#: includes/customclass/class-wpvivid-sftpclass.php:121
+#: includes/customclass/class-wpvivid-sftpclass.php:236
+msgid "Enter an absolute path and a custom subdirectory (optional) for holding the backups of current website. For example, /var/customfolder/"
+msgstr "یک مسیر مطلق و یک زیر شاخه سفارشی (اختیاری) برای نگهداری نسخه های پشتیبان از وب سایت فعلی وارد کنید. به عنوان مثال ، / var / customfolder /"
+
+#: includes/customclass/class-wpvivid-sftpclass.php:148
+msgid "Click the button to connect to SFTP server and add it to the storage list below."
+msgstr "برای اتصال به سرور SFTP روی دکمه کلیک کنید و آن را به لیست ذخیره سازی زیر اضافه کنید."
+
+#: includes/class-wpvivid-exporter.php:74
+msgctxt "column name"
+msgid "Title"
+msgstr "عنوان"
+
+#. translators: %s: directory path
+#: includes/staging/class-wpvivid-staging.php:1483
+msgid "Unable to create directory %s. Is its parent directory writable by the server?"
+msgstr "قادر به ایجاد مسیر %s نشدیم. آیا این مسیر والد در سرور شما قابل نوشتن هست؟"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:247
+#: includes/class-wpvivid-exporter.php:528
+#: includes/class-wpvivid-importer.php:300
+#: includes/snapshot/class-wpvivid-snapshots-list.php:261
+#: includes/staging/class-wpvivid-staging-log-page.php:230
+#: includes/staging/class-wpvivid-staging-sites-list.php:581
+#: includes/staging/class-wpvivid-staging-sites-list.php:952
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:222
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:554
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:286
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:696
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr "%1$s از%2$s"
+
+#: includes/class-wpvivid-backup-uploader.php:833
+msgctxt "Uploader: Drop files here - or - Select Files"
+msgid "or"
+msgstr "یا"
+
+#. Author URI of the plugin
+#: wpvivid-backuprestore.php
+msgid "https://wpvivid.com"
+msgstr "https://wpvivid.com"
+
+#: includes/class-wpvivid-export-import.php:2340
+msgid "With this option checked, Pages/posts already existing will be overwritten with the updated ones in an import."
+msgstr "با  علامت گذاری این گزینه ، صفحات / پست هایی که از قبل موجود هستند با موارد به روز شده در واردات رونویسی می شوند."
+
+#: includes/class-wpvivid-migrate.php:1606
+#: includes/class-wpvivid-migrate.php:1630
+msgid "Choose what to migrate"
+msgstr "انتخاب کنید که چه چیزی را نتقال می‌دهید"
+
+#: includes/customclass/class-wpvivid-google-drive.php:237
+#: includes/customclass/class-wpvivid-google-drive.php:512
+msgid "Enter Your Google Drive Information"
+msgstr "اطلاعات Google Drive خود را وارد کنید"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:139
+#: includes/customclass/class-wpvivid-ftpclass.php:240
+msgid "Uncheck this to enable FTP active mode."
+msgstr "برای فعال کردن حالت فعال FTP ، این مورد را بردارید."
+
+#: includes/customclass/class-wpvivid-dropbox.php:429
+#: includes/customclass/class-wpvivid-dropbox.php:477
+msgid "You have authenticated the Dropbox account as your remote storage."
+msgstr "شما  Dropbox را به عنوان حافظه از راه دور احراز هویت کرده اید."
+
+#: admin/partials/wpvivid-schedule-page-display.php:32
+msgid "Advanced Schedule"
+msgstr "زمان‌بندی پیشرفته"
+
+#: includes/class-wpvivid-export-import.php:2324
+msgid "The importing file info"
+msgstr "اطلاعات فایل درون‌ریزی"
+
+#: includes/class-wpvivid-export-import.php:2320
+msgid "Scan Uploaded Exports"
+msgstr "اسکن فایلهای برون‌ریزی شده"
+
+#: includes/class-wpvivid-export-import.php:2316
+msgid "Upload and Import"
+msgstr "بارگذاری و  درون‌ریزی"
+
+#: includes/class-wpvivid-export-import.php:2315
+msgid "Choose an export from your computer to import: "
+msgstr "برای  درون‌ریزی از رایانه خود برون‌ریزی را انتخاب کنید "
+
+#: includes/class-wpvivid-export-import.php:2310
+#: includes/class-wpvivid-export-import.php:2563
+#: includes/class-wpvivid-export-import.php:2861
+msgid "Delete Exported Files In Folder"
+msgstr "فایلهای برون‌ریزی شده در پوشه را پاک کنید"
+
+#: includes/class-wpvivid-export-import.php:2300
+msgid "To properly display the imported content, please make sure that the importing and exporting sites have the same environment, for example, same theme or pages built with the same page builder."
+msgstr "برای نمایش صحیح محتوای وارد شده ، لطفاً اطمینان حاصل کنید که سایتهای درون‌ریز وبرون‌ریز از محیط یکسانی برخوردار هستند ، برای مثال ، قالب مشابه یا صفحات ساخته شده با صفحه ساز مشابه."
+
+#: includes/class-wpvivid-export-import.php:2014
+msgid "Export error:"
+msgstr "خطای برون‌ریزی:"
+
+#: includes/class-wpvivid-export-import.php:1984
+msgid "The export task is not responding."
+msgstr "برون‌ریزی جواب نمی‌دهد."
+
+#: includes/class-wpvivid-export-import.php:1776
+#: includes/class-wpvivid-export-import.php:1787
+msgid "Error occurred while parsing the request data. Please try to run export task again."
+msgstr "هنگام تجزیه و تحلیل داده های درخواست ، خطایی روی داد. لطفاً مجدداً برای برون‌ریزی تلاش کنید."
+
+#: includes/class-wpvivid-export-import.php:980
+msgid "Export and Download"
+msgstr "برون‌ریزی و بارگیری"
+
+#: includes/class-wpvivid-export-import.php:928
+msgid "Comment the export (optional)"
+msgstr "برای برون‌ریزی نظر بگذارید. (اختیاری)"
+
+#: includes/class-wpvivid-export-import.php:139
+msgid "Export posts or pages with images in bulk."
+msgstr "برون‌ریزی پست ها یا صفحات دارای تصاویر به صورت انبوه."
+
+#: includes/class-wpvivid-export-import.php:85
+#: includes/class-wpvivid-export-import.php:98
+msgid "Export & Import"
+msgstr "برون‌ریزی و درون‌ریزی"
+
+#: includes/class-wpvivid-interface-mainwp.php:270
+#: includes/class-wpvivid-interface-mainwp.php:308
+#: includes/class-wpvivid-interface-mainwp.php:361
+#: includes/class-wpvivid-public-interface.php:174
+#: includes/class-wpvivid-public-interface.php:204
+#: includes/class-wpvivid-public-interface.php:233
+#: includes/class-wpvivid.php:802 includes/class-wpvivid.php:877
+#: includes/class-wpvivid.php:938 includes/class-wpvivid.php:6667
+#: includes/staging/class-wpvivid-staging-log-page.php:876
+msgid "Unable to open the log file."
+msgstr "فایل گزارش باز نمیشود."
+
+#: includes/customclass/class-wpvivid-sftpclass.php:109
+#: includes/customclass/class-wpvivid-sftpclass.php:224
+msgid "Enter the server port."
+msgstr "پورت سرور را وارد کنید."
+
+#: includes/customclass/class-wpvivid-sftpclass.php:104
+#: includes/customclass/class-wpvivid-sftpclass.php:219
+msgid "Port"
+msgstr "پورت"
+
+#: includes/class-wpvivid.php:5210
+msgid "Choose at least one type of junk files for deleting."
+msgstr "حداقل یک نوع پرونده بدردنخور را برای حذف انتخاب کنید."
+
+#. Plugin Name of the plugin
+#: wpvivid-backuprestore.php admin/class-wpvivid-admin.php:639
+#: admin/partials/wpvivid-admin-display.php:47
+#: includes/class-wpvivid-export-import.php:114
+msgid "WPvivid Backup Plugin"
+msgstr "افزونه پشتیبان گیری WPvivid"
+
+#: admin/class-wpvivid-admin.php:274
+msgid "Error:"
+msgstr "خطا:"
+
+#: admin/class-wpvivid-admin.php:273
+msgid "Warning:"
+msgstr "هشدار:"
+
+#: admin/class-wpvivid-admin.php:1197
+msgid "Schedule"
+msgstr "زمان‌بندی"
+
+#. Description of the plugin
+#: wpvivid-backuprestore.php
+msgid "Clone or copy WP sites then move or migrate them to new host (new domain), schedule backups, transfer backups to leading remote storage. All in one."
+msgstr "همسان‌سازی سایتهای وردپرسی و جابجایی یا انتقال آنها به هاست جدید (دامنه جدید)، زمانبندی پشتیبان‌ها، انتقال پشتیبان‌ها به فضاهای ذخیره‌سازی پیشرو دوردست. همه در یک افزونه."
+
+#: includes/class-wpvivid-export-import.php:937
+msgid "Comment the export: "
+msgstr "برای برون‌ریزی نظر بگذارید: "
+
+#: includes/customclass/class-wpvivid-one-drive.php:200
+msgid "Microsoft OneDrive"
+msgstr "Microsoft OneDrive"
+
+#: includes/class-wpvivid-migrate.php:1572
+msgid "1. In order to successfully complete the migration, you'd better deactivate <a href=\"https://wpvivid.com/best-redirect-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">301 redirect plugin</a>, <a href=\"https://wpvivid.com/8-best-wordpress-firewall-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">firewall and security plugin</a>, and <a href=\"https://wpvivid.com/best-free-wordpress-caching-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">caching plugin</a> (if they exist) before transferring website."
+msgstr ""
+"1. \n"
+"برای اینکه انتقال سایت با موفقیت انجام شود، بهتر هست که پلاگینهای <a href=\"https://wpvivid.com/best-redirect-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">301 redirect plugin</a>, <a href=\"https://wpvivid.com/8-best-wordpress-firewall-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">firewall and security plugin</a>, and <a href=\"https://wpvivid.com/best-free-wordpress-caching-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">caching plugin</a> را ( در صورت وجود ) قبل از شروع انتقال سایت غیر فعال نمایید."
+
+#: includes/class-wpvivid-export-import.php:1972
+msgid "Ready to export. Progress: 0%, running time: 0second."
+msgstr "آماده برون‌ریزی. پیشرفت: 0٪ ، زمان اجرا: 0ثانیه."
+
+#: includes/class-wpvivid-migrate.php:1573
+msgid "2. Please migrate website with the manual way when using <strong>Local by Flywheel</strong> environment."
+msgstr "2. لطفاً هنگام استفاده از محیط <strong> Local by Flywheel </strong> وب سایت را با روش دستی انتقال دهید."
+
+#: includes/class-wpvivid-migrate.php:1191
+#: includes/class-wpvivid-migrate.php:1329
+msgid "Please paste the key below."
+msgstr "لطفاً کلید را در زیر بگذارید."
+
+#: includes/class-wpvivid-importer.php:133 includes/class-wpvivid.php:7063
+msgid "Type: "
+msgstr "نوع: "
+
+#: admin/class-wpvivid-admin.php:1501
+msgid "Website Info Value"
+msgstr "مقادیر اطلاعات وب سایت"
+
+#: admin/class-wpvivid-admin.php:1500
+msgid "Website Info Key"
+msgstr "اطلاعات کلیدی وب سایت"
+
+#: admin/class-wpvivid-admin.php:1493
+msgid "Method 2."
+msgstr "روش ۲."
+
+#: includes/class-wpvivid-export-import.php:2262
+msgid "File not found. Please retry again."
+msgstr "فایل یافت نشد لطفا دوباره امتحان کنید."
+
+#: includes/class-wpvivid.php:3401
+msgid "Failed to delete the remote storage, can not retrieve the storage infomation. Please try again."
+msgstr "حذف حافظه راه دور انجام نشد، نمی توان اطلاعات ذخیره سازی را بازیابی کرد. لطفا دوباره تلاش کنید."
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:99
+#: includes/customclass/class-wpvivid-amazons3-plus.php:237
+msgid "How to get an Amazon S3 secret key."
+msgstr "نحوه دریافت کلید مخفی AmazonS3."
+
+#: includes/class-wpvivid.php:5284
+msgid "The selected junk files have been deleted."
+msgstr "فایلهای بدردنخور انتخاب شده، حذف شده‌اند."
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:188
+#: includes/class-wpvivid-exporter.php:464
+#: includes/class-wpvivid-importer.php:236
+#: includes/snapshot/class-wpvivid-snapshots-list.php:202
+#: includes/staging/class-wpvivid-staging-log-page.php:171
+#: includes/staging/class-wpvivid-staging-sites-list.php:522
+#: includes/staging/class-wpvivid-staging-sites-list.php:893
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:163
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:495
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:227
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:637
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s مورد"
+msgstr[1] "%s مورد"

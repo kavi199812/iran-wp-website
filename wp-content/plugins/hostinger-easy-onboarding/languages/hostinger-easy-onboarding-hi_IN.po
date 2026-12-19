@@ -1,0 +1,2950 @@
+# Copyright (C) 2024 Hostinger
+# This file is distributed under the GPL v3.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hostinger Easy Onboarding 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hostinger-easy-"
+"onboarding\n"
+"Last-Translator: \n"
+"Language-Team: Hindi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-05-06T11:48:04+00:00\n"
+"PO-Revision-Date: 2026-12-09 10:54+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: hostinger-easy-onboarding\n"
+"Language: hi_IN\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.8.4; wp-7.0; php-8.2.30"
+
+#: includes/Admin/Assets.php:202
+msgid ""
+" Learn how to connect your domain to Hostinger by watching this tutorial on "
+"YouTube for a step-by-step guide:"
+msgstr ""
+"स्टेप-बाय-स्टेप मार्गदर्शन के लिए YouTube पर यह ट्यूटोरियल देखें और जानें कि "
+"अपने डोमेन को Hostinger से कैसे कनेक्ट करें:"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:66
+#, fuzzy
+msgid " Please refresh the page and try again."
+msgstr " कृपया पेज रिफ्रेश करें और फिर से प्रयास करें।"
+
+#. translators: %s plugin slug
+#: includes/Rest/StepRoutes.php:200
+#, php-format
+msgid "%s is already active"
+msgstr "%s पहले से ही सक्रिय है"
+
+#. translators: %s field name that is missing
+#: includes/Rest/StepRoutes.php:85 includes/Rest/StepRoutes.php:90
+#: includes/Rest/StepRoutes.php:172 includes/Rest/StepRoutes.php:241
+#: includes/Rest/WooRoutes.php:39 includes/WooCommerce/SetupHandler.php:34
+#: includes/WooCommerce/SetupHandler.php:44
+#, php-format
+msgid "%s missing or empty"
+msgstr "%s रिक्त है"
+
+#: includes/Admin/Assets.php:288
+msgid "(Credit/Debit card)"
+msgstr "(क्रेडिट/डेबिट कार्ड)"
+
+#: includes/Admin/Assets.php:234
+msgid ""
+"<strong>Almost there!</strong> Just a few more steps to get your site ready "
+"for online success."
+msgstr ""
+"<strong>प्रक्रिया लगभग पूरी हो चुकी है!</strong> ऑनलाइन जगत में आपकी साइट की "
+"सफलता की ओर कुछ ही चरण बाकी हैं।"
+
+#: includes/Admin/Assets.php:326
+msgid ""
+"<strong>Use built-in payment methods</strong> - no extra plugins needed."
+msgstr ""
+"<strong>बिल्ट-इन भुगतान विधियों का उपयोग  करें</strong> - किसी भी एक्स्ट्रा "
+"प्लगइन की कोई आवश्यकता नहीं। "
+
+#: includes/Admin/Assets.php:325
+msgid ""
+"<strong>Use built-in shipping methods</strong> - no extra plugins needed."
+msgstr ""
+"<strong>बिल्ट-इन शिपिंग विधियों का उपयोग  करें</strong> - किसी भी एक्स्ट्रा "
+"प्लगइन की कोई आवश्यकता नहीं। "
+
+#: includes/Admin/Assets.php:310
+msgid "A minimum order amount"
+msgstr "न्यूनतम ऑर्डर राशि"
+
+#: includes/Admin/Assets.php:313
+msgid "A minimum order amount AND coupon"
+msgstr "न्यूनतम ऑर्डर राशि और कूपन"
+
+#: includes/Admin/Assets.php:312
+msgid "A minimum order amount OR coupon"
+msgstr "न्यूनतम ऑर्डर राशि या कूपन"
+
+#: includes/Admin/Assets.php:311
+msgid "A valid free shipping coupon"
+msgstr "एक वैध मुफ्त डिलीवरी कूपन"
+
+#: includes/Admin/Onboarding/PluginManager.php:30
+msgid "Accept payments via credit card. Manage transactions within WordPress."
+msgstr ""
+"क्रेडिट कार्ड के माध्यम से भुगतान स्वीकारें। WordPress के भीतर ही "
+"ट्रांजैक्शन मैनेज करें।"
+
+#: includes/Admin/Assets.php:263
+msgid "Access site identity and edit title"
+msgstr "साइट की पहचान एक्सेस करें और टाइटल एडिट करें"
+
+#: includes/Errors.php:14
+msgid "Action Failed. Try again or contact support. Apologies."
+msgstr ""
+"क्षमा करें, यह क्रिया विफल रही। कृपया दोबारा प्रयास करें या सपोर्ट से संपर्क "
+"करें।"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:44
+#, fuzzy
+msgid "Actions"
+msgstr "क्रियाएँ"
+
+#: includes/Admin/Assets.php:278
+msgid "Activate"
+msgstr "सक्रिय करें"
+
+#: includes/Admin/Assets.php:440
+#, fuzzy
+msgid "Activate Hostinger Agent"
+msgstr "होस्टिंगर एजेंट सक्रिय करें"
+
+#: includes/Admin/Assets.php:433
+#, fuzzy
+msgid "Activate me, so I can help you:"
+msgstr "मुझे सक्रिय करें, ताकि मैं आपकी मदद कर सकूँ:"
+
+#: includes/Admin/Assets.php:163
+msgid "Activate plugin"
+msgstr "प्लगइन सक्रिय करें"
+
+#: includes/Admin/Assets.php:376
+msgid "Active"
+msgstr "सक्रिय"
+
+#: includes/Admin/Assets.php:488
+#, fuzzy
+msgid "Active theme"
+msgstr "सक्रिय विषय"
+
+#: includes/Admin/Assets.php:267
+msgid "Add"
+msgstr "जोड़ें"
+
+#: includes/Admin/Onboarding/Onboarding.php:417
+msgid "Add a domain"
+msgstr "डोमेन जोड़ें"
+
+#: includes/Admin/Assets.php:218 includes/Admin/Assets.php:265
+msgid "Add a new page"
+msgstr "नया पेज ऐड करें"
+
+#: includes/Admin/Assets.php:460
+#, fuzzy
+msgid "Add a new page to my WordPress website"
+msgstr "मेरी वर्डप्रेस वेबसाइट में एक नया पेज जोड़ें"
+
+#: includes/Admin/Assets.php:468
+#, fuzzy
+msgid "Add a new post to my WordPress website"
+msgstr "मेरी वर्डप्रेस वेबसाइट में एक नया पोस्ट जोड़ें"
+
+#: includes/Admin/Assets.php:477
+#, fuzzy
+msgid "Add a product"
+msgstr "उत्पाद जोड़ें"
+
+#: includes/Admin/Assets.php:479
+#, fuzzy
+msgid "Add a product category"
+msgstr "एक उत्पाद श्रेणी जोड़ें"
+
+#: includes/Admin/Assets.php:280
+msgid "Add a title"
+msgstr "टाइटल ऐड करें"
+
+#: includes/Admin/Assets.php:438
+#, fuzzy
+msgid "Add and manage WooCommerce products"
+msgstr "WooCommerce उत्पादों को जोड़ें और प्रबंधित करें"
+
+#: includes/Admin/Assets.php:467
+#, fuzzy
+msgid "Add blog post"
+msgstr "ब्लॉग पोस्ट जोड़ें"
+
+#: includes/Admin/Assets.php:328
+msgid "Add content"
+msgstr "कॉन्टेंट ऐड करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:419
+msgid "Add domain"
+msgstr "डोमेन जोड़ें"
+
+#: includes/Admin/Assets.php:266
+msgid "Add plugin"
+msgstr "प्लगइन जोड़ें"
+
+#: includes/Admin/Assets.php:413
+msgid "Add plugins to your site"
+msgstr "अपनी साइट में प्लगइन्स जोड़ें"
+
+#: includes/Admin/Onboarding/Onboarding.php:569
+#| msgid "Add products"
+msgid "Add product"
+msgstr "उत्पाद जोड़ें"
+
+#: includes/Admin/Assets.php:319
+msgid "Add shipping method"
+msgstr "शिपिंग विधि जोड़ें"
+
+#: includes/Admin/Onboarding/Onboarding.php:541
+msgid "Add store details"
+msgstr "स्टोर की जानकारी जोड़ें"
+
+#: includes/Admin/Assets.php:327
+msgid ""
+"Add the title of the page, for example, About. Click the Add Title text to "
+"open the text box where you will add your title. The title of your page "
+"should be descriptive of the information the page will have."
+msgstr ""
+"पेज का टाइटल ऐड करें। उदाहरण के लिए, हमारे बारे में। टाइटल ऐड करें पर क्लिक "
+"कर टेक्स्ट बॉक्स खोलें। टेक्स्ट बॉक्स में टाइटल टाइप करें। आपके पेज का टाइटल "
+"ऐसा हो जो पेज पर दी जाने वाली जानकारी का विवरण देता हो।"
+
+#: includes/Admin/Assets.php:459
+#, fuzzy
+msgid "Add WordPress page"
+msgstr "WordPress पृष्ठ जोड़ें"
+
+#: includes/Admin/Assets.php:191
+msgid "Add your first product"
+msgstr "अपना पहला उत्पाद जोड़ें"
+
+#: includes/Admin/Assets.php:192 includes/Admin/Onboarding/Onboarding.php:565
+msgid "Add your first product or service"
+msgstr "अपना पहला उत्पाद या अपनी पहली सेवा जोड़ें"
+
+#: includes/Admin/Assets.php:268
+msgid "Added"
+msgstr "जोड़ा जा चुका है"
+
+#: includes/Admin/Assets.php:207
+msgid ""
+"Adding a logo is a great way to personalize a website or add branding "
+"information. You can use your existing logo or create a new one using the <a "
+"href=\"https://logo.hostinger.com/?ref=wordpress-onboarding\" style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\">AI Logo Maker.</a>"
+msgstr ""
+"लोगो जोड़ना किसी वेबसाइट को पर्सनलाइज़ करने या ब्रांडिंग की जानकारी जोड़ने का "
+"एक शानदार तरीका है। आप अपना मौजूदा लोगो इस्तेमाल कर सकते हैं या <a "
+"href=\"https://logo.hostinger.com/?ref=wordpress-onboarding\" style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\">AI लोगो मेकर</a> के साथ "
+"एक नया लोगो बना सकते हैं।"
+
+#: includes/Admin/Onboarding/PluginManager.php:70
+msgid "Adds Correios shipping methods to your WooCommerce store."
+msgstr "अपने WooCommerce स्टोर में Correios शिपिंग विधियां जोड़ें।"
+
+#: includes/Admin/Onboarding/PluginManager.php:48
+msgid ""
+"Adiciona PagSeguro como meio de pagamento (com desconto nas taxas oficiais)."
+msgstr "भुगतान विधि के रूप में PagSeguro जोड़ें (आधिकारिक दरों पर छूट के साथ)।"
+
+#: includes/Admin/Assets.php:457
+#, fuzzy
+msgid "Afternoon. Good time to check in on your site."
+msgstr "दोपहर। अपनी साइट की जाँच करने का अच्छा समय।"
+
+#: includes/Admin/Assets.php:300
+msgid "Allow customers to pick up orders themselves."
+msgstr "ग्राहकों को उनके ऑर्डर स्वयं पिक-अप करने की सुविधा प्रदान करें।"
+
+#: includes/Admin/Onboarding/PluginManager.php:39
+msgid ""
+"Amazon Pay is embedded directly into your existing web site, and all the "
+"buyer interactions with Amazon Pay and Login with Amazon take place in "
+"embedded widgets so that the buyer never leaves your site. "
+msgstr ""
+"Amazon Pay सीधे तौर पर आपकी मौजूदा वेब साइट में एम्बेड किया गया है। "
+"खरीददारों और Amazon Pay के बीच होने वाले इंटरैक्शन और Amazon में लॉगिन, ये "
+"सब कुछ एम्बेडेड विजेट्स में ही होता है, ताकि खरीदार को आपकी साइट छोड़कर किसी "
+"अन्य साइट पर न जाना पड़े।"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:106
+#, fuzzy
+msgid "An error occurred while deleting the page."
+msgstr "पृष्ठ को हटाते समय एक त्रुटि हुई।"
+
+#: includes/Errors.php:17
+msgid "An unexpected error occurred. Please try again or contact support."
+msgstr ""
+"अनपेक्षित त्रुटि पेश आई है। कृपया दोबारा प्रयास करें या सपोर्ट से संपर्क "
+"करें।"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:76
+#, fuzzy
+msgid "An unexpected error occurred. Please try again."
+msgstr "एक अप्रत्याशित त्रुटि हुई। कृपया फिर से प्रयास करें।"
+
+#: includes/Admin/Assets.php:504
+#, fuzzy
+msgid "Another Hostinger account"
+msgstr "एक और होस्टिंगर खाता"
+
+#: includes/Admin/Onboarding/PluginManager.php:83
+msgid ""
+"Anteraja Plugin is a WordPress plugin for WooCommerce for integrate Anteraja"
+msgstr ""
+"Anteraja प्लगइन WooCommerce के लिए एक WordPress प्लगइन है जिसका उपयोग "
+"Anteraja को एकीकृत करने के लिए किया जाता है"
+
+#: includes/Admin/Assets.php:410
+msgid "Apply minimum order rule before discount"
+msgstr "डिस्काउंट से पहले न्यूनतम ऑर्डर नियम लागू करें"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:31
+#, fuzzy
+msgid "Are you sure you want to delete this page?"
+msgstr "क्या आप इस पृष्ठ को हटाना चाहते हैं?"
+
+#: includes/Admin/Assets.php:336
+msgid "Are you sure?"
+msgstr "क्या आप आश्वस्त हैं?"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:81
+msgid "Attention:"
+msgstr "कृपया ध्यान दें:"
+
+#: includes/Admin/Assets.php:281
+msgid "Back"
+msgstr "पीछे जाएं"
+
+#: includes/Admin/Hooks.php:577
+#, fuzzy
+msgid "Back to Hub"
+msgstr "हब पर वापस"
+
+#: includes/Admin/Assets.php:338
+msgid ""
+"Before publishing, you can preview your created page by clicking on the "
+"Preview button. If you are happy with the result, click the Publish button."
+msgstr ""
+"पब्लिश करने से पहले आप 'प्रीव्यू' बटन पर क्लिक करके अपने बनाए गए पेज का देख "
+"कर सकते हैं। यदि आप परिणाम से खुश हों, तो 'पब्लिश करें' बटन पर क्लिक करें।"
+
+#: includes/Admin/Assets.php:392
+msgid "Being reviewed"
+msgstr "रिव्यू किया जा रहा है"
+
+#: includes/Admin/Assets.php:399
+msgid "Buy domain"
+msgstr "डोमेन खरीदें"
+
+#: includes/Admin/Assets.php:217 gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:70
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: includes/Admin/Assets.php:291
+msgid "Cash on delivery"
+msgstr "कैश ऑन डिलीवरी"
+
+#: includes/Admin/Assets.php:298
+msgid "Charge a fixed rate for shipping regardless of the order."
+msgstr ""
+"ऑर्डर का मूल्य चाहे कितना भी हो, डिलीवरी के लिए एक फिक्स रेट निर्धारित करें।"
+
+#: includes/Admin/Assets.php:397
+msgid "Check guide"
+msgstr "हमारी गाइड देखें"
+
+#: includes/Admin/Assets.php:543
+#, fuzzy
+msgid "Checking your domain"
+msgstr "आपका डोमेन जाँचा जा रहा है"
+
+#: includes/Rest/WelcomeRoutes.php:66
+msgid "Choice parameter missing or empty"
+msgstr "चॉइस पैरामीटर रिक्त है"
+
+#: includes/Rest/WelcomeRoutes.php:94
+msgid "Choice parameter missing or invalid"
+msgstr "चयनित पैरामीटर मौजूद नहीं है या अवैध है"
+
+#: includes/Admin/Assets.php:186 includes/Admin/Onboarding/Onboarding.php:616
+msgid ""
+"Choose the ways you'd like to ship orders to customers. You can always add "
+"others later."
+msgstr ""
+"जिन तरीकों से आप ग्राहकों को ऑर्डर भेजना चाहते हैं, वे तरीके चुनें। आप बाद "
+"में भी शिपिंग के अन्य तरीके जोड़ सकते हैं।"
+
+#: includes/Admin/Onboarding/Onboarding.php:643
+#, fuzzy
+msgid "Claim a free business email"
+msgstr "एक मुफ़्त व्यावसायिक ईमेल प्राप्त करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:661
+#, fuzzy
+msgid "Claim now"
+msgstr "अभी दावा करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:382
+msgid ""
+"Collect emails from forms on your site and start sending on-brand email "
+"campaigns with Hostinger Reach – all powered by AI."
+msgstr ""
+"Hostinger Reach के साथ अपनी साइट के फॉर्म्स से ईमेल इकट्ठे करें और अपने "
+"ब्रांड के अनुकूल ईमेल कैंपेंस भेजना शुरू करें – सभी AI द्वारा संचालित।"
+
+#: includes/Admin/Assets.php:161
+msgid ""
+"Collect emails from forms on your site and start sending on-brand email "
+"campaigns, powered by AI. Start free."
+msgstr ""
+"अपनी साइट के फॉर्म्स से ईमेल इकट्ठे करें और अपने ब्रांड के अनुकूल ईमेल "
+"कैंपेंस भेजना शुरू करें – AI द्वारा संचालित। निःशुल्क शुरुआत करें।"
+
+#: includes/Admin/Assets.php:230
+msgid "Complete"
+msgstr "पूरा करें"
+
+#: includes/Admin/Assets.php:428
+#, fuzzy
+#| msgid "Completed!"
+msgid "Completed"
+msgstr "पूरा हुआ!"
+
+#: includes/Admin/Assets.php:235
+msgid "Completed steps"
+msgstr "पूरे किए गए चरण"
+
+#: includes/Admin/Assets.php:269
+msgid "Configure"
+msgstr "कॉन्फिगर करें"
+
+#: includes/Admin/Onboarding/PluginManager.php:33
+msgid ""
+"Configure the payment options and accept payments with cards, ticket and "
+"money of Mercado Pago account."
+msgstr ""
+"भुगतान के विकल्प कॉन्फिगर करें और Mercado Pago अकाउंट के कार्ड, टिकट और पैसे "
+"के माध्यम से भुगतान स्वीकारें।"
+
+#: includes/Admin/Assets.php:442
+#, fuzzy
+msgid "Confirm"
+msgstr "पुष्टि करें"
+
+# Sentence structure: कार्यक्षमता के संदर्भ में {X plugin} {Y plugin} के साथ कम्पैटिबल नहीं है।
+#: includes/Admin/Assets.php:418
+msgid "conflicts with"
+msgstr "के साथ कम्पैटिबल नहीं है"
+
+#: includes/Admin/Hooks.php:588
+msgid "Congrats, you have connected WooPayments!"
+msgstr "आपने WooPayments कनेक्ट कर लिया है!"
+
+#: includes/Admin/Assets.php:231
+msgid "Congrats, you're ready to show off your site!"
+msgstr "बधाई हो! अब आप अपनी साइट दुनिया को दिखा सकते हैं।"
+
+#: includes/Admin/Hooks.php:581
+msgid "Congrats, you’re ready to show off your site!"
+msgstr "आपकी वेबसाइट दुनिया के सामने पेश करने के लिए तैयार है!"
+
+#: includes/Admin/Assets.php:270
+msgid "Connect"
+msgstr "कनेक्ट करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:472
+#, fuzzy
+msgid "Connect affiliate account"
+msgstr "एफिलिएट खाता कनेक्ट करें"
+
+#: includes/Admin/Assets.php:398
+#, fuzzy
+msgid "Connect domain"
+msgstr "डोमेन कनेक्ट करें"
+
+#: includes/Admin/Assets.php:247
+msgid "Connect domain now"
+msgstr "अभी डोमेन कनेक्ट करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:384
+#, fuzzy
+msgid "Connect to Reach"
+msgstr "पहुँचने के लिए जुड़ें"
+
+#: includes/Admin/Assets.php:277 includes/Admin/Onboarding/WelcomeCards.php:29
+msgid ""
+"Connect your <strong>Amazon Associate</strong> account to fetch API details."
+msgstr ""
+"API की जानकारी प्राप्त करने के लिए अपना <strong>Amazon Associate</strong> "
+"अकाउंट कनेक्ट करें।"
+
+#: includes/Admin/Onboarding/Onboarding.php:468
+#, fuzzy
+msgid "Connect your affiliate account"
+msgstr "अपना एफिलिएट खाता कनेक्ट करें"
+
+#: includes/Admin/Assets.php:219
+msgid "Connect your domain"
+msgstr "अपना डोमेन कनेक्ट करें"
+
+#: includes/Admin/Assets.php:337 includes/Admin/Onboarding/Onboarding.php:666
+#: includes/Admin/Onboarding/Onboarding.php:716
+msgid "Connect your domain first"
+msgstr "पहले अपना डोमेन कनेक्ट करें"
+
+#: includes/Admin/Assets.php:197 includes/Admin/Assets.php:200
+#: includes/Admin/Assets.php:341
+msgid "Connect your domain to Hostinger"
+msgstr "अपना डोमेन Hostinger से कनेक्ट करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:422
+msgid "Connected a domain"
+msgstr "डोमेन कनेक्ट किया जा चुका है"
+
+#: includes/Admin/Assets.php:329
+msgid ""
+"Content can be anything you wish, for example, text, images, videos, tables, "
+"and lots more. Click on a plus sign and choose any block you want to add to "
+"the page."
+msgstr ""
+"कॉन्टेंट आपकी इच्छानुसार कुछ भी हो सकता है। उदाहरण के लिए, टेक्स्ट, इमेज, "
+"वीडियो, टेबल या और भी और बहुत कुछ। प्लस चिह्न पर क्लिक करें और कोई भी ब्लॉक "
+"चुनें जिसे आप पेज पर जोड़ना चाहते हैं।"
+
+#: includes/Admin/Assets.php:174 includes/Admin/Assets.php:411
+msgid "Continue"
+msgstr "जारी रखें"
+
+#: includes/Admin/Hooks.php:576
+#, fuzzy
+msgid "Continue setting up your site in Hostinger Hub"
+msgstr "Hostinger Hub में अपनी साइट सेटअप करना जारी रखें।"
+
+#: includes/Admin/Assets.php:333 includes/Admin/Hooks.php:571
+#: includes/Admin/Hooks.php:591
+msgid "Continue setup"
+msgstr "सेटअप जारी रखें"
+
+#: includes/Admin/Assets.php:220
+msgid "Create a logo"
+msgstr "लोगो बनाएं"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/CreatePageButton.js:23
+#, fuzzy
+msgid "Create a new Page"
+msgstr "एक नया पृष्ठ बनाएँ"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/CreatePageButton.js:26
+#, fuzzy
+msgid "Create a new page"
+msgstr "एक नया पृष्ठ बनाएँ"
+
+#: includes/Admin/Assets.php:480
+#, fuzzy
+msgid "Create a new WooCommerce product category for my store"
+msgstr "मेरे स्टोर के लिए एक नई WooCommerce उत्पाद श्रेणी बनाएँ"
+
+#: includes/Admin/Assets.php:478
+#, fuzzy
+msgid "Create a new WooCommerce product for my store"
+msgstr "मेरे स्टोर के लिए एक नया WooCommerce उत्पाद बनाएँ"
+
+#: includes/Admin/Assets.php:285
+msgid "Create a website with AI"
+msgstr "AI के साथ वेबसाइट बनाएं"
+
+#: includes/Admin/Onboarding/PluginManager.php:67
+msgid ""
+"Create additional shipment methods in WooCommerce and enable pricing based "
+"on cart weight or total."
+msgstr ""
+"WooCommerce में अतिरिक्त शिपमेंट विधियां बनाएं और कार्ट में डाले गए उत्पादों "
+"के वजन या उनकी कुल राशि के आधार पर मूल्य निर्धारण करें।"
+
+#: includes/Admin/Onboarding/Onboarding.php:190
+#, fuzzy
+msgid "Create again"
+msgstr "फिर से बनाएँ"
+
+#: includes/Admin/Assets.php:435
+#, fuzzy
+msgid "Create and edit pages or posts"
+msgstr "पृष्ठ या पोस्ट बनाएँ और संपादित करें"
+
+#: includes/Admin/Onboarding/PluginManager.php:79
+msgid "Create Chronopost & Mondial relay shipping labels and send them easily."
+msgstr ""
+"Chronopost और Mondial Relay के शिपिंग लेबल बनाएं और उन्हें आसानी से भेजें।"
+
+#: includes/Admin/Onboarding/Onboarding.php:196
+#: includes/Admin/Onboarding/Onboarding.php:201
+#, fuzzy
+#| msgid "Create a site with AI"
+msgid "Create new site with AI"
+msgstr "AI के साथ वेबसाइट बनाएं"
+
+#: includes/Admin/Onboarding/Onboarding.php:185
+msgid "Create site with AI"
+msgstr "AI के साथ वेबसाइट बनाएं"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:59
+#, fuzzy
+msgid "Current page"
+msgstr "वर्तमान पृष्ठ"
+
+#: includes/Admin/Assets.php:303
+#| msgid "Current page"
+msgid "Current zone"
+msgstr "मौजूदा ज़ोन"
+
+#: includes/Admin/Assets.php:232
+msgid "Customize the way your site looks and start welcoming visitors."
+msgstr "अपनी साइट की दिखावट कस्टमाइज़ करें और अपनी ऑडियंस का स्वागत करें।"
+
+#: includes/Admin/Assets.php:445
+#, fuzzy
+msgid "Dashboard"
+msgstr "डैशबोर्ड"
+
+#: includes/Admin/Assets.php:383 includes/Admin/Assets.php:569
+msgid "Database limit almost reached"
+msgstr "डेटाबेस की सीमा लगभग समाप्त होने वाली है"
+
+#: includes/Admin/Assets.php:384 includes/Admin/Assets.php:571
+msgid "Database limit reached"
+msgstr "डेटाबेस की सीमा समाप्त हो चुकी है"
+
+#: includes/Admin/Assets.php:512
+#, fuzzy
+msgid "Databases"
+msgstr "डेटाबेस"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:123
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:125
+#, fuzzy
+msgid "Delete page"
+msgstr "पृष्ठ हटाएँ"
+
+#: includes/Admin/Assets.php:415
+msgid "Deselect all"
+msgstr "सभी को सेलेक्शन से हटाएं"
+
+#: includes/Admin/Assets.php:644
+msgid "Digital products"
+msgstr "डिजिटल उत्पाद"
+
+#: includes/Admin/Assets.php:293
+msgid "Direct bank transfer"
+msgstr "डायरेक्ट बैंक ट्रांसफर"
+
+#: includes/Admin/Assets.php:453
+#, fuzzy
+msgid "Discover"
+msgstr "खोजें"
+
+#: includes/Admin/Assets.php:379
+msgid "Disk usage limit almost reached"
+msgstr "डिस्क यूसेज की सीमा लगभग समाप्त होने वाली है"
+
+#: includes/Admin/Assets.php:380
+msgid "Disk usage limit reached"
+msgstr "डिस्क यूसेज की सीमा समाप्त हो चुकी है"
+
+#: includes/Admin/Assets.php:271
+msgid "Dismiss"
+msgstr "खारिज करें"
+
+#: includes/Admin/Assets.php:447
+#, fuzzy
+msgid "Dismiss suggestion"
+msgstr "सुझाव खारिज करें"
+
+#: includes/Admin/Surveys.php:39
+msgid "Do you have any comments/suggestions to improve our AI tools?"
+msgstr "हमारे AI टूल्स बेहतर बनाने के लिए क्या आपके कोई कमैंट्स/सुझाव हैं?"
+
+#: includes/Admin/Surveys.php:32
+msgid ""
+"Do you have any comments/suggestions to improve our WooCommerce onboarding?"
+msgstr ""
+"क्या हमारी WooCommerce ऑनबोर्डिंग को बेहतर बनाने के लिए आपके कोई "
+"कमैंट्स/सुझाव हैं?"
+
+#: includes/Admin/Onboarding/PluginManager.php:59
+msgid ""
+"DOKU plugin offers a seamless, secure payment solution allowing your "
+"customers to choose from various payment methods and complete transactions "
+"directly on your WooCommerce store."
+msgstr ""
+"DOKU प्लगइन एक सहज, सुरक्षित भुगतान समाधान है जो आपके ग्राहकों को विभिन्न "
+"भुगतान विधियों में से चुनने की और सीधे आपके WooCommerce स्टोर पर "
+"ट्रांज़ेक्शन पूरा करने की सुविधा प्रदान करता है।"
+
+#: includes/Admin/Assets.php:385 includes/Admin/Assets.php:498
+msgid "Domain"
+msgstr "डोमेन"
+
+#: includes/Admin/Assets.php:501
+#, fuzzy
+msgid "Domain address"
+msgstr "डोमेन पता"
+
+#: includes/Admin/Assets.php:402
+msgid "Domain needs setup"
+msgstr "डोमेन को सेटअप की आवश्यकता है"
+
+#: includes/Admin/Assets.php:517 includes/Admin/Assets.php:519
+#, fuzzy
+msgid "Domain not connected yet"
+msgstr "डोमेन अभी तक जुड़ा नहीं है"
+
+#: includes/Admin/Assets.php:343
+msgid ""
+"Domain propagation can take up to 24 hours. Your domain will propagate "
+"automatically, and you don't need to take any action during this time."
+msgstr ""
+"डोमेन प्रोपेगेशन में 24 घंटे तक का समय लग सकता है। आपका डोमेन स्वचालित रूप "
+"से प्रोपेगेट हो जाएगा और आपको इस दौरान कोई कार्रवाई करने की आवश्यकता नहीं है।"
+
+#: includes/Admin/Assets.php:533
+#, fuzzy
+msgid "Domain registered with another provider"
+msgstr "डोमेन किसी अन्य प्रदाता के साथ पंजीकृत है"
+
+#: includes/Admin/Assets.php:537
+#, fuzzy
+msgid "Domain registration failed"
+msgstr "डोमेन पंजीकरण विफल हो गया"
+
+#: includes/Admin/Assets.php:551
+#, fuzzy
+msgid "Domain status unavailable"
+msgstr "डोमेन की स्थिति अनुपलब्ध है"
+
+#: includes/Admin/Onboarding/PluginManager.php:60
+msgid ""
+"Duitku Payment Gateway integrates with your WooCommerce store and lets you "
+"accept those payments through our payment gateway."
+msgstr ""
+"Duitku भुगतान गेटवे आपके WooCommerce स्टोर के साथ एकीकृत होता है और आपको "
+"हमारे भुगतान गेटवे से भुगतान स्वीकार करने की सुविधा प्रदान करता है।"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:19
+#, fuzzy
+msgid "Edit"
+msgstr "संपादित करें"
+
+#: includes/Admin/Assets.php:259
+msgid "Edit an image"
+msgstr "इमेज एडिट करें"
+
+#: includes/Admin/Assets.php:253
+msgid "Edit description"
+msgstr "विवरण एडिट करें"
+
+#: includes/Hooks.php:341
+msgid "Edit Home Page"
+msgstr "होम पेज एडिट करें"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:12
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:14
+#, fuzzy
+msgid "Edit Page"
+msgstr "पृष्ठ संपादित करें"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/index.js:139
+#: gutenberg/edit-pages-panel/src/index.js:145
+#, fuzzy
+msgid "Edit Pages"
+msgstr "पृष्ठ संपादित करें"
+
+#: includes/Admin/Assets.php:251
+msgid "Edit post"
+msgstr "पोस्ट एडिट करें"
+
+#: includes/Admin/Assets.php:214
+msgid "Edit post description"
+msgstr "पोस्ट का विवरण एडिट करें"
+
+#: includes/Admin/Assets.php:240 includes/Admin/Assets.php:370
+#: includes/Hooks.php:308
+msgid "Edit site"
+msgstr "साइट एडिट करें"
+
+#: includes/Admin/Assets.php:216
+msgid "Edit site title"
+msgstr "साइट टाइटल एडिट करें"
+
+#: includes/Admin/Assets.php:496
+#, fuzzy
+msgid "Edit website"
+msgstr "वेबसाइट संपादित करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:356
+#, fuzzy
+msgid "Enhance your website with plugins"
+msgstr "प्लगइन्स के साथ अपनी वेबसाइट को बेहतर बनाएँ।"
+
+#: includes/Admin/Assets.php:228
+msgid ""
+"Enter your store details so we can help you set up your online store faster."
+msgstr ""
+"अपने स्टोर का विवरण दर्ज करें ताकि हम आपका ऑनलाइन स्टोर तेज़ी से सेट अप करने "
+"में आपकी सहायता कर सकें।"
+
+#: includes/Admin/Onboarding/PluginManager.php:82
+msgid ""
+"Epeken All Kurir Plugin is a WordPress plugin for woocommerce to enable "
+"shipping methods featuring many shipping companies in Indonesia for "
+"Indonesia e-commerce."
+msgstr ""
+"Epeken All Kurir प्लगइन WooCommerce के लिए  एक WordPress प्लगइन है जो "
+"इंडोनेशिया ई-कॉमर्स के लिए कई शिपिंग विधियां सक्षम करता है, जो वहां की कई "
+"शिपिंग कंपनियों को फीचर करती हैं।"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:46
+#, fuzzy
+msgid "Error:"
+msgstr "त्रुटि:"
+
+#: includes/Admin/Assets.php:458
+#, fuzzy
+msgid "Evening. Good time to check in on your site."
+msgstr "शाम। अपनी साइट की जाँच करने का अच्छा समय।"
+
+#: includes/Admin/Onboarding/Onboarding.php:426
+#| msgid ""
+#| "Every website needs a domain that makes it easy to access and remember. "
+#| "Get ours in just a few clicks."
+msgid ""
+"Every website needs a domain that makes it easy to access and remember. Get "
+"yours in just a few clicks."
+msgstr ""
+"हर वेबसाइट को एक ऐसे डोमेन की आवश्यता होती है जो उसे आसानी से एक्सेसिबल "
+"बनाता है और याद रखने योग्य भी बनाता है। अपने लिए एक शानदार डोमेन चुनें।"
+
+#: includes/Admin/Assets.php:178
+msgid ""
+"Expand your audience with the help of Omnisend. Create email campaigns that "
+"drive sales."
+msgstr ""
+"Omnisend की सहायता से अपनी ऑडियंस बढ़ाएं। बिक्री बढ़ाने वाले ईमेल अभियान "
+"चलाएं।"
+
+#: includes/Admin/Assets.php:502
+#, fuzzy
+msgid "Expiration date"
+msgstr "समाप्ति तिथि"
+
+#: includes/Admin/Assets.php:375
+msgid "Expired"
+msgstr "एक्सपायर हो चुका है"
+
+#: includes/Admin/Assets.php:374
+msgid "Expires on"
+msgstr "समाप्ति तिथि"
+
+#: includes/Admin/Onboarding/PluginManager.php:45
+msgid "Extends WooCommerce with a RedSys gateway."
+msgstr "RedSys गेटवे के साथ WooCommerce का दायरा बढ़ाएं।"
+
+#: includes/Rest/StepRoutes.php:379
+#, fuzzy
+msgid "Failed to download theme."
+msgstr "थीम डाउनलोड करने में असफल।"
+
+#: includes/Rest/StepRoutes.php:395
+#, fuzzy
+msgid "Failed to install theme."
+msgstr "थीम इंस्टॉल करने में विफल।"
+
+#: includes/Admin/Assets.php:381 includes/Admin/Assets.php:565
+#, fuzzy
+msgid "File limit almost reached"
+msgstr "फ़ाइल सीमा लगभग पूरी हो गई है"
+
+#: includes/Admin/Assets.php:382 includes/Admin/Assets.php:567
+#, fuzzy
+msgid "File limit reached"
+msgstr "फ़ाइल सीमा समाप्त हो गई"
+
+#: includes/Admin/Assets.php:511
+#, fuzzy
+msgid "Files"
+msgstr "फ़ाइलें"
+
+#: includes/Admin/Assets.php:352
+msgid "Find the answers you need in our Knowledge Base"
+msgstr "हमारे ज्ञानाधार में अपने सवालों के जवाब पाएं"
+
+#: includes/Admin/Assets.php:255
+msgid "Find the Media page"
+msgstr "मीडिया पेज खोजें"
+
+#: includes/Admin/Assets.php:316
+msgid "Finish"
+msgstr "समाप्त करें"
+
+#: includes/Admin/Assets.php:541
+#, fuzzy
+msgid "Finish registering your domain"
+msgstr "अपने डोमेन का पंजीकरण पूरा करें"
+
+#: includes/Admin/Assets.php:395
+msgid "Finish registration"
+msgstr "रजिस्ट्रेशन समाप्त करें"
+
+#: includes/Admin/Elementor/Assets.php:47
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/StoreSetupButton.js:26
+#, fuzzy
+msgid "Finish Setup"
+msgstr "सेटअप पूरा करें"
+
+#: includes/Admin/Assets.php:297
+msgid "Flat rate"
+msgstr "फ्लैट रेट"
+
+#: includes/Admin/Assets.php:367
+msgid "Follow these steps to complete your setup"
+msgstr "अपना सेटअप पूरा करने के लिए इन चरणों का पालन करें"
+
+#: includes/Admin/Assets.php:295
+msgid "Free shipping"
+msgstr "मुफ्त डिलीवरी"
+
+#: includes/Admin/Assets.php:296
+msgid "Free shipping is a great way to increase conversions."
+msgstr "मुफ्त डिलीवरी रूपांतरण बढ़ाने का एक शानदार तरीका है।"
+
+#: includes/Admin/Assets.php:305
+msgid "Free shipping requires"
+msgstr "मुफ्त डिलीवरी के लिए आवश्यक:"
+
+#: includes/Admin/Menu.php:115 includes/Admin/Menu.php:116
+msgid "Full Screen Onboarding"
+msgstr "फुल स्क्रीन ऑनबोर्डिंग"
+
+#: includes/Admin/Assets.php:272
+msgid "Generate content"
+msgstr "कॉन्टेंट जनरेट करें"
+
+#: includes/Admin/Assets.php:274 includes/Admin/Onboarding/WelcomeCards.php:37
+#| msgid "Create content with AI"
+msgid "Generate content with AI"
+msgstr "AI के साथ कॉन्टेंट जनरेट करें"
+
+#: includes/Admin/Assets.php:483
+#, fuzzy
+msgid "Generate sales report"
+msgstr "बिक्री रिपोर्ट उत्पन्न करें"
+
+#: includes/Admin/Assets.php:484
+#, fuzzy
+msgid "Generate WooCommerce sales report for my store"
+msgstr "मेरे स्टोर के लिए WooCommerce बिक्री रिपोर्ट उत्पन्न करें"
+
+#: includes/Admin/Assets.php:339
+msgid "Get a domain"
+msgstr "डोमेन खरीदें"
+
+#: includes/Admin/Assets.php:481
+#, fuzzy
+msgid "Get a list of orders"
+msgstr "ऑर्डरों की सूची प्राप्त करें"
+
+#: includes/Admin/Assets.php:159
+msgid "Get deal"
+msgstr "ऑफर पाएं"
+
+#: includes/Admin/Hooks.php:390
+msgid "Get Discount"
+msgstr "डिस्काउंट पाएं"
+
+#: includes/Admin/Onboarding/Onboarding.php:692
+msgid "Get found on Google"
+msgstr "Google पर पाए जाएं"
+
+#: includes/Admin/Assets.php:275
+msgid ""
+"Get images, text, and SEO keywords created for you instantly – try <strong>"
+"AI Content Creator</strong>."
+msgstr ""
+"तुरंत अपने लिए इमेजेस, टेक्स्ट और SEO कीवर्ड्स बनवाएं - <strong>AI कॉन्टेंट "
+"क्रिएटर</strong> ट्राई करें।"
+
+#: includes/Admin/Onboarding/WelcomeCards.php:39
+msgid "Get images, text, and SEO keywords created for you instantly."
+msgstr "तुरंत अपने लिए इमेजेस, टेक्स्ट और SEO कीवर्ड्स बनवाएं।"
+
+#: includes/Admin/Assets.php:365
+msgid "Get in touch with our live specialists"
+msgstr "हमारे लाइव विशेषज्ञों से संपर्क करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:596
+msgid ""
+"Get ready to sell online. Add your first product, then set up payments and "
+"shipping."
+msgstr ""
+"ऑनलाइन बिक्री करने के लिए तैयार हो जाएं। अपना पहला उत्पाद जोड़ें, फिर भुगतान "
+"और शिपिंग सेट अप करें। "
+
+#: includes/Admin/Onboarding/Onboarding.php:491
+msgid ""
+"Get ready to sell online. Add your first product, then set up shipping and "
+"payments."
+msgstr ""
+"ऑनलाइन बिक्री करने के लिए तैयार हो जाएं। अपना पहला उत्पाद जोड़ें, फिर शिपिंग "
+"और भुगतान का सेट अप पूरा करें।"
+
+#: includes/Admin/Onboarding/Onboarding.php:493
+#: includes/Admin/Onboarding/Onboarding.php:545
+#| msgid "Get Started"
+msgid "Get started"
+msgstr "शुरू करें"
+
+#: includes/Admin/Assets.php:225
+msgid "Get started!"
+msgstr "शुरू करें!"
+
+#: includes/Admin/Assets.php:463
+#, fuzzy
+msgid "Get WordPress site information"
+msgstr "WordPress साइट की जानकारी प्राप्त करें"
+
+#: includes/Admin/Assets.php:187
+msgid "Getting your features ready"
+msgstr "आपकी सुविधाएं तैयार की जा रही हैं"
+
+#: includes/Admin/Assets.php:249
+msgid "Go to Posts"
+msgstr "पोस्ट पर जाएं"
+
+#: includes/Admin/Assets.php:221 includes/Admin/Assets.php:261
+msgid "Go to the Customize page"
+msgstr "कस्टमाइज़ पेज पर जाएं"
+
+#: includes/Admin/Assets.php:335
+msgid ""
+"Google Site Kit is an essential plugin that makes sure that potential "
+"visitors can find your site on Google."
+msgstr ""
+"Google Site Kit एक ज़रूरी प्लगइन है जो तय करता है कि आपकी साइट आपकी संभावित "
+"ऑडियंस को Google पर दिखे।"
+
+#: includes/Admin/Assets.php:248
+msgid "Got it!"
+msgstr "समझ गए!"
+
+#: includes/Admin/Assets.php:353
+msgid "Help Center"
+msgstr "सहायता केंद्र"
+
+#: includes/Admin/Assets.php:430
+#, fuzzy
+msgid "Hey,"
+msgstr "अरे,"
+
+#: includes/Admin/Assets.php:246
+msgid "Hide completed"
+msgstr "पूरा किया गया छिपा दें"
+
+#: includes/Admin/Assets.php:452
+#, fuzzy
+msgid "Hide completed and skipped steps"
+msgstr "पूरे किए और छोड़े गए चरण छिपाएँ"
+
+#: includes/Admin/Assets.php:239
+msgid "Hide list"
+msgstr "सूची छिपाएं"
+
+#: includes/Admin/Assets.php:448
+#, fuzzy
+msgid "Home"
+msgstr "होम"
+
+#: includes/Admin/Onboarding/PluginManager.php:64
+msgid ""
+"Hosted services for WooCommerce: automated tax calculation, shipping label "
+"printing, and smoother payment setup."
+msgstr ""
+"WooCommerce के लिए होस्ट की गई सेवाएं: स्वचालित कर गणना, शिपिंग लेबल "
+"प्रिंटिंग और आसान भुगतान सेटअप।"
+
+#: includes/Admin/Assets.php:372
+msgid "Hosting"
+msgstr "होस्टिंग"
+
+#: includes/Admin/Assets.php:373 includes/Admin/Assets.php:499
+msgid "Hosting plan"
+msgstr "होस्टिंग प्लान"
+
+#. Author of the plugin
+#: hostinger-easy-onboarding.php
+msgid "Hostinger"
+msgstr "Hostinger"
+
+#: includes/Admin/Assets.php:356 includes/Admin/Assets.php:359
+msgid "Hostinger Academy"
+msgstr "Hostinger अकादमी"
+
+#: includes/Rest/StepRoutes.php:271
+#, fuzzy
+msgid "Hostinger AI theme is not currently active."
+msgstr "Hostinger AI थीम वर्तमान में सक्रिय नहीं है।"
+
+#: includes/Admin/Menu.php:74
+#, fuzzy
+msgid "Hostinger dashboard - Billing"
+msgstr "होस्टिंगर डैशबोर्ड - बिलिंग"
+
+#: includes/Admin/Menu.php:56
+#, fuzzy
+msgid "Hostinger dashboard - Home"
+msgstr "होस्टिंगर डैशबोर्ड - होम"
+
+#: includes/Admin/Menu.php:65
+#, fuzzy
+msgid "Hostinger dashboard - Websites"
+msgstr "होस्टिंगर डैशबोर्ड - वेबसाइटें"
+
+#. Plugin Name of the plugin
+#: hostinger-easy-onboarding.php includes/Admin/Assets.php:357
+#: includes/Admin/Menu.php:132 includes/Admin/Menu.php:133
+#, fuzzy
+msgid "Hostinger Hub"
+msgstr "होस्टिंगर हब"
+
+#. Description of the plugin
+#: hostinger-easy-onboarding.php
+#, fuzzy
+msgid ""
+"Hostinger Hub WordPress plugin. Formerly known as Hostinger Easy Onboarding."
+msgstr ""
+"Hostinger Hub WordPress प्लगइन। पहले Hostinger Easy Onboarding के नाम से "
+"जाना जाता था।"
+
+#: includes/Admin/Assets.php:252
+msgid ""
+"Hover over the chosen post to see the options menu. Click on the Edit button "
+"to open the post editor."
+msgstr ""
+"ऑप्शंस मेन्यू देखने के लिए चुनी गई पोस्ट पर हवर करें। पोस्ट एडिटर खोलने के "
+"लिए एडिट बटन पर क्लिक करें।"
+
+#: includes/Admin/Assets.php:348
+msgid "How to Back Up a WordPress Site"
+msgstr "WordPress साइट का बैकअप कैसे लें"
+
+#: includes/Admin/Assets.php:340
+msgid "How to Build an EFFECTIVE Landing Page with WordPress (2024)"
+msgstr "WordPress (2024) के साथ एक प्रभावशाली लैंडिंग पेज कैसे बनाएं"
+
+#: includes/Admin/Assets.php:344
+msgid "How to Create a WordPress Contact Us Page"
+msgstr "WordPress में 'हमसे संपर्क करें' पेज कैसे बनाएं"
+
+#: includes/Admin/Assets.php:143
+msgid "How to Create a WordPress Website in 10 Minutes Using Hostinger"
+msgstr "Hostinger के साथ 10 मिनट में WordPress वेबसाइट कैसे बनाते हैं"
+
+#: includes/Admin/Assets.php:346
+msgid "How to Create Your Coming Soon Page in WordPress (2024)"
+msgstr "WordPress (2024) में 'जल्द आ रहा है' पेज कैसे बनाएं"
+
+#: includes/Admin/Assets.php:349
+msgid "How to Import Images Into WordPress Website"
+msgstr "WordPress वेबसाइट पर इमेजेस कैसे इम्पोर्ट करें"
+
+#: includes/Admin/Assets.php:342 includes/Admin/Assets.php:371
+msgid "How to Make a Website (2024): Simple, Quick, & Easy Tutorial"
+msgstr "वेबसाइट कैसे बनाएं (2024): आसान ट्यूटोरिअल"
+
+#: includes/Admin/Assets.php:203
+msgid "How to Point Domain Name to Web Hosting"
+msgstr "डोमेन नाम को वेब होस्टिंग पर कैसे इंगित करें"
+
+#: includes/Admin/Assets.php:350
+msgid "How to Set Up WordPress SMTP"
+msgstr "WordPress SMTP कैसे सेटअप करें"
+
+#: includes/Admin/Surveys.php:31
+msgid ""
+"How would you rate your experience setting up a WooCommerce site on our "
+"hosting?"
+msgstr ""
+"आप हमारी होस्टिंग पर WooCommerce साइट सेट अप करने के अपने अनुभव का मूल्यांकन "
+"कैसे करेंगे?"
+
+#: includes/Admin/Surveys.php:38
+#, fuzzy
+#| msgid ""
+#| "How would you rate your experience using our AI content generation tools "
+#| "in onboarding? (Scale 1-10)"
+msgid ""
+"How would you rate your experience using our AI content generation tools in "
+"onboarding?"
+msgstr ""
+"आप ऑनबोर्डिंग में हमारे AI कॉन्टेंट क्रिएटर टूल्स के उपयोग के अपने अनुभव को "
+"कैसे आंकेंगे? (स्कोर 1-10)"
+
+#. Plugin URI of the plugin
+#: hostinger-easy-onboarding.php
+msgid "https://hostinger.com"
+msgstr "https://hostinger.in"
+
+#. Author URI of the plugin
+#: hostinger-easy-onboarding.php
+msgid "https://www.hostinger.com"
+msgstr "https://www.hostinger.in"
+
+#: includes/Admin/Menu.php:33 includes/Admin/Menu.php:91
+#: includes/Admin/Menu.php:92
+#, fuzzy
+msgid "Hub"
+msgstr "केंद्र"
+
+#: includes/Admin/Assets.php:345
+msgid "I Bought a Domain, Now What?"
+msgstr "मैंने डोमेन खरीद लिया है। अगला चरण क्या है?"
+
+#: includes/Admin/Assets.php:260
+msgid ""
+"If you wish to edit the image, click on the chosen image and click the Edit "
+"Image button. You can now crop, rotate, flip or scale the selected image."
+msgstr ""
+"यदि आप इमेज को एडिट करना चाहते हैं, तो चुनी गई इमेज पर क्लिक करें और इमेज "
+"एडिटर बटन पर क्लिक करें। अब आप चयनित इमेज क्रॉप, रोटेट, फ्लिप या स्केल कर "
+"सकते हैं।"
+
+#: includes/Admin/Assets.php:419
+msgid "in terms of functionality."
+msgstr "कार्यक्षमता के संदर्भ में"
+
+#: includes/Admin/Assets.php:213 includes/Admin/Assets.php:262
+msgid ""
+"In the left sidebar, click Appearance to expand the menu. In the Appearance "
+"section, click Customize. The Customize page will open."
+msgstr ""
+"मेन्यू का विस्तार करने के लिए बाएं साइडबार में Appearance पर क्लिक करें। "
+"Appearance अनुभाग में Customize पर क्लिक करें। Customize पेज खुल जाएगा।"
+
+#: includes/Admin/Assets.php:264
+msgid "In the left sidebar, click Site Identity and edit your site title."
+msgstr ""
+"बाएं साइडबार में Site Identity पर क्लिक करें और अपनी साइट का टाइटल एडिट "
+"करें। "
+
+#: includes/Admin/Assets.php:223
+msgid ""
+"In the left sidebar, click Site Identity, then click on the Select Site Icon "
+"button. Here, you can upload your brand logo."
+msgstr ""
+"बाएं साइडबार में Site Identity पर क्लिक करें और फिर Select Site Icon बटन पर "
+"क्लिक करें। आप अपना ब्रांड लोगो यहां अपलोड कर सकते हैं।"
+
+#: includes/Admin/Assets.php:256
+msgid ""
+"In the left sidebar, find the Media button. Click on the Library button to "
+"see all the images you have uploaded to your website."
+msgstr ""
+"बाएं साइडबार में Media बटन खोजें। अपनी वेबसाइट पर अपलोड की गई सभी इमेजेस "
+"देखने के लिए Library बटन पर क्लिक करें।"
+
+#: includes/Admin/Assets.php:279
+#| msgid ""
+#| "In the left sidebar, find the Pages menu and click on Add New button. You "
+#| "will see the WordPress page editor. Each paragraph, image, or video in "
+#| "the WordPress editor is presented as a “block” of content."
+msgid ""
+"In the left sidebar, find the Pages menu and click on Add New button. You "
+"will see the WordPress page editor. Each paragraph, image, or video in the "
+"WordPress editor is presented as a \"block\" of content."
+msgstr ""
+"बाएं साइडबार में Pages मेन्यू खोजें और  Add New बटन पर क्लिक करें। आपको "
+"WordPress पेज एडिटर दिखाई देगा। WordPress एडिटर में प्रत्येक पैराग्राफ, इमेज "
+"या वीडियो को कॉन्टेंट के \"ब्लॉक\" के रूप में प्रस्तुत किया जाता है।"
+
+#: includes/Admin/Assets.php:250
+msgid ""
+"In the left sidebar, find the Posts button. Click on the All Posts button "
+"and find the post for which you want to change the description."
+msgstr ""
+"बाएं साइडबार में Posts बटन खोजें। All Posts बटन पर क्लिक करें और वह पोस्ट "
+"ढूंढें जिसका आप विवरण बदलना चाहते हैं।"
+
+#: includes/Admin/Assets.php:195
+msgid ""
+"Increase your sites visibility by enabling its discoverability in the Google "
+"search engine."
+msgstr ""
+"इसकी खोज क्षमता सक्षम कर Google सर्च इंजन पर अपनी साइट की दृश्यता बढ़ाएं।"
+
+#: includes/Admin/Assets.php:446
+#, fuzzy
+msgid "Install"
+msgstr "स्थापित करें"
+
+#: includes/Admin/Assets.php:439
+#, fuzzy
+msgid "Install Hostinger Agent"
+msgstr "Hostinger एजेंट इंस्टॉल करें"
+
+#: includes/Admin/Assets.php:432
+#, fuzzy
+msgid "Install me, so I can help you:"
+msgstr "मुझे स्थापित करें, ताकि मैं आपकी मदद कर सकूँ:"
+
+#: includes/Admin/Assets.php:162
+msgid "Install plugin"
+msgstr "प्लगइन इंस्टॉल करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:360
+#, fuzzy
+msgid "Install plugins"
+msgstr "प्लगइन्स इंस्टॉल करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:358
+#, fuzzy
+msgid ""
+"Install recommended plugins to add powerful features to your WordPress site."
+msgstr ""
+"अपनी वर्डप्रेस साइट में शक्तिशाली सुविधाएँ जोड़ने के लिए अनुशंसित प्लगइन्स "
+"इंस्टॉल करें।"
+
+#: includes/Admin/Assets.php:144
+msgid "Installation failed"
+msgstr "इंस्टॉलेशन विफल रहा "
+
+#: includes/Admin/Assets.php:241 includes/Admin/Assets.php:273
+msgid "Installed"
+msgstr "इंस्टॉल किया जा चुका है"
+
+#: includes/Admin/Assets.php:206
+msgid "Invite a Friend, Earn Up to $100"
+msgstr "अपने दोस्त को इनवाइट करें, $100 तक कमाएं"
+
+#: includes/Admin/Assets.php:307
+msgid "Is shipping cost taxable?"
+msgstr "क्या डिलीवरी शुल्क पर टैक्स लागू होता है?"
+
+#: includes/Admin/Onboarding/PluginManager.php:42
+msgid ""
+"It enables a WooCommerce site to accept payments through UPI apps like BHIM, "
+"Google Pay, Paytm, PhonePe or any Banking UPI app. Avoid payment gateway "
+"charges."
+msgstr ""
+"यह WooCommerce साइट को BHIM, Google Pay, Paytm, PhonePe या किसी भी बैंकिंग "
+"UPI ऐप के माध्यम से भुगतान स्वीकार करने में सक्षम बनाता है। भुगतान गेटवे "
+"शुल्क से बचें।"
+
+#: includes/Admin/Assets.php:431
+#, fuzzy
+msgid "I’m Hostinger Agent – your AI WordPress assistant"
+msgstr "मैं होस्टिंगर एजेंट हूँ – आपका एआई वर्डप्रेस सहायक"
+
+#: includes/Admin/Hooks.php:568
+msgid "Just a few more steps to launch your online store"
+msgstr "अपना ऑनलाइन स्टोर लॉन्च करने के लिए बस कुछ और चरण"
+
+#: includes/Admin/Assets.php:351
+msgid "Knowledge Base"
+msgstr "ज्ञानाधार"
+
+#: includes/Admin/Assets.php:361
+#, fuzzy
+msgid "Knowledge base"
+msgstr "ज्ञान आधार"
+
+#: includes/Admin/Assets.php:388
+msgid "Learn more"
+msgstr "अधिक जानकारी पाएं"
+
+#: includes/Admin/Assets.php:355
+msgid "Learn WordPress"
+msgstr "WordPress का उपयोग करना सीखें"
+
+#: includes/Admin/Assets.php:412
+msgid "Let AI build a website that fit your business needs."
+msgstr ""
+"AI से अपने लिए एक ऐसी वेबसाइट बनवाएं जो आपकी व्यावसायिक आवश्यकताओं को पूरा "
+"करे।"
+
+#: includes/Admin/Onboarding/Onboarding.php:515
+msgid ""
+"Let AI explore, understand, and interact with your site. All content updates "
+"are auto-tracked so AI tools stay in sync with your site’s latest version."
+msgstr ""
+"AI को आपकी साइट एक्स्प्लोर करने, उसे समझने और उसके साथ इंटरैक्ट करने दें। "
+"सभी कॉन्टेंट अपडेट्स ऑटो-ट्रैक किए जाते हैं, ताकि AI टूल्स आपकी साइट के सबसे "
+"नए संस्करण के साथ सिंक में रहें।"
+
+#: includes/Admin/Onboarding/Onboarding.php:470
+#, fuzzy
+msgid ""
+"Link your Amazon or Mercado Livre affiliate account in just a few clicks, "
+"start promoting products, and earn rewards."
+msgstr ""
+"केवल कुछ ही क्लिक में अपना Amazon या Mercado Livre एफिलिएट खाता लिंक करें, "
+"उत्पादों का प्रचार शुरू करें, और पुरस्कार अर्जित करें।"
+
+#: includes/Admin/Assets.php:465
+#, fuzzy
+msgid "List users with their roles"
+msgstr "उपयोगकर्ताओं को उनकी भूमिकाओं के साथ सूचीबद्ध करें"
+
+#: includes/Admin/Assets.php:347
+msgid "LiteSpeed Cache: How to Get 100% WordPress Optimization"
+msgstr "LiteSpeed कैश: 100% WordPress ऑप्टिमाइज़ेशन कैसे पाएं"
+
+#: includes/Admin/Assets.php:495
+#, fuzzy
+msgid "Live"
+msgstr "प्रत्यक्ष"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:27
+#, fuzzy
+msgid "Loading..."
+msgstr "लोड हो रहा है..."
+
+#: includes/Admin/Assets.php:396
+msgid "Loading…"
+msgstr "लोड किया जा रहा है..."
+
+#: includes/Admin/Assets.php:299
+msgid "Local pickup"
+msgstr "लोकल पिकअप"
+
+#: includes/Admin/Onboarding/Onboarding.php:694
+msgid ""
+"Make sure that your website shows up when visitors are looking for your "
+"business on Google."
+msgstr ""
+"सुनिश्चित करें कि जब विज़िटर Google पर आपका बिज़नेस खोज रहे हों तो आपकी "
+"वेबसाइट दिखाई दे।"
+
+#: includes/Admin/Onboarding/Onboarding.php:513
+msgid "Make your site discoverable by AI"
+msgstr "अपनी साइट AI द्वारा खोजे जाने के लिए आसान बनाएं"
+
+#: includes/Admin/Assets.php:378 includes/Admin/Onboarding/Onboarding.php:706
+msgid "Manage"
+msgstr "प्रबंधित करें"
+
+#: includes/Admin/Assets.php:507
+#, fuzzy
+msgid "Manage plan"
+msgstr "योजना प्रबंधित करें"
+
+#: includes/Admin/Assets.php:508
+#, fuzzy
+msgid "Manage resources"
+msgstr "संसाधनों का प्रबंधन करें"
+
+#: includes/Admin/Assets.php:176 includes/Admin/Assets.php:302
+#: includes/Admin/Onboarding/Onboarding.php:614
+msgid "Manage shipping"
+msgstr "शिपिंग प्रबंधित करें"
+
+#: includes/Admin/Assets.php:436
+#, fuzzy
+msgid "Manage users and permissions"
+msgstr "उपयोगकर्ताओं और अनुमतियों का प्रबंधन करें"
+
+#: includes/Admin/Assets.php:175
+msgid "Market your business"
+msgstr "अपने बिज़नेस की मार्केटिंग करें"
+
+#: includes/Admin/Assets.php:434
+#, fuzzy
+msgid "Meet Hostinger Agent, the AI WordPress assistant"
+msgstr "मिलिए होस्टिंगर एजेंट से, एआई वर्डप्रेस सहायक"
+
+#: includes/Admin/Onboarding/PluginManager.php:58
+msgid ""
+"Midtrans-WooCommerce is official plugin from Midtrans. Midtrans is an online "
+"payment gateway."
+msgstr ""
+"Midtrans-WooCommerce Midtrans का आधिकारिक प्लगइन है। Midtrans एक ऑनलाइन "
+"भुगतान गेटवे है।"
+
+#: includes/Admin/Assets.php:308
+msgid "Minimum spend for free shipping"
+msgstr "मुफ्त डिलीवरी के लिए न्यूनतम खर्च"
+
+#: includes/Admin/Assets.php:408
+msgid "More info"
+msgstr "अधिक जानकारी"
+
+#: includes/Admin/Assets.php:456
+#, fuzzy
+msgid "Morning. Good time to check in on your site."
+msgstr "सुबह। अपनी साइट की जाँच करने का अच्छा समय।"
+
+#: includes/Admin/Assets.php:306
+msgid "Most popular"
+msgstr "सबसे लोकप्रिय"
+
+#: includes/Admin/Assets.php:199
+msgid "Nameserver"
+msgstr "नेमसर्वर"
+
+#: includes/Rest/StepRoutes.php:303
+#, fuzzy
+msgid "No default theme available to switch to."
+msgstr "स्विच करने के लिए कोई डिफ़ॉल्ट थीम उपलब्ध नहीं है।"
+
+#: includes/Admin/Assets.php:525
+#, fuzzy
+msgid "No domain yet"
+msgstr "अभी तक कोई डोमेन नहीं"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:33
+#, fuzzy
+msgid "No pages found."
+msgstr "पृष्ठ नहीं मिले।"
+
+#: includes/Helper.php:321
+msgid "No PHP files found in plugin directory"
+msgstr "प्लगइन डायरेक्टरी में कोई PHP फाइल्स नहीं मिलीं"
+
+#: includes/Admin/Assets.php:424
+msgid "No plugin image"
+msgstr "कोई प्लगइन इमेज नहीं है"
+
+#: includes/Admin/Assets.php:422
+msgid "No plugins found"
+msgstr "कोई प्लगइन्स नहीं मिले"
+
+#: includes/Admin/Assets.php:309
+msgid "No requirement"
+msgstr "कोई आवश्यकता नहीं है"
+
+#: includes/Admin/Assets.php:387
+msgid "Not connected"
+msgstr "कनेक्ट नहीं किया गया है"
+
+#: includes/Admin/Assets.php:158 includes/Admin/Assets.php:164
+msgid "Not interested"
+msgstr "मुझे इसमें रुचि नहीं है"
+
+#: includes/Admin/Onboarding/Onboarding.php:208
+#: includes/Admin/Onboarding/Onboarding.php:366
+#: includes/Admin/Onboarding/Onboarding.php:396
+#: includes/Admin/Onboarding/Onboarding.php:528
+#: includes/Admin/Onboarding/Onboarding.php:630
+#: includes/Admin/Onboarding/Onboarding.php:674
+#: includes/Admin/Onboarding/Onboarding.php:709
+msgid "Not needed"
+msgstr "आवश्यकता नहीं है"
+
+#: includes/Admin/Onboarding/Onboarding.php:581
+msgid "Not now"
+msgstr "अभी नहीं"
+
+#: includes/Admin/Assets.php:390
+msgid "Not purchased"
+msgstr "खरीदा नहीं गया है"
+
+#: includes/Admin/Assets.php:400
+msgid "Not registered"
+msgstr "रजिस्टर नहीं किया गया है"
+
+#: includes/Admin/Assets.php:421
+msgid "Nothing found"
+msgstr "कुछ भी नहीं मिला"
+
+#: includes/Admin/Assets.php:242
+#| msgid "Now <strong>finish setting up</strong> the plugins you’ve installed."
+msgid "Now <strong>finish setting up</strong> the plugins you've installed."
+msgstr ""
+"अब आपके द्वारा इंस्टॉल किए गए प्लगइन्स का <strong>सेट अप पूरा करें</strong>।"
+
+#: includes/Admin/Assets.php:236
+msgid "Onboarding"
+msgstr "ऑनबोर्डिंग"
+
+#: includes/Admin/Assets.php:172 includes/Admin/Onboarding/Onboarding.php:287
+msgid "Online store setup"
+msgstr "ऑनलाइन स्टोर सेटअप"
+
+#: includes/Admin/Assets.php:362
+msgid ""
+"Opt-in to receive tips, discounts, and recommendations from the WooCommerce "
+"team directly in your inbox."
+msgstr ""
+"WooCommerce टीम से सीधे अपने इनबॉक्स में सुझाव, डिस्काउंट और रेकमेंडेशन पाने "
+"के लिए ऑप्ट-इन करें।"
+
+#: includes/Admin/Assets.php:323
+msgid "Or use payment plugins"
+msgstr "या भुगतान प्लगइन्स का उपयोग करें"
+
+#: includes/Admin/Assets.php:324
+msgid "Or use shipping plugins"
+msgstr "या शिपिंग प्लगइन्स का उपयोग करें"
+
+#: includes/Admin/Assets.php:290
+msgid "Other"
+msgstr "अन्य"
+
+#: includes/Admin/Assets.php:497
+#, fuzzy
+msgid "Overview"
+msgstr "अवलोकन"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:41
+#, fuzzy
+msgid "Page title:"
+msgstr "पृष्ठ शीर्षक:"
+
+#: includes/Admin/Assets.php:282
+msgid "Payment plugins"
+msgstr "पेमेंट प्लगइन्स"
+
+#: includes/Admin/Assets.php:286
+msgid "Payment settings"
+msgstr "भुगतान सेटिंग्स"
+
+#: includes/Admin/Onboarding/PluginManager.php:27
+msgid ""
+"PayPal's latest complete payments processing solution. Accept PayPal, Pay "
+"Later, credit/debit cards, alternative digital wallets local payment types "
+"and bank accounts."
+msgstr ""
+"PayPal का नवीनतम संपूर्ण पेमेंट प्रोसेसिंग सोल्यूशन। PayPal, Pay Later, "
+"क्रेडिट/डेबिट कार्ड, डिजिटल वॉलेट, भुगतान के स्थानीय प्रकार और बैंक अकाउंट्स "
+"द्वारा भुगतान स्वीकार करें।"
+
+#: includes/Admin/Assets.php:405
+msgid "Pending email verification"
+msgstr "ईमेल सत्यापन लंबित है"
+
+#: includes/Admin/Assets.php:406
+msgid "Pending phone verification"
+msgstr "फोन सत्यापन लंबित है"
+
+#: includes/Admin/Assets.php:487
+#, fuzzy
+msgid "PHP version"
+msgstr "PHP संस्करण"
+
+#: includes/Admin/Assets.php:315
+msgid "Pickup cost"
+msgstr "पिकअप शुल्क"
+
+#: includes/Admin/Assets.php:509
+#, fuzzy
+msgid "Plan"
+msgstr "योजना"
+
+#: includes/Admin/Assets.php:506
+#, fuzzy
+msgid "Plan essentials"
+msgstr "योजना की मूल बातें"
+
+#: includes/Admin/Assets.php:204
+msgid "Play on YouTube"
+msgstr "YouTube पर प्ले करें"
+
+#: includes/Admin/Assets.php:157
+msgid "Plugin activation failed"
+msgstr "प्लगइन को सक्रिय करना विफल रहा"
+
+#: includes/Helper.php:316
+msgid "Plugin directory not found"
+msgstr "प्लगइन डायरेक्टरी नहीं मिलीं"
+
+#: includes/Admin/Assets.php:153
+msgid "Plugin has been succesfully installed and activated"
+msgstr "प्लगइन सफलतापूर्वक इंस्टॉल और सक्रिय किया जा चुका है"
+
+#: includes/Admin/Assets.php:155
+msgid "Plugin installation failed"
+msgstr "प्लगइन इंस्टॉलेशन विफल रहा"
+
+#: includes/Helper.php:331
+msgid "Plugin main file not found"
+msgstr "प्लगइन की मुख्य फाइल नहीं मिलीं"
+
+#: includes/Admin/Assets.php:426
+#, fuzzy
+msgid "plugin selected"
+msgstr "प्लगइन चयनित"
+
+#: includes/Admin/Assets.php:152
+msgid "Plugin sucessfully activated"
+msgstr "प्लगइन सफलतापूर्वक सक्रिय किया जा चुका है"
+
+#: includes/Admin/Assets.php:150
+msgid "Plugin sucessfully installed"
+msgstr "प्लगइन सफलतापूर्वक इंस्टॉल किया जा चुका है"
+
+#: includes/Admin/Assets.php:490
+#, fuzzy
+msgid "Plugins"
+msgstr "प्लगइन्स"
+
+#: includes/Admin/Assets.php:443
+#, fuzzy
+msgid "Plugins add new features and functionality to your WordPress site."
+msgstr ""
+"प्लगइन्स आपकी वर्डप्रेस साइट में नई सुविधाएँ और कार्यक्षमताएँ जोड़ते हैं।"
+
+#: includes/Admin/Assets.php:427
+#, fuzzy
+msgid "plugins selected"
+msgstr "चयनित प्लगइन्स"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PreviewPageButton.js:37
+#, fuzzy
+msgid "Preview"
+msgstr "पूर्वावलोकन"
+
+#: includes/Admin/Assets.php:369
+msgid "Preview site"
+msgstr "साइट का प्रीव्यू देखें"
+
+#: includes/Admin/Assets.php:173
+msgid "Preview website"
+msgstr "प्रीव्यू वेबसाइट"
+
+#: includes/Admin/Onboarding/Onboarding.php:462
+msgid "Promote products on your site"
+msgstr "अपनी साइट पर उत्पादों का प्रचार करें"
+
+#: includes/Admin/Assets.php:330
+msgid "Publish the page"
+msgstr "पेज पब्लिश करें"
+
+#: includes/Admin/Assets.php:289
+msgid "Recommended for you"
+msgstr "आपके लिए रेकमेंडेड"
+
+#: includes/Admin/Assets.php:414
+msgid "Recommended plugins"
+msgstr "रिकमेंड किए गए प्लगइन्स"
+
+#: includes/Admin/Assets.php:391
+msgid "Registered at another provider"
+msgstr "किसी अन्य प्रदाता के साथ रजिस्टर किया गया है"
+
+#: includes/Admin/Assets.php:394
+msgid "Registering"
+msgstr "रजिस्टर किया जा रहा है"
+
+#: includes/Admin/Assets.php:539
+#, fuzzy
+msgid "Registering your domain"
+msgstr "अपने डोमेन को पंजीकृत करें"
+
+#: includes/Admin/Assets.php:503
+#, fuzzy
+msgid "Registration"
+msgstr "पंजीकरण"
+
+#: includes/Admin/Assets.php:393
+msgid "Registration didn't work"
+msgstr "रजिस्ट्रेशन नहीं किया जा सका"
+
+#: includes/Admin/Assets.php:441
+#, fuzzy
+msgid "Remind me later"
+msgstr "मुझे बाद में याद दिलाओ"
+
+#: includes/Admin/Assets.php:377
+msgid "Renew"
+msgstr "रिन्यू करें"
+
+#: includes/Admin/Assets.php:505
+#, fuzzy
+msgid "Resources"
+msgstr "संसाधन"
+
+#: includes/Admin/Assets.php:401
+msgid "Restore"
+msgstr "रिस्टोर करें"
+
+#: includes/Admin/Assets.php:464
+#, fuzzy
+msgid "Retrieve detailed information about my WordPress site"
+msgstr "मेरी वर्डप्रेस साइट के बारे में विस्तृत जानकारी प्राप्त करें"
+
+#: includes/Admin/Assets.php:489
+#, fuzzy
+msgid "Review"
+msgstr "समीक्षा"
+
+#: includes/Admin/Assets.php:535
+#, fuzzy
+msgid "Reviewing your domain"
+msgstr "आपके डोमेन की समीक्षा"
+
+#: includes/Admin/Assets.php:276 includes/Admin/Onboarding/WelcomeCards.php:27
+msgid "Run an Amazon Affiliate site"
+msgstr "Amazon Affiliate साइट चलाएं"
+
+#: includes/Admin/Assets.php:177
+msgid "Run email marketing campaigns"
+msgstr "ईमेल मार्केटिंग कैम्पेन चलाएं"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:62
+#, fuzzy
+msgid "Save"
+msgstr "बचाएँ"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:59
+#, fuzzy
+msgid "Saving"
+msgstr "बचत"
+
+#: includes/Admin/Assets.php:471
+#, fuzzy
+msgid "Search blog posts"
+msgstr "ब्लॉग पोस्ट खोजें"
+
+#: includes/Admin/Assets.php:425
+msgid "Search for a plugin"
+msgstr "प्लगइन खोजें"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/SearchBar.js:7
+#: gutenberg/edit-pages-panel/src/components/SearchBar.js:8
+#, fuzzy
+msgid "Search pages"
+msgstr "पृष्ठ खोजें"
+
+#: includes/Admin/Assets.php:472
+#, fuzzy
+msgid "Search posts on my WordPress website"
+msgstr "मेरी वर्डप्रेस वेबसाइट पर पोस्ट खोजें"
+
+#: includes/Admin/Assets.php:482
+#, fuzzy
+msgid "Search WooCommerce orders for my store"
+msgstr "मेरे स्टोर के WooCommerce ऑर्डर खोजें"
+
+#: includes/Admin/Assets.php:466
+#, fuzzy
+msgid "Search WordPress users on my website"
+msgstr "मेरी वेबसाइट पर वर्डप्रेस उपयोगकर्ताओं को खोजें"
+
+#: includes/Admin/Onboarding/PluginManager.php:36
+msgid ""
+"Securely accept payments, synchronize sales, and seamlessly manage inventory "
+"and product data between WooCommerce and Square POS."
+msgstr ""
+"सुरक्षित रूप से भुगतान स्वीकारें, बिक्रियां सिंक्रनाइज़ करें और WooCommerce "
+"और Square POS के बीच इन्वेंट्री और उत्पादों के डेटा को निर्बाध रूप से "
+"प्रबंधित करें।"
+
+#: includes/Admin/Assets.php:451
+#, fuzzy
+msgid "See all steps"
+msgstr "सभी चरण देखें"
+
+#: includes/Admin/Assets.php:485
+#, fuzzy
+msgid "See details"
+msgstr "विवरण देखें"
+
+#: includes/Admin/Assets.php:416
+msgid "Select all"
+msgstr "सभी का चयन करें"
+
+#: includes/Admin/Assets.php:420
+msgid "Select one for best experience"
+msgstr "अच्छे अनुभव के लिए कोई एक चुनें"
+
+#: includes/Admin/Assets.php:417
+msgid "Selected plugins conflict with each other"
+msgstr "चयनित प्लगइन्स एक-दूसरे के साथ कम्पैटिबल नहीं हैं।"
+
+#: includes/Admin/Onboarding/Onboarding.php:567
+msgid ""
+"Sell products, services and digital downloads. Set up and customize each "
+"item to fit your business needs."
+msgstr ""
+"उत्पाद, सेवाएं और डिजिटल डाउनलोड्स बेचें। प्रत्येक आइटम अपने बिज़नेस की "
+"आवश्यकताओं के अनुसार सेट अप और कस्टमाइज़ करें।"
+
+#: includes/Admin/Assets.php:193
+msgid ""
+"Sell products, services, and digital downloads. Set up and customize each "
+"item to fit your business needs."
+msgstr ""
+"उत्पाद, सेवाएं और डिजिटल डाउनलोड्स की बिक्री करें। अपने बिज़नेस की ज़रूरतों के "
+"अनुसार प्रत्येक आइटम सेट अप और कस्टमाइज़ करें।"
+
+#: includes/Admin/Onboarding/Onboarding.php:704
+#, fuzzy
+msgid "Set up"
+msgstr "स्थापित करें"
+
+#: includes/Admin/Onboarding/WelcomeCards.php:17
+msgid "Set up an online store"
+msgstr "ऑनलाइन स्टोर सेट अप करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:699
+msgid "Set up Google Site Kit"
+msgstr "Google Site Kit सेट अप करें"
+
+#: includes/Admin/Assets.php:190 includes/Admin/Onboarding/Onboarding.php:598
+msgid "Set up payment method"
+msgstr "भुगतान विधि सेट अप करें"
+
+#: includes/Admin/Assets.php:287 includes/Admin/Onboarding/Onboarding.php:594
+msgid "Set up payments"
+msgstr "भुगतान का सेट अप पूरा करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:645
+#, fuzzy
+msgid "Set up professional email to build trust with your customers."
+msgstr "अपने ग्राहकों के साथ विश्वास बनाने के लिए पेशेवर ईमेल सेट करें।"
+
+#: includes/Admin/Assets.php:332
+msgid "Set up shipping"
+msgstr "शिपिंग सेट अप करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:618
+msgid "Set up shipping method"
+msgstr "शिपिंग की विधियां सेट अप करें"
+
+#: includes/Admin/Assets.php:331
+msgid "Set up Site Kit"
+msgstr "Site Kit सेट अप करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:489
+msgid "Set up your online store"
+msgstr "अपना ऑनलाइन स्टोर सेट अप करें"
+
+#: includes/Admin/Assets.php:321
+msgid "Set up your site"
+msgstr "अपनी साइट सेट अप करें"
+
+#: includes/Admin/Assets.php:449
+#, fuzzy
+msgid "Set up your website"
+msgstr "अपनी वेबसाइट सेट अप करें"
+
+#: includes/Admin/Assets.php:148
+msgid "Setting up..."
+msgstr "सेटअप की प्रक्रिया जारी है. .."
+
+#: includes/Admin/Onboarding/WelcomeCards.php:19
+#| msgid ""
+#| "Install <strong>WooCommerce</strong>, add products or services, and start "
+#| "selling today."
+msgid ""
+"Setup <strong>WooCommerce</strong>, add products or services, and start "
+"selling today."
+msgstr ""
+"<strong>WooCommerce</strong> इंस्टॉल करें, उत्पाद या सेवाएं जोड़ें और आज ही "
+"बिक्री करना शुरू करें।"
+
+#: includes/Admin/Assets.php:194
+msgid "Setup Google Site Kit"
+msgstr "Google Site Kit सेट अप करें"
+
+#: includes/Admin/Assets.php:189 includes/Admin/Assets.php:227
+msgid "Setup my online store"
+msgstr "मेरा ऑनलाइन स्टोर सेट अप करें"
+
+#: includes/Admin/Assets.php:233
+msgid "Setup website"
+msgstr "वेबसाइट सेट अप करें"
+
+#: includes/Admin/Assets.php:205
+msgid ""
+"Share your referral link with friends and family and <strong>receive 20% "
+"commission</strong> for every successful referral."
+msgstr ""
+"अपने दोस्तों और परिवार के सदस्यों के साथ अपनी रेफरल लिंक शेयर करें और "
+"प्रत्येक रेफरल पर <strong>20% कमीशन पाएं</strong>।"
+
+#: includes/Admin/Assets.php:179
+msgid "Ship products with ease"
+msgstr "उत्पादों को आसानी से शिप करें"
+
+#: includes/Admin/Assets.php:314
+msgid "Shipping cost"
+msgstr "डिलीवरी शुल्क"
+
+#: includes/Admin/Assets.php:320
+msgid "Shipping method saved successfully!"
+msgstr "डिलीवरी विधि सफलतापूर्वक सेव की गई है!"
+
+#: includes/Admin/Assets.php:180
+msgid "Shipping methods"
+msgstr "शिपिंग विधियां"
+
+#: includes/Admin/Assets.php:304
+msgid "Shipping option"
+msgstr "डिलीवरी विकल्प"
+
+#: includes/Admin/Assets.php:283
+msgid "Shipping plugins"
+msgstr "शिपिंग प्लगइन्स"
+
+#: includes/Admin/Assets.php:301
+msgid "Shipping settings"
+msgstr "शिपिंग सेटिंग्स"
+
+#: includes/Rest/WooRoutes.php:45
+msgid "Shop locale is empty, please setup store first"
+msgstr "शॉप लोकेल रिक्त है, पहले स्टोर सेट अप करें"
+
+#: includes/Admin/Assets.php:237
+msgid "Show list"
+msgstr "सूची दिखाएं"
+
+#: includes/Admin/Onboarding/PluginManager.php:51
+msgid ""
+"Simpaisa is providing Easy To Integrate Jazzcash & Easypaisa Digital Payment "
+"Services."
+msgstr ""
+"Simpaisa एकीकृत करने में आसान Jazzcash और Easypaisa डिजिटल भुगतान सेवाएं "
+"प्रदान कर रहा है।"
+
+#: includes/Admin/Assets.php:226
+msgid "Skip"
+msgstr "स्किप करें"
+
+#: includes/Admin/Assets.php:429
+#, fuzzy
+msgid "Skipped"
+msgstr "छोड़ दिया गया"
+
+#: includes/Admin/Assets.php:409
+msgid "Something went wrong"
+msgstr "कोई गड़बड़ आ गई"
+
+#: includes/Rest/StepRoutes.php:210
+msgid "Sorry, there are activation errors."
+msgstr "क्षमा करें, सक्रियण त्रुयां पेश आई हैं।"
+
+#: includes/Rest/StepRoutes.php:96 includes/Rest/StepRoutes.php:185
+#: includes/Rest/StepRoutes.php:196 includes/Rest/StepRoutes.php:247
+#: includes/Rest/StepRoutes.php:334 includes/Rest/StepRoutes.php:350
+#: includes/Rest/WooRoutes.php:51 includes/Rest/WooRoutes.php:94
+msgid "Sorry, there are validation errors."
+msgstr "क्षमा करें, सत्यापन संबंधी त्रुटियां पेश आई हैं।"
+
+#: includes/Admin/Menu.php:151
+#, fuzzy
+msgid "Sorry, you are not allowed to access this page."
+msgstr "क्षमा करें, आपको इस पृष्ठ तक पहुँच की अनुमति नहीं है।"
+
+#: includes/Admin/Assets.php:284
+#| msgid "Started creating your site"
+msgid "Start creating your site"
+msgstr "अपनी साइट बनाना शुरू करें"
+
+#: includes/Admin/Assets.php:196
+msgid "Start earning"
+msgstr "कमाना शुरू करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:466
+msgid "Start promoting"
+msgstr "प्रचार शुरू करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:464
+msgid ""
+"Start promoting affiliate products and earn rewards. It’s quick and easy to "
+"get started."
+msgstr ""
+"एफिलिएट उत्पादों का प्रचार शुरू करें और रिवॉर्ड्स अर्जित करें। शुरुआत करना "
+"बेहद आसान है।"
+
+#: includes/Rest/StepRoutes.php:116
+msgid "Step category and/or step does not exist."
+msgstr "चरण श्रेणी और/या चरण मौजूद नहीं है।"
+
+#: includes/Admin/Assets.php:450
+#, fuzzy
+msgid "steps completed"
+msgstr "कदम पूरे हुए"
+
+#: includes/Admin/Assets.php:510
+#, fuzzy
+msgid "Storage"
+msgstr "भंडारण"
+
+#: includes/Admin/Assets.php:561
+#, fuzzy
+msgid "Storage is almost full"
+msgstr "भंडारण लगभग भर गया है"
+
+#: includes/Admin/Assets.php:563
+#, fuzzy
+msgid "Storage limit reached"
+msgstr "भंडारण सीमा समाप्त हो गई"
+
+#: includes/WooCommerce/SetupHandler.php:53
+msgid "Store location locale not found"
+msgstr "स्टोर लोकेशन का लोकेल नहीं मिला"
+
+#: includes/Admin/Assets.php:437
+#, fuzzy
+msgid "Summarize your store or site performance"
+msgstr "अपने स्टोर या साइट के प्रदर्शन का सारांश दें।"
+
+#: includes/Admin/Assets.php:386
+msgid "Suspended"
+msgstr "निलंबित किया गया है"
+
+#: includes/Admin/Onboarding/PluginManager.php:24
+msgid "Take credit card payments on your store using Stripe."
+msgstr "Stripe का उपयोग कर अपने स्टोर पर क्रेडिट कार्ड से भुगतान स्वीकारें।"
+
+#: includes/Admin/Assets.php:224
+msgid "Take me there"
+msgstr "मुझे वहां ले चलें"
+
+#: includes/Admin/Assets.php:292
+msgid "Take payments in cash upon delivery."
+msgstr "COD के माध्यम से भुगतान प्राप्त करें।"
+
+#: includes/Admin/Assets.php:294
+msgid "Take payments via bank transfer."
+msgstr "बैंक ट्रांसफर से भुगतान प्राप्त करें।"
+
+#: includes/Admin/Assets.php:363
+msgid "Tell us a bit about your business"
+msgstr "हमें अपने बिज़नेस के बारे में कुछ बताएं"
+
+#: includes/Admin/Assets.php:389
+msgid "Temporary"
+msgstr "अस्थायी"
+
+#: includes/Admin/Assets.php:523
+#, fuzzy
+msgid "Temporary domain expired"
+msgstr "अस्थायी डोमेन की अवधि समाप्त हो गई"
+
+#: includes/Admin/Assets.php:169
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Amazing Friday</span> sale!"
+msgstr ""
+"अब तक की सबसे बड़ी <span style=\"color: #8C85FF\">ब्लैक फ्राइडे</span> सेल!"
+
+#: includes/Admin/Assets.php:167
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Black Friday</span> sale!"
+msgstr ""
+"अब तक की सबसे बड़ी <span style=\"color: #8C85FF\">ब्लैक फ्राइडे</span> सेल!"
+
+#: includes/Admin/Assets.php:170
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Blessed Friday</span> sale!"
+msgstr ""
+"अब तक की सबसे बड़ी <span style=\"color: #8C85FF\">ब्लैक फ्राइडे</span> सेल!"
+
+#: includes/Admin/Assets.php:166
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Cyber Monday</span> sale!"
+msgstr "अब तक की सबसे बड़ी <span style=\"color: #8C85FF\">साइबर वीक</span> सेल!"
+
+#: includes/Admin/Assets.php:171
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">End of the year</span> sale!"
+msgstr "अब तक की सबसे बड़ी <span style=\"color: #8C85FF\">ईयर एन्ड</span> सेल!"
+
+#: includes/Admin/Assets.php:168
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">White Friday</span> sale!"
+msgstr ""
+"अब तक की सबसे बड़ी <span style=\"color: #8C85FF\">ब्लैक फ्राइडे</span> सेल!"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:81
+#, fuzzy, php-format
+#| msgid ""
+#| "The Hostinger Easy Onboarding plugin requires minimum PHP version of <b>"
+#| "%s</b>. "
+msgid "The Hostinger Hub plugin requires minimum PHP version of <b>%s</b>. "
+msgstr ""
+"Hostinger Easy Onboarding प्लगइन को न्यूनतम <b>%s</b> PHP संस्करण की "
+"आवश्यकता है।"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:49
+#, fuzzy
+msgid "The page was deleted!"
+msgstr "पृष्ठ हटा दिया गया था!"
+
+#: includes/Admin/Onboarding/PluginManager.php:54
+msgid "The plugin allows you to accept digital payments from Satispay users."
+msgstr ""
+"यह प्लगइन आपको Satispay उपयोगकर्ताओं से भुगतान स्वीकार करने की सुविधा प्रदान "
+"करता है।"
+
+#: includes/Admin/Assets.php:530
+#, fuzzy
+msgid ""
+"The renewal window has passed, but you can still recover your domain for a "
+"limited time for an extra fee. Restore it now before it’s released to the "
+"public."
+msgstr ""
+"नवीनीकरण की अवधि समाप्त हो चुकी है, लेकिन आप अतिरिक्त शुल्क देकर सीमित समय "
+"के लिए अपना डोमेन अभी भी पुनः प्राप्त कर सकते हैं। इसे अभी पुनर्स्थापित करें,"
+" इससे पहले कि इसे सार्वजनिक रूप से जारी कर दिया जाए।"
+
+#: includes/Admin/Assets.php:524
+#, fuzzy
+msgid ""
+"The temporary address for your website has expired and is no longer working. "
+"Connect your own domain to make your site reachable again."
+msgstr ""
+"आपकी वेबसाइट का अस्थायी पता समाप्त हो चुका है और अब काम नहीं कर रहा है। अपनी "
+"साइट को फिर से पहुँच योग्य बनाने के लिए अपना स्वयं का डोमेन कनेक्ट करें।"
+
+#: includes/Admin/Onboarding/PluginManager.php:76
+msgid ""
+"The USPS Simple plugin calculates rates for domestic shipping dynamically "
+"using USPS API during checkout."
+msgstr ""
+"USPS Simple प्लगइन चेकआउट के दौरान USPS API का उपयोग कर गतिशील रूप से घरेलू "
+"शिपिंग के लिए दरों की गणना करता है।"
+
+#: includes/Admin/Assets.php:156
+msgid "Theme activation failed"
+msgstr "थीम को सक्रिय करना विफल रहा"
+
+#: includes/Admin/Assets.php:145
+msgid "Theme has been succesfully activated"
+msgstr "थीम सफलतापूर्वक सक्रिय की जा चुकी है"
+
+#: includes/Admin/Assets.php:146
+msgid "Theme has been succesfully installed"
+msgstr "थीम सफलतापूर्वक इंस्टॉल की जा चुकी है"
+
+#: includes/Admin/Assets.php:147
+msgid "Theme has been succesfully installed and activated"
+msgstr "थीम सफलतापूर्वक इंस्टॉल और सक्रिय की जा चुकी है"
+
+#: includes/Admin/Assets.php:154
+msgid "Theme installation failed"
+msgstr "थीम इंस्टॉलेशन विफल रहा"
+
+#: includes/Admin/Assets.php:151
+msgid "Theme sucessfully activated"
+msgstr "थीम सफलतापूर्वक सक्रिय की जा चुकी है"
+
+#: includes/Admin/Assets.php:149
+msgid "Theme sucessfully installed"
+msgstr "थीम सफलतापूर्वक इंस्टॉल की जा चुकी है"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:62
+#, fuzzy
+msgid "There was an error."
+msgstr "एक त्रुटि हुई।"
+
+#: includes/Admin/Onboarding/PluginManager.php:57
+msgid ""
+"This enables you to accept various payments via Xendit with just a few "
+"clicks."
+msgstr ""
+"यह आपको कुछ ही क्लिक्स में Xendit के माध्यम से विभिन्न भुगतान स्वीकार करने "
+"की सुविधा प्रदान करता है।"
+
+#: includes/Admin/Onboarding/PluginManager.php:73
+msgid ""
+"This extension gives you the possibility to use the Colissimo shipping "
+"methods in WooCommerce"
+msgstr ""
+"यह एक्सटेंशन आपको WooCommerce में Colissimo शिपिंग विधियों का उपयोग करने की "
+"क्षमता प्रदान करता है"
+
+#: includes/Admin/Assets.php:368
+msgid "This field is required"
+msgstr "यह फील्ड अनिवार्य है"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:41
+#, fuzzy
+msgid "Title"
+msgstr "शीर्षक"
+
+#: includes/Admin/Assets.php:258
+msgid ""
+"To upload a new image, click on Add New button on the Media Library page and "
+"select files."
+msgstr ""
+"नई इमेज अपलोड करने के लिए मीडिया लाइब्रेरी पेज पर  Add New बटन पर क्लिक करें "
+"और फाइल्स चुनें।"
+
+#: includes/Admin/Assets.php:403
+msgid "Transfer"
+msgstr "ट्रांसफर करें"
+
+#: includes/Admin/Assets.php:404
+msgid "Try again"
+msgstr "दोबारा प्रयास करें"
+
+#: includes/Admin/Assets.php:423
+msgid "Try another search term."
+msgstr "किसी दूसरे शब्द के साथ सर्च करें।"
+
+#: includes/Admin/Assets.php:181
+msgid "Try Omnisend"
+msgstr "Omnisend ट्राई करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:517
+msgid "Turn on"
+msgstr "चालू करें"
+
+#: includes/Admin/Assets.php:160
+msgid "Turn site visitors into loyal customers"
+msgstr "अपने साइट विज़िटर्स को वफादार ग्राहकों में बदलें"
+
+#: includes/Admin/Onboarding/Onboarding.php:380
+msgid "Turn site visitors into subscribers"
+msgstr "अपने साइट विज़िटर्स को सब्सक्राइबर्स में बदलें"
+
+#: includes/Admin/Assets.php:238
+msgid "Tutorials"
+msgstr "ट्यूटोरियल्स"
+
+#: includes/Admin/Assets.php:455
+#, fuzzy
+msgid "Type what you’re looking for or ask a question"
+msgstr "आप जो खोज रहे हैं उसे टाइप करें या कोई प्रश्न पूछें"
+
+#: includes/Errors.php:31
+msgid "Unknown error code."
+msgstr "अज्ञात त्रुटि कोड।"
+
+#: includes/Admin/Assets.php:493
+#, fuzzy
+msgid "Up to date"
+msgstr "अद्यतित"
+
+#: includes/Admin/Assets.php:491
+#, fuzzy
+msgid "update"
+msgstr "अपडेट"
+
+#: includes/Admin/Assets.php:476
+#, fuzzy
+msgid "Update a post category on my WordPress website"
+msgstr "मेरी वर्डप्रेस वेबसाइट पर पोस्ट श्रेणी अपडेट करें"
+
+#: includes/Admin/Assets.php:474
+#, fuzzy
+msgid "Update a post tag on my WordPress website"
+msgstr "मेरी वर्डप्रेस वेबसाइट पर पोस्ट टैग अपडेट करें"
+
+#: includes/Admin/Assets.php:462
+#, fuzzy
+msgid "Update an existing page on my WordPress website"
+msgstr "मेरी वर्डप्रेस वेबसाइट पर मौजूदा पेज को अपडेट करें।"
+
+#: includes/Admin/Assets.php:470
+#, fuzzy
+msgid "Update an existing post on my WordPress site"
+msgstr "मेरी वर्डप्रेस साइट पर मौजूदा पोस्ट को अपडेट करें"
+
+#: includes/Admin/Assets.php:469
+#, fuzzy
+msgid "Update blog post"
+msgstr "ब्लॉग पोस्ट अपडेट करें"
+
+#: includes/Admin/Assets.php:475
+#, fuzzy
+msgid "Update post category"
+msgstr "पोस्ट श्रेणी अपडेट करें"
+
+#: includes/Admin/Assets.php:473
+#, fuzzy
+msgid "Update post tag"
+msgstr "पोस्ट टैग अपडेट करें"
+
+#: includes/Admin/Assets.php:461
+#, fuzzy
+msgid "Update WordPress page"
+msgstr "WordPress पेज अपडेट करें"
+
+#: includes/Admin/Assets.php:492
+#, fuzzy
+msgid "updates"
+msgstr "अपडेट्स"
+
+#: includes/Admin/Assets.php:215 includes/Admin/Assets.php:257
+msgid "Upload an image"
+msgstr "इमेज अपलोड करें"
+
+#: includes/Admin/Assets.php:208 includes/Admin/Assets.php:222
+msgid "Upload your logo"
+msgstr "अपना लोगो अपलोड करें"
+
+#: includes/Admin/Onboarding/Onboarding.php:186
+#, fuzzy
+msgid ""
+"Use AI to build your website in minutes — just answer a few questions and "
+"we'll generate a site tailored to your needs."
+msgstr ""
+"AI का उपयोग करके मिनटों में अपनी वेबसाइट बनाएं — बस कुछ सवालों के जवाब दें "
+"और हम आपकी ज़रूरतों के अनुसार एक साइट तैयार कर देंगे।"
+
+#: includes/Admin/Hooks.php:386
+msgid ""
+"Use the special discount code <b>ONLYHOSTINGER30</b> to get 30% off on "
+"Omnisend for 6 months when you upgrade."
+msgstr ""
+"स्पेशल डिस्काउंट कोड <b>ONLYHOSTINGER30</b> का इस्तेमाल करें और Omnisend के "
+"अपग्रेड पर 6 महीने के लिए 30% की छूट पाएं।"
+
+#: includes/Admin/Assets.php:521
+#, fuzzy
+msgid "Using a temporary domain"
+msgstr "एक अस्थायी डोमेन का उपयोग"
+
+#: includes/Admin/Assets.php:407
+msgid "Verify phone"
+msgstr "फोन सत्यापित करें"
+
+#: includes/Admin/Assets.php:547
+#, fuzzy
+msgid "Verify your email address"
+msgstr "अपना ईमेल पता सत्यापित करें"
+
+#: includes/Admin/Assets.php:549
+#, fuzzy
+msgid "Verify your phone number"
+msgstr "अपने फ़ोन नंबर की पुष्टि करें"
+
+#: includes/Admin/Assets.php:358
+#, fuzzy
+msgid "Version"
+msgstr "संस्करण"
+
+#: includes/Admin/Hooks.php:584
+msgid "View checklist"
+msgstr "चेकलिस्ट देखें"
+
+#: includes/Admin/Assets.php:245
+msgid "View completed"
+msgstr "पूरा किया हुआ देखें"
+
+#: includes/Admin/Assets.php:318
+msgid "View less"
+msgstr "कम जानकारी देखें"
+
+#: includes/Admin/Onboarding/Onboarding.php:498
+msgid "View list"
+msgstr "सूची देखें"
+
+#: includes/Admin/Assets.php:317
+msgid "View more"
+msgstr "अधिक जानकारी देखें"
+
+#: includes/Admin/Assets.php:243
+msgid "View plugins"
+msgstr "प्लगइन्स देखें"
+
+#: includes/Admin/Assets.php:444
+#, fuzzy
+msgid "Visit site"
+msgstr "साइट पर जाएँ"
+
+#: includes/Admin/Assets.php:198
+msgid "Wait for domain propagation"
+msgstr "डोमेन प्रोपेगेशन के लिए प्रतीक्षा करें"
+
+#: includes/Errors.php:20
+msgid ""
+"We apologize for the inconvenience. The AI content generation process "
+"encountered a server error. Please try again later, and if the issue "
+"persists, kindly contact our support team for assistance."
+msgstr ""
+"असुविधा के लिए खेद है। AI कॉन्टेंट जनरेशन की प्रक्रिया में एक सर्वर त्रुटि "
+"पेश आई है। कृपया थोड़ी देर बाद दोबारा प्रयास करें। यदि समस्या बनी रहती है, तो "
+"कृपया हमारी सहायता टीम से संपर्क करें।"
+
+#: includes/Admin/Assets.php:552
+#, fuzzy
+msgid ""
+"We couldn’t determine the current status of your domain. Refresh the page, "
+"or contact support if this keeps happening."
+msgstr ""
+"हम आपके डोमेन की वर्तमान स्थिति निर्धारित नहीं कर सके। पेज रिफ्रेश करें, या "
+"यदि यह समस्या बनी रहती है तो सहायता टीम से संपर्क करें।"
+
+#: includes/Admin/Assets.php:538
+#, fuzzy
+msgid ""
+"We couldn’t register your domain. Please try again, and contact support if "
+"the problem continues."
+msgstr ""
+"हम आपका डोमेन पंजीकृत नहीं कर सके। कृपया फिर से प्रयास करें, और यदि समस्या "
+"जारी रहती है तो सहायता से संपर्क करें।"
+
+#: includes/Admin/Assets.php:364 includes/Admin/Onboarding/Onboarding.php:543
+msgid "We'll use this information to help you set up your store faster."
+msgstr ""
+"आपके स्टोर को तेज़ी से सेट अप करने के लिए हम इस जानकारी का उपयोग करेंगे।"
+
+#: includes/Admin/Onboarding/Onboarding.php:250
+msgid "Website setup"
+msgstr "वेबसाइट सेटअप"
+
+#: includes/Admin/Assets.php:210
+msgid "Website URL"
+msgstr "वेबसाइट URL"
+
+#: includes/Admin/Assets.php:454
+#, fuzzy
+msgid "Welcome back"
+msgstr "फिर से स्वागत है"
+
+#: includes/Admin/Assets.php:366
+msgid "Welcome to WordPress!"
+msgstr "WordPress पर आपका स्वागत है!"
+
+#: includes/Admin/Assets.php:536
+#, fuzzy
+msgid ""
+"We’re checking the details of your domain registration. This is usually "
+"quick, and we’ll let you know once it’s done."
+msgstr ""
+"हम आपके डोमेन पंजीकरण का विवरण जांच रहे हैं। यह आमतौर पर जल्दी हो जाता है, "
+"और पूरा होने पर हम आपको सूचित कर देंगे।"
+
+#: includes/Admin/Assets.php:544
+#, fuzzy
+msgid "We’re loading your domain details. This will only take a moment."
+msgstr "हम आपका डोमेन विवरण लोड कर रहे हैं। इसमें केवल एक क्षण लगेगा।"
+
+#: includes/Admin/Assets.php:540
+#, fuzzy
+msgid ""
+"We’re registering your domain now. This usually takes a few minutes, so no "
+"action is needed right now."
+msgstr ""
+"हम अभी आपका डोमेन पंजीकृत कर रहे हैं। इसमें आमतौर पर कुछ मिनट लगते हैं, "
+"इसलिए अभी कोई कार्रवाई करने की आवश्यकता नहीं है।"
+
+#: includes/Admin/Assets.php:185
+msgid "What type of products or services will you sell?"
+msgstr "आप किन प्रकार के उत्पाद या सेवाएं बेचते हैं?"
+
+#: includes/Admin/Assets.php:184
+msgid "Where is your store located?"
+msgstr "आपका स्टोर कहां स्थित है?"
+
+#: includes/Admin/Assets.php:354
+msgid "WordPress tutorials"
+msgstr "WordPress ट्यूटोरियल्स"
+
+#: includes/Admin/Assets.php:486
+#, fuzzy
+msgid "WordPress version"
+msgstr "वर्डप्रेस संस्करण"
+
+#: includes/Admin/Assets.php:360
+#, fuzzy
+msgid "WP tutorials"
+msgstr "WP ट्यूटोरियल"
+
+#: includes/Admin/Assets.php:334
+msgid "Yes, skip step"
+msgstr "हां, यह स्टेप स्किप करें"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:85
+#, php-format
+msgid "You are running <b>%s</b> PHP version."
+msgstr "आप <b>%s</b> PHP संस्करण चला रहे हैं।"
+
+#: includes/Admin/Assets.php:322
+msgid ""
+"You can also set up a shipping method without installing additional plugins."
+msgstr ""
+"आप कोई भी अतिरिक्त प्लगइन्स इंस्टॉल किए बिना भी शिपिंग विधि सेट अप कर सकते "
+"हैं।"
+
+#: includes/Admin/Assets.php:201
+#| msgid ""
+#| "You can connect domain to Hostinger by changing the nameservers. "
+#| "Different domain providers are have unique procedures for changing "
+#| "nameservers. Here are Hostinger's nameservers:"
+msgid ""
+"You can connect a domain to Hostinger by changing the nameservers. Different "
+"domain providers are have unique procedures for changing nameservers. Here "
+"are Hostinger's nameservers:"
+msgstr ""
+"आप नेमसर्वर बदलकर डोमेन को Hostinger से कनेक्ट कर सकते हैं। विभिन्न डोमेन "
+"प्रदाताओं की नेमसर्वर बदलने की अपनी एक अलग प्रक्रिया होती है। ये रहे "
+"Hostinger के नेमसर्वर्स:"
+
+#: includes/Admin/Assets.php:254
+msgid ""
+"You can see the whole post in the editor. Find the description part and "
+"change it to your preferences."
+msgstr ""
+"आप पूरा पोस्ट एडिटर में देख सकते हैं। विवरण का भाग ढूंढें और उसे अपनी पसंद "
+"के अनुसार बदलें।"
+
+#: includes/Admin/Assets.php:526
+#, fuzzy
+msgid ""
+"You haven’t added a domain to your website. Buy or connect one to give your "
+"site its own web address."
+msgstr ""
+"आपने अपनी वेबसाइट में कोई डोमेन नहीं जोड़ा है। अपनी साइट को अपना वेब पता "
+"देने के लिए एक डोमेन खरीदें या जोड़ें।"
+
+#: includes/Admin/Assets.php:212
+msgid ""
+"You need to purchase a domain for your website before the preview domain "
+"becomes inaccessible. Find a desired website name using a <a style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\" target=\"_blank\" "
+"href=\"https://hpanel.hostinger.com/domains/domain-checker\" >domain name "
+"searcher.</a >"
+msgstr ""
+"इससे पहले कि आपका प्रीव्यू डोमेन एक्सेस न किया जा सके, आपको अपनी वेबसाइट के "
+"लिए डोमेन खरीदना होगा। <a style=\"text-decoration:none; font-weight:bold; "
+"color:#673de6\" target=\"_blank\" href=\"https://hpanel.hostinger."
+"com/domains/domain-checker\" >डोमेन नाम सर्चर</a > का इस्तेमाल कर अपना "
+"पसंदीदा वेबसाइट नाम खोजें।"
+
+#: includes/Admin/Assets.php:165
+#| msgid "You’ll love these great deals that were handpicked just for you."
+msgid "You'll love these great deals that were handpicked just for you."
+msgstr "खास आपके लिए चुने गए बेहतरीन ऑफर्स, जो आपको बहुत पसंद आएंगे।"
+
+#: includes/Admin/Assets.php:244
+#| msgid "You’re done setting up your online store!"
+msgid "You're done setting up your online store!"
+msgstr "आपके ऑनलाइन स्टोर का सेटअप पूरा हुआ!"
+
+#: includes/Admin/Assets.php:183
+msgid "Your business email"
+msgstr "आपका बिज़नेस ईमेल"
+
+#: includes/Admin/Assets.php:572
+#, fuzzy
+msgid ""
+"Your database has reached its size limit. Clean up unused data or upgrade "
+"your plan so your website can keep running smoothly."
+msgstr ""
+"आपके डेटाबेस ने अपनी आकार सीमा पार कर ली है।  अनुपयोगी डेटा को हटाएँ या अपनी "
+"योजना को अपग्रेड करें ताकि आपकी वेबसाइट सुचारू रूप से चलती रहे।"
+
+#: includes/Admin/Assets.php:570
+#, fuzzy
+msgid ""
+"Your database is close to its size limit. Clean up unused data or upgrade "
+"your plan to avoid issues."
+msgstr ""
+"आपका डेटाबेस अपने आकार की सीमा के करीब है। समस्याओं से बचने के लिए अनावश्यक "
+"डेटा साफ़ करें या अपनी योजना अपग्रेड करें।"
+
+#: includes/Admin/Assets.php:500
+#, fuzzy
+msgid "Your domain"
+msgstr "आपका डोमेन"
+
+#: includes/Admin/Assets.php:548
+#, fuzzy
+msgid ""
+"Your domain can’t go live until you confirm your email address. Check your "
+"inbox and click the verification link we sent you."
+msgstr ""
+"जब तक आप अपना ईमेल पता पुष्टि नहीं करते, आपका डोमेन लाइव नहीं हो सकता। अपना "
+"इनबॉक्स देखें और हमारे द्वारा भेजा गया सत्यापन लिंक क्लिक करें।"
+
+#: includes/Admin/Assets.php:550
+#, fuzzy
+msgid ""
+"Your domain can’t go live until you confirm your phone number. Follow the "
+"verification steps to finish setting it up."
+msgstr ""
+"आपका डोमेन तब तक लाइव नहीं हो सकता जब तक आप अपना फोन नंबर पुष्टि नहीं कर "
+"लेते। सेटअप पूरा करने के लिए सत्यापन चरणों का पालन करें।"
+
+#: includes/Admin/Assets.php:546
+#, fuzzy
+msgid ""
+"Your domain expired and your website can no longer be reached at this "
+"address. Renew it to bring your site back online."
+msgstr ""
+"आपका डोमेन समाप्त हो गया है और अब इस पते पर आपकी वेबसाइट तक नहीं पहुँचा जा "
+"सकता। अपनी साइट को फिर से ऑनलाइन लाने के लिए इसे नवीनीकृत करें।"
+
+#: includes/Admin/Assets.php:528
+#, fuzzy
+msgid ""
+"Your domain expired but can still be renewed at the normal price for a short "
+"time. Renew it now to keep your address and avoid losing it."
+msgstr ""
+"आपका डोमेन समाप्त हो चुका है, लेकिन इसे थोड़े समय के लिए सामान्य मूल्य पर "
+"अभी भी नवीनीकृत किया जा सकता है। अपना पता बनाए रखने और इसे खोने से बचने के "
+"लिए इसे अभी नवीनीकृत करें।"
+
+#: includes/Admin/Assets.php:531
+#, fuzzy
+msgid "Your domain expires soon"
+msgstr "आपका डोमेन जल्द ही समाप्त हो जाएगा"
+
+#: includes/Admin/Assets.php:516
+#, fuzzy
+msgid ""
+"Your domain has been temporarily disabled, so your website can’t be reached. "
+"This usually happens when required details need to be confirmed. Contact "
+"support to get it reactivated."
+msgstr ""
+"आपका डोमेन अस्थायी रूप से अक्षम कर दिया गया है, इसलिए आपकी वेबसाइट तक नहीं "
+"पहुँचा जा सकता। यह आमतौर पर तब होता है जब आवश्यक विवरणों की पुष्टि करनी होती "
+"है। इसे पुनः सक्रिय कराने के लिए सहायता से संपर्क करें।"
+
+#: includes/Admin/Assets.php:527 includes/Admin/Assets.php:545
+#, fuzzy
+msgid "Your domain has expired"
+msgstr "आपका डोमेन समाप्त हो गया है"
+
+#: includes/Admin/Assets.php:532
+#, fuzzy
+msgid ""
+"Your domain is about to expire. Renew it now to keep your website online and "
+"avoid any interruption."
+msgstr ""
+"आपका डोमेन समाप्त होने वाला है। अपनी वेबसाइट को ऑनलाइन रखने और किसी भी "
+"रुकावट से बचने के लिए इसे अभी नवीनीकृत करें।"
+
+#: includes/Admin/Assets.php:513
+#, fuzzy
+msgid "Your domain is active"
+msgstr "आपका डोमेन सक्रिय है"
+
+#: includes/Admin/Assets.php:518
+#, fuzzy
+msgid ""
+"Your domain is registered with another provider and isn’t pointing to your "
+"website yet. Update its nameservers or DNS records to connect it."
+msgstr ""
+"आपका डोमेन किसी अन्य प्रदाता के साथ पंजीकृत है और अभी तक आपकी वेबसाइट की ओर "
+"इंगित नहीं हो रहा है। इसे कनेक्ट करने के लिए इसके नेमसर्वर या DNS रिकॉर्ड्स "
+"को अपडेट करें।"
+
+#: includes/Admin/Assets.php:534
+#, fuzzy
+msgid ""
+"Your domain is registered with another provider. Transfer it to Hostinger to "
+"manage your domain and website in one place."
+msgstr ""
+"आपका डोमेन किसी अन्य प्रदाता के साथ पंजीकृत है। इसे Hostinger में "
+"स्थानांतरित करें ताकि आप अपने डोमेन और वेबसाइट को एक ही स्थान पर प्रबंधित कर "
+"सकें।"
+
+#: includes/Admin/Assets.php:514
+#, fuzzy
+msgid ""
+"Your domain is set up and pointing to your website. Visitors can reach your "
+"site at this address."
+msgstr ""
+"आपका डोमेन सेट अप हो गया है और यह आपकी वेबसाइट की ओर इंगित कर रहा है। आगंतुक "
+"इस पते पर आपकी साइट तक पहुँच सकते हैं।"
+
+#: includes/Admin/Assets.php:515
+#, fuzzy
+msgid "Your domain is suspended"
+msgstr "आपका डोमेन निलंबित कर दिया गया है।"
+
+#: includes/Admin/Assets.php:520
+#, fuzzy
+msgid ""
+"Your domain isn’t pointing to this website yet. Finish connecting it so "
+"visitors can reach your site at this address."
+msgstr ""
+"आपका डोमेन अभी इस वेबसाइट की ओर इंगित नहीं हो रहा है। इसे कनेक्ट करना पूरा "
+"करें ताकि आगंतुक इस पते पर आपकी साइट तक पहुँच सकें।"
+
+#: includes/Admin/Assets.php:529
+#, fuzzy
+msgid "Your domain needs to be restored"
+msgstr "आपके डोमेन को पुनर्स्थापित करने की आवश्यकता है।"
+
+#: includes/Admin/Assets.php:542
+#, fuzzy
+msgid ""
+"Your domain registration needs a few more details from you to be completed. "
+"Finish the remaining steps to activate it."
+msgstr ""
+"आपकी डोमेन पंजीकरण को पूरा करने के लिए हमें आपसे कुछ और विवरण चाहिए। इसे "
+"सक्रिय करने के लिए शेष चरण पूरे करें।"
+
+#: includes/Admin/Assets.php:560
+#, fuzzy
+msgid ""
+"Your hosting plan expired and your website may go offline. Renew it now to "
+"bring your site back online and keep it running."
+msgstr ""
+"आपकी होस्टिंग योजना समाप्त हो गई है और आपकी वेबसाइट ऑफ़लाइन हो सकती है। अपनी "
+"साइट को वापस ऑनलाइन लाने और इसे चालू रखने के लिए इसे अभी नवीनीकृत करें।"
+
+#: includes/Admin/Assets.php:555
+#, fuzzy
+msgid "Your hosting plan expires in a few days"
+msgstr "आपकी होस्टिंग योजना कुछ दिनों में समाप्त हो रही है।"
+
+#: includes/Admin/Assets.php:556
+#, fuzzy
+msgid ""
+"Your hosting plan expires in just a few days. Renew it now so your website "
+"stays online without interruption."
+msgstr ""
+"आपकी होस्टिंग योजना कुछ ही दिनों में समाप्त हो रही है। इसे अभी नवीनीकृत करें "
+"ताकि आपकी वेबसाइट बिना किसी रुकावट के ऑनलाइन बनी रहे।"
+
+#: includes/Admin/Assets.php:553
+#, fuzzy
+msgid "Your hosting plan expires soon"
+msgstr "आपकी होस्टिंग योजना जल्द ही समाप्त हो रही है"
+
+#: includes/Admin/Assets.php:557
+#, fuzzy
+msgid "Your hosting plan expires very soon"
+msgstr "आपकी होस्टिंग योजना बहुत जल्द समाप्त हो रही है"
+
+#: includes/Admin/Assets.php:559
+#, fuzzy
+msgid "Your hosting plan has expired"
+msgstr "आपकी होस्टिंग योजना समाप्त हो गई है"
+
+#: includes/Admin/Assets.php:558
+#, fuzzy
+msgid ""
+"Your hosting plan is about to expire and your website could go offline at "
+"any moment. Renew it now to keep your site running."
+msgstr ""
+"आपकी होस्टिंग योजना समाप्त होने वाली है और आपकी वेबसाइट किसी भी समय ऑफ़लाइन "
+"हो सकती है। अपनी साइट को चालू रखने के लिए इसे अभी नवीनीकृत करें।"
+
+#: includes/Admin/Assets.php:573
+#, fuzzy
+msgid "Your hosting plan is active"
+msgstr "आपकी होस्टिंग योजना सक्रिय है।"
+
+#: includes/Admin/Assets.php:554
+#, fuzzy
+msgid ""
+"Your hosting plan is approaching its renewal date. Renew it now to keep your "
+"website online and avoid any interruption."
+msgstr ""
+"आपकी होस्टिंग योजना अपनी नवीनीकरण तिथि के करीब पहुँच रही है। अपनी वेबसाइट को "
+"ऑनलाइन रखने और किसी भी रुकावट से बचने के लिए इसे अभी नवीनीकृत करें।"
+
+#: includes/Admin/Assets.php:574
+#, fuzzy
+msgid "Your hosting plan is running normally. No action is needed right now."
+msgstr ""
+"आपकी होस्टिंग योजना सामान्य रूप से चल रही है। अभी कोई कार्रवाई करने की "
+"आवश्यकता नहीं है।"
+
+#: includes/Admin/Assets.php:188 includes/Admin/Assets.php:229
+msgid "Your progress"
+msgstr "आपकी प्रगति"
+
+#: includes/Admin/Assets.php:182
+msgid "Your store name"
+msgstr "आपके स्टोर का नाम"
+
+#: includes/Admin/Assets.php:494
+#, fuzzy
+msgid "Your website"
+msgstr "आपकी वेबसाइट"
+
+#: includes/Admin/Assets.php:568
+#, fuzzy
+msgid ""
+"Your website has reached its file limit. Remove unused files or upgrade your "
+"plan so new files can be added."
+msgstr ""
+"आपकी वेबसाइट ने अपनी फ़ाइल सीमा पार कर ली है। नई फ़ाइलें जोड़ने के लिए "
+"अनावश्यक फ़ाइलें हटाएँ या अपना प्लान अपग्रेड करें।"
+
+#: includes/Admin/Assets.php:564
+#, fuzzy
+msgid ""
+"Your website has used all available storage. Free up space or upgrade your "
+"plan so new files can be saved."
+msgstr ""
+"आपकी वेबसाइट ने सभी उपलब्ध भंडारण का उपयोग कर लिया है। नई फ़ाइलें सहेजने के "
+"लिए स्थान खाली करें या अपनी योजना अपग्रेड करें।"
+
+#: includes/Admin/Assets.php:211
+msgid ""
+"Your website is already published and can be accessed using Hostinger free "
+"temporary subdomain right now. Here is the current URL of your website:"
+msgstr ""
+"आपकी वेबसाइट पब्लिश की जा चुकी है और अभी Hostinger के मुफ्त अस्थायी सबडोमेन "
+"के इस्तेमाल से एक्सेस की जा सकती है।  ये रहा आपकी वेबसाइट का मौजूदा URL:"
+
+#: includes/Admin/Assets.php:566
+#, fuzzy
+msgid ""
+"Your website is close to its file limit. Remove unused files or upgrade your "
+"plan to stay within the limit."
+msgstr ""
+"आपकी वेबसाइट अपनी फ़ाइल सीमा के करीब है। सीमा के भीतर रहने के लिए अनावश्यक "
+"फ़ाइलें हटाएँ या अपना प्लान अपग्रेड करें।"
+
+#: includes/Admin/Assets.php:562
+#, fuzzy
+msgid ""
+"Your website is close to its storage limit. Free up space or upgrade your "
+"plan to keep everything running smoothly."
+msgstr ""
+"आपकी वेबसाइट अपनी भंडारण सीमा के करीब है। सब कुछ सुचारू रूप से चलाने के लिए "
+"जगह खाली करें या अपनी योजना अपग्रेड करें।"
+
+#: includes/Admin/Assets.php:522
+#, fuzzy
+msgid ""
+"Your website is live on a temporary address for now. Connect your own domain "
+"to give your site a permanent web address."
+msgstr ""
+"आपकी वेबसाइट फिलहाल एक अस्थायी पते पर लाइव है। अपनी साइट को स्थायी वेब पता "
+"देने के लिए अपना डोमेन कनेक्ट करें।"
+
+#: includes/Admin/Assets.php:209
+msgid "👋 Welcome to WordPress"
+msgstr "👋 WordPress पर आपका स्वागत है"

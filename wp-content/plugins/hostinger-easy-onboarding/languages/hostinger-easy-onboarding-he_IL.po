@@ -1,0 +1,2843 @@
+# Copyright (C) 2024 Hostinger
+# This file is distributed under the GPL v3.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hostinger Easy Onboarding 2.0.25\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hostinger-easy-"
+"onboarding\n"
+"Last-Translator: \n"
+"Language-Team: Hebrew\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-08-19T08:23:05+00:00\n"
+"PO-Revision-Date: 2026-12-09 10:54+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: hostinger-easy-onboarding\n"
+"Language: he_IL\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.8.4; wp-7.0; php-8.2.30"
+
+#: includes/Admin/Assets.php:202
+msgid ""
+" Learn how to connect your domain to Hostinger by watching this tutorial on "
+"YouTube for a step-by-step guide:"
+msgstr ""
+"צפו במדריך זה ב-YouTube כדי ללמוד כיצד לחבר את הדומיין שלכם ל-Hostinger צעד-"
+"אחר-צעד:"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:66
+msgid " Please refresh the page and try again."
+msgstr " נא לרענן את הדף ונסה שוב."
+
+#. translators: %s plugin slug
+#: includes/Rest/StepRoutes.php:200
+#, php-format
+msgid "%s is already active"
+msgstr "%s כבר פעיל"
+
+#. translators: %s field name that is missing
+#: includes/Rest/StepRoutes.php:85 includes/Rest/StepRoutes.php:90
+#: includes/Rest/StepRoutes.php:172 includes/Rest/StepRoutes.php:241
+#: includes/Rest/WooRoutes.php:39 includes/WooCommerce/SetupHandler.php:34
+#: includes/WooCommerce/SetupHandler.php:44
+#, php-format
+msgid "%s missing or empty"
+msgstr "%s חסר או ריק"
+
+#: includes/Admin/Assets.php:288
+msgid "(Credit/Debit card)"
+msgstr "(כרטיס אשראי/דביט)"
+
+#: includes/Admin/Assets.php:234
+msgid ""
+"<strong>Almost there!</strong> Just a few more steps to get your site ready "
+"for online success."
+msgstr ""
+"<strong>כמעט סיימנו!</strong> נשארו רק כמה צעדים עד שהאתר שלכם מוכן להצלחה "
+"אונליין."
+
+#: includes/Admin/Assets.php:326
+msgid ""
+"<strong>Use built-in payment methods</strong> - no extra plugins needed."
+msgstr "<strong>השתמשו באמצעי תשלום מובנים</strong> - אין צורך בתוספים נוספים."
+
+#: includes/Admin/Assets.php:325
+msgid ""
+"<strong>Use built-in shipping methods</strong> - no extra plugins needed."
+msgstr "<strong>השתמשו בשיטות משלוח מובנות</strong> - אין צורך בתוספים נוספים."
+
+#: includes/Admin/Assets.php:310
+msgid "A minimum order amount"
+msgstr "סכום הזמנה מינימלי"
+
+#: includes/Admin/Assets.php:313
+msgid "A minimum order amount AND coupon"
+msgstr "סכום הזמנה מינימלי וקופון"
+
+#: includes/Admin/Assets.php:312
+msgid "A minimum order amount OR coupon"
+msgstr "סכום הזמנה מינימלי או קופון"
+
+#: includes/Admin/Assets.php:311
+msgid "A valid free shipping coupon"
+msgstr "קופון תקף של משלוח חינם"
+
+#: includes/Admin/Onboarding/PluginManager.php:30
+msgid "Accept payments via credit card. Manage transactions within WordPress."
+msgstr "קבלו תשלומים באמצעות כרטיס אשראי. נהלו עסקאות מתוך WordPress."
+
+#: includes/Admin/Assets.php:263
+msgid "Access site identity and edit title"
+msgstr "גש לזהות אתר וערוך כותרת"
+
+#: includes/Errors.php:14
+msgid "Action Failed. Try again or contact support. Apologies."
+msgstr "הפעולה נכשלה. נסו שנית או צרו קשר עם התמיכה. עימכם הסליחה."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:44
+msgid "Actions"
+msgstr "פעולות"
+
+#: includes/Admin/Assets.php:278
+msgid "Activate"
+msgstr "הפעל"
+
+#: includes/Admin/Assets.php:440
+#, fuzzy
+msgid "Activate Hostinger Agent"
+msgstr "הפעל את Hostinger Agent"
+
+#: includes/Admin/Assets.php:433
+#, fuzzy
+msgid "Activate me, so I can help you:"
+msgstr "הפעל אותי, כדי שאוכל לעזור לך:"
+
+#: includes/Admin/Assets.php:163
+msgid "Activate plugin"
+msgstr "הפעל תוסף"
+
+#: includes/Admin/Assets.php:376
+msgid "Active"
+msgstr "פעיל"
+
+#: includes/Admin/Assets.php:488
+#, fuzzy
+msgid "Active theme"
+msgstr "ערכת עיצוב פעילה"
+
+#: includes/Admin/Assets.php:267
+msgid "Add"
+msgstr "הוספה"
+
+#: includes/Admin/Onboarding/Onboarding.php:417
+msgid "Add a domain"
+msgstr "הוספת דומיין"
+
+#: includes/Admin/Assets.php:218 includes/Admin/Assets.php:265
+msgid "Add a new page"
+msgstr "הוספת דף חדש"
+
+#: includes/Admin/Assets.php:460
+#, fuzzy
+msgid "Add a new page to my WordPress website"
+msgstr "הוספת דף חדש לאתר הוורדפרס שלי"
+
+#: includes/Admin/Assets.php:468
+#, fuzzy
+msgid "Add a new post to my WordPress website"
+msgstr "להוסיף פוסט חדש לאתר הוורדפרס שלי"
+
+#: includes/Admin/Assets.php:477
+#, fuzzy
+msgid "Add a product"
+msgstr "הוסף מוצר"
+
+#: includes/Admin/Assets.php:479
+#, fuzzy
+msgid "Add a product category"
+msgstr "הוסף קטגוריית מוצרים"
+
+#: includes/Admin/Assets.php:280
+msgid "Add a title"
+msgstr "הוספת כותרת"
+
+#: includes/Admin/Assets.php:438
+msgid "Add and manage WooCommerce products"
+msgstr "הוספה וניהול של מוצרי WooCommerce"
+
+#: includes/Admin/Assets.php:467
+#, fuzzy
+msgid "Add blog post"
+msgstr "הוסף פוסט בבלוג"
+
+#: includes/Admin/Assets.php:328
+msgid "Add content"
+msgstr "הוספת תוכן"
+
+#: includes/Admin/Onboarding/Onboarding.php:419
+msgid "Add domain"
+msgstr "הוספת דומיין"
+
+#: includes/Admin/Assets.php:266
+msgid "Add plugin"
+msgstr "הוספת תוסף"
+
+#: includes/Admin/Assets.php:413
+msgid "Add plugins to your site"
+msgstr "הוסיפו תוספים לאתר שלכם"
+
+#: includes/Admin/Onboarding/Onboarding.php:569
+msgid "Add product"
+msgstr "הוספת מוצר"
+
+#: includes/Admin/Assets.php:319
+msgid "Add shipping method"
+msgstr "הוספת שיטת משלוח"
+
+#: includes/Admin/Onboarding/Onboarding.php:541
+msgid "Add store details"
+msgstr "הוספת פרטי חנות"
+
+#: includes/Admin/Assets.php:327
+msgid ""
+"Add the title of the page, for example, About. Click the Add Title text to "
+"open the text box where you will add your title. The title of your page "
+"should be descriptive of the information the page will have."
+msgstr ""
+"הוסיפו את כותרת העמוד. למשל, 'אודות'. הקליקו על טקסט ה'הוספת כותרת' כדי "
+"לפתוח את תיבת הטקסט שבה תוסיפו את הכותרת שלכם. כדאי שכותרת העמוד שלכם תתאר "
+"את המידע שיהיה בעמוד."
+
+#: includes/Admin/Assets.php:459
+#, fuzzy
+msgid "Add WordPress page"
+msgstr "הוסף דף בוורדפרס"
+
+#: includes/Admin/Assets.php:191
+msgid "Add your first product"
+msgstr "הוסיפו את המוצר הראשון שלכם"
+
+#: includes/Admin/Assets.php:192 includes/Admin/Onboarding/Onboarding.php:565
+msgid "Add your first product or service"
+msgstr "הוסיפו את המוצר או השירות הראשונים שלכם"
+
+#: includes/Admin/Assets.php:268
+msgid "Added"
+msgstr "נוסף"
+
+#: includes/Admin/Assets.php:207
+msgid ""
+"Adding a logo is a great way to personalize a website or add branding "
+"information. You can use your existing logo or create a new one using the <a "
+"href=\"https://logo.hostinger.com/?ref=wordpress-onboarding\" style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\">AI Logo Maker.</a>"
+msgstr ""
+"הוספת לוגו היא דרך נהדרת להתאים אישית אתר או להוסיף מידע למותג שלכם. ניתן "
+"להשתמש בלוגו הקיים שלכם, או ליצור לוגו חדש עם <a href=\"https://logo."
+"hostinger.com/?ref=wordpress-onboarding\" style=\"text-decoration:none; font-"
+"weight:bold; color:#673de6\">יוצר הלוגואים AI.</a>"
+
+#: includes/Admin/Onboarding/PluginManager.php:70
+msgid "Adds Correios shipping methods to your WooCommerce store."
+msgstr "מוסיף שיטות משלוח של Correios לחנות ה-WooCommerce שלכם."
+
+#: includes/Admin/Onboarding/PluginManager.php:48
+msgid ""
+"Adiciona PagSeguro como meio de pagamento (com desconto nas taxas oficiais)."
+msgstr "הוסיפו את PagSeguro כאמצעי תשלום (עם הנחה על העמלות הרשמיות)."
+
+#: includes/Admin/Assets.php:457
+#, fuzzy
+msgid "Afternoon. Good time to check in on your site."
+msgstr "אחר הצהריים. זמן טוב לבקר באתר שלך."
+
+#: includes/Admin/Assets.php:300
+msgid "Allow customers to pick up orders themselves."
+msgstr "אפשרו ללקוחות לאסוף את ההזמנות בעצמם."
+
+#: includes/Admin/Onboarding/PluginManager.php:39
+msgid ""
+"Amazon Pay is embedded directly into your existing web site, and all the "
+"buyer interactions with Amazon Pay and Login with Amazon take place in "
+"embedded widgets so that the buyer never leaves your site. "
+msgstr ""
+"Amazon Pay מוטמע ישירות לתוך האתר הקיים שלכם, וכל אינטראקציות הקונה עם "
+"Amazon Pay ו-Login with Amazon מתרחשות בוודיג'טים מוטמעים כך שהקונה לעולם לא "
+"עוזב את האתר שלכם."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:106
+msgid "An error occurred while deleting the page."
+msgstr "אירעה שגיאה בעת מחיקת הדף."
+
+#: includes/Errors.php:17
+msgid "An unexpected error occurred. Please try again or contact support."
+msgstr "ארעה שגיאה בלתי-צפויה. נא נסו שנית או צרו קשר עם התמיכה."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:76
+msgid "An unexpected error occurred. Please try again."
+msgstr "אירעה שגיאה בלתי צפויה. אנא נסו שוב."
+
+#: includes/Admin/Assets.php:504
+#, fuzzy
+msgid "Another Hostinger account"
+msgstr "חשבון Hostinger נוסף"
+
+#: includes/Admin/Onboarding/PluginManager.php:83
+msgid ""
+"Anteraja Plugin is a WordPress plugin for WooCommerce for integrate Anteraja"
+msgstr "Anteraja Plugin הוא תוסף WordPress עבור WooCommerce לשילוב Anteraja"
+
+#: includes/Admin/Assets.php:410
+msgid "Apply minimum order rule before discount"
+msgstr "יש להחיל כלל מינימום הזמנה לפני הנחה"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:31
+msgid "Are you sure you want to delete this page?"
+msgstr "האם אתם בטוחים שברצונכם למחוק דף זה?"
+
+#: includes/Admin/Assets.php:336
+msgid "Are you sure?"
+msgstr "האם אתם בטוחים?"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:81
+msgid "Attention:"
+msgstr "שימו לב:"
+
+#: includes/Admin/Assets.php:281
+msgid "Back"
+msgstr "חזרה"
+
+#: includes/Admin/Hooks.php:577
+#, fuzzy
+msgid "Back to Hub"
+msgstr "חזרה למרכז"
+
+#: includes/Admin/Assets.php:338
+msgid ""
+"Before publishing, you can preview your created page by clicking on the "
+"Preview button. If you are happy with the result, click the Publish button."
+msgstr ""
+"לפני הפרסום, תוכלו לצפות באתר שיצרתם ע\"י הקלקה על כפתור 'תצוגה מקדימה'. אם "
+"אתם מרוצים מהתוצאה, לחצו על כפתור 'השקה'."
+
+#: includes/Admin/Assets.php:392
+msgid "Being reviewed"
+msgstr "בבדיקה"
+
+#: includes/Admin/Assets.php:399
+msgid "Buy domain"
+msgstr "קנו דומיין"
+
+#: includes/Admin/Assets.php:217 gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:70
+msgid "Cancel"
+msgstr "ביטול"
+
+#: includes/Admin/Assets.php:291
+msgid "Cash on delivery"
+msgstr "תשלום במזומן בעת קבלה"
+
+#: includes/Admin/Assets.php:298
+msgid "Charge a fixed rate for shipping regardless of the order."
+msgstr "גבו תעריף קבוע עבור משלוח, ללא תלות בהיקף ההזמנה."
+
+#: includes/Admin/Assets.php:397
+msgid "Check guide"
+msgstr "בדקו את המדריך"
+
+#: includes/Admin/Assets.php:543
+#, fuzzy
+msgid "Checking your domain"
+msgstr "בדיקת הדומיין שלך"
+
+#: includes/Rest/WelcomeRoutes.php:66
+msgid "Choice parameter missing or empty"
+msgstr "פרמטר בחירה חסרה או ריקה"
+
+#: includes/Rest/WelcomeRoutes.php:94
+msgid "Choice parameter missing or invalid"
+msgstr "פרמטר בחירה חסר או לא תקני"
+
+#: includes/Admin/Assets.php:186 includes/Admin/Onboarding/Onboarding.php:616
+msgid ""
+"Choose the ways you'd like to ship orders to customers. You can always add "
+"others later."
+msgstr ""
+"בחרו בדרכים בהם תרצו לשלוח הזמנות ללקוחות. תוכלו תמיד להוסיף דרכים נוספות "
+"אחר כך."
+
+#: includes/Admin/Onboarding/Onboarding.php:643
+#, fuzzy
+msgid "Claim a free business email"
+msgstr "קבלו כתובת דוא\"ל עסקית בחינם"
+
+#: includes/Admin/Onboarding/Onboarding.php:661
+#, fuzzy
+msgid "Claim now"
+msgstr "הגישו תביעה עכשיו"
+
+#: includes/Admin/Onboarding/Onboarding.php:382
+msgid ""
+"Collect emails from forms on your site and start sending on-brand email "
+"campaigns with Hostinger Reach – all powered by AI."
+msgstr ""
+"אספו מיילים מטפסים באתר והתחילו לשלוח קמפיינים ממותגים עם Hostinger Reach – "
+"הכול מופעל על ידי AI.\n"
+
+#: includes/Admin/Assets.php:161
+msgid ""
+"Collect emails from forms on your site and start sending on-brand email "
+"campaigns, powered by AI. Start free."
+msgstr ""
+"אספו אימיילים מטפסים באתר והתחילו לשלוח קמפיינים ממותגים, מבוססי AI. התחילו "
+"בחינם.\n"
+
+#: includes/Admin/Assets.php:230
+msgid "Complete"
+msgstr "השלמה"
+
+#: includes/Admin/Assets.php:428
+#, fuzzy
+#| msgid "Completed!"
+msgid "Completed"
+msgstr "הושלם!"
+
+#: includes/Admin/Assets.php:235
+msgid "Completed steps"
+msgstr "צעדים שהושלמו"
+
+#: includes/Admin/Assets.php:269
+msgid "Configure"
+msgstr "הגדרה"
+
+#: includes/Admin/Onboarding/PluginManager.php:33
+msgid ""
+"Configure the payment options and accept payments with cards, ticket and "
+"money of Mercado Pago account."
+msgstr ""
+"הגדירו את אפשרויות התשלום וקבלו תשלומים בכרטיסים, כרטיסיות וכסף של חשבון "
+"Mercado Pago."
+
+#: includes/Admin/Assets.php:442
+#, fuzzy
+msgid "Confirm"
+msgstr "אשר"
+
+#: includes/Admin/Assets.php:418
+msgid "conflicts with"
+msgstr "מתנגש עם"
+
+#: includes/Admin/Hooks.php:588
+msgid "Congrats, you have connected WooPayments!"
+msgstr "מזל טוב, חיברתם את WooPayments!"
+
+#: includes/Admin/Assets.php:231
+msgid "Congrats, you're ready to show off your site!"
+msgstr "מזל טוב, אתם מוכנים להציג את האתר שלכם!"
+
+#: includes/Admin/Hooks.php:581
+msgid "Congrats, you’re ready to show off your site!"
+msgstr "מזל טוב, אתם מוכנים להציג את האתר שלכם!"
+
+#: includes/Admin/Assets.php:270
+msgid "Connect"
+msgstr "התחברות"
+
+#: includes/Admin/Onboarding/Onboarding.php:472
+#, fuzzy
+msgid "Connect affiliate account"
+msgstr "חבר חשבון שותפים"
+
+#: includes/Admin/Assets.php:398
+msgid "Connect domain"
+msgstr "חיבור דומיין"
+
+#: includes/Admin/Assets.php:247
+msgid "Connect domain now"
+msgstr "חבר דומיין עכשיו"
+
+#: includes/Admin/Onboarding/Onboarding.php:384
+#, fuzzy
+msgid "Connect to Reach"
+msgstr "התחבר ל-Reach"
+
+#: includes/Admin/Assets.php:277 includes/Admin/Onboarding/WelcomeCards.php:29
+msgid ""
+"Connect your <strong>Amazon Associate</strong> account to fetch API details."
+msgstr ""
+"חברו את חשבון <strong>Amazon Associate</strong> שלכם כדי להשיב פרטי API."
+
+#: includes/Admin/Onboarding/Onboarding.php:468
+#, fuzzy
+msgid "Connect your affiliate account"
+msgstr "חבר את חשבון השותפים שלך"
+
+#: includes/Admin/Assets.php:219
+msgid "Connect your domain"
+msgstr "חברו את הדומיין שלכם"
+
+#: includes/Admin/Assets.php:337 includes/Admin/Onboarding/Onboarding.php:666
+#: includes/Admin/Onboarding/Onboarding.php:716
+msgid "Connect your domain first"
+msgstr "חברו את הדומיין שלכם קודם"
+
+#: includes/Admin/Assets.php:197 includes/Admin/Assets.php:200
+#: includes/Admin/Assets.php:341
+msgid "Connect your domain to Hostinger"
+msgstr "בחרו את הדומיין שלכם ל-Hostinger"
+
+#: includes/Admin/Onboarding/Onboarding.php:422
+msgid "Connected a domain"
+msgstr "דומיין חובר"
+
+#: includes/Admin/Assets.php:329
+msgid ""
+"Content can be anything you wish, for example, text, images, videos, tables, "
+"and lots more. Click on a plus sign and choose any block you want to add to "
+"the page."
+msgstr ""
+"תוכן יכול להיות כל דבר שתרצו, לדוגמה, טקסט, תמונות, סרטונים, טבלאות, ועוד "
+"הרבה יותר מכך. הקליקו על סימן פלוס ובחרו כל בלוק שתרצו להוסיף לעמוד."
+
+#: includes/Admin/Assets.php:174 includes/Admin/Assets.php:411
+msgid "Continue"
+msgstr "המשך"
+
+#: includes/Admin/Hooks.php:576
+#, fuzzy
+msgid "Continue setting up your site in Hostinger Hub"
+msgstr "המשך בהגדרת האתר שלך ב-Hostinger Hub"
+
+#: includes/Admin/Assets.php:333 includes/Admin/Hooks.php:571
+#: includes/Admin/Hooks.php:591
+msgid "Continue setup"
+msgstr "המשך הגדרה"
+
+#: includes/Admin/Assets.php:220
+msgid "Create a logo"
+msgstr "צרו לוגו"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/CreatePageButton.js:23
+msgid "Create a new Page"
+msgstr "צור דף חדש"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/CreatePageButton.js:26
+msgid "Create a new page"
+msgstr "צור דף חדש"
+
+#: includes/Admin/Assets.php:480
+#, fuzzy
+msgid "Create a new WooCommerce product category for my store"
+msgstr "ליצור קטגוריית מוצרים חדשה ב-WooCommerce לחנות שלי"
+
+#: includes/Admin/Assets.php:478
+#, fuzzy
+msgid "Create a new WooCommerce product for my store"
+msgstr "ליצור מוצר WooCommerce חדש לחנות שלי"
+
+#: includes/Admin/Assets.php:285
+msgid "Create a website with AI"
+msgstr "צרו אתר עם AI"
+
+#: includes/Admin/Onboarding/PluginManager.php:67
+msgid ""
+"Create additional shipment methods in WooCommerce and enable pricing based "
+"on cart weight or total."
+msgstr ""
+"צרו שיטות משלוח נוספות ב-WooCommerce ואפשרו תמחור על בסיס משקל עגלה או סך "
+"הכל."
+
+#: includes/Admin/Onboarding/Onboarding.php:190
+#, fuzzy
+msgid "Create again"
+msgstr "צור מחדש"
+
+#: includes/Admin/Assets.php:435
+msgid "Create and edit pages or posts"
+msgstr "צרו וערכו דפים או פוסטים"
+
+#: includes/Admin/Onboarding/PluginManager.php:79
+msgid "Create Chronopost & Mondial relay shipping labels and send them easily."
+msgstr "צרו תוויות משלוח של Chronopost ו-Mondial ושלחו אותם בקלות."
+
+#: includes/Admin/Onboarding/Onboarding.php:196
+#: includes/Admin/Onboarding/Onboarding.php:201
+#, fuzzy
+#| msgid "Create a site with AI"
+msgid "Create new site with AI"
+msgstr "צרו אתר עם AI"
+
+#: includes/Admin/Onboarding/Onboarding.php:185
+msgid "Create site with AI"
+msgstr "צור אתר עם AI"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:59
+msgid "Current page"
+msgstr "הדף הנוכחי"
+
+#: includes/Admin/Assets.php:303
+#| msgid "Current page"
+msgid "Current zone"
+msgstr "האזור הנוכחי"
+
+#: includes/Admin/Assets.php:232
+msgid "Customize the way your site looks and start welcoming visitors."
+msgstr "התאימו אישית את מראה האתר שלכם והתחילו להזמין מבקרים."
+
+#: includes/Admin/Assets.php:445
+#, fuzzy
+msgid "Dashboard"
+msgstr "לוח המחוונים"
+
+#: includes/Admin/Assets.php:383 includes/Admin/Assets.php:569
+msgid "Database limit almost reached"
+msgstr "כמעט הגעתם למגבלת מסד הנתונים"
+
+#: includes/Admin/Assets.php:384 includes/Admin/Assets.php:571
+msgid "Database limit reached"
+msgstr "הגעתם למגבלת מסד הנתונים"
+
+#: includes/Admin/Assets.php:512
+#, fuzzy
+msgid "Databases"
+msgstr "מאגרי מידע"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:123
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:125
+msgid "Delete page"
+msgstr "מחיקת דף"
+
+#: includes/Admin/Assets.php:415
+msgid "Deselect all"
+msgstr "בטל את כל הבחירות"
+
+#: includes/Admin/Assets.php:644
+msgid "Digital products"
+msgstr "מוצרים דיגיטליים"
+
+#: includes/Admin/Assets.php:293
+msgid "Direct bank transfer"
+msgstr "העברת בנק ישירה"
+
+#: includes/Admin/Assets.php:453
+#, fuzzy
+msgid "Discover"
+msgstr "גלה"
+
+#: includes/Admin/Assets.php:379
+msgid "Disk usage limit almost reached"
+msgstr "כמעט הגעתם למגבלת השימוש בדיסק"
+
+#: includes/Admin/Assets.php:380
+msgid "Disk usage limit reached"
+msgstr " הגעתם למגבלת השימוש בדיסק"
+
+#: includes/Admin/Assets.php:271
+msgid "Dismiss"
+msgstr "ביטול"
+
+#: includes/Admin/Assets.php:447
+#, fuzzy
+msgid "Dismiss suggestion"
+msgstr "בטל את ההצעה"
+
+#: includes/Admin/Surveys.php:39
+msgid "Do you have any comments/suggestions to improve our AI tools?"
+msgstr "האם יש לכם הערות/הצעות לשיפור כלי ה-AI שלנו?"
+
+#: includes/Admin/Surveys.php:32
+msgid ""
+"Do you have any comments/suggestions to improve our WooCommerce onboarding?"
+msgstr "האם יש לכם הערות/הצעות לשיפור קליטת ה-WooCommerce שלנו?"
+
+#: includes/Admin/Onboarding/PluginManager.php:59
+msgid ""
+"DOKU plugin offers a seamless, secure payment solution allowing your "
+"customers to choose from various payment methods and complete transactions "
+"directly on your WooCommerce store."
+msgstr ""
+"תוסף DOKU מציע פתרון תשלום חלק ובטוח שמאפשר ללקוחות שלכם לבחור מבין אמצעי "
+"תשלום שונים ולבצע עסקאות ישירות בחנות ה- WooCommerce שלכם."
+
+#: includes/Admin/Assets.php:385 includes/Admin/Assets.php:498
+msgid "Domain"
+msgstr "דומיין"
+
+#: includes/Admin/Assets.php:501
+#, fuzzy
+msgid "Domain address"
+msgstr "כתובת הדומיין"
+
+#: includes/Admin/Assets.php:402
+msgid "Domain needs setup"
+msgstr "הדומיין מצריך הגדרה"
+
+#: includes/Admin/Assets.php:517 includes/Admin/Assets.php:519
+#, fuzzy
+msgid "Domain not connected yet"
+msgstr "הדומיין עדיין לא מחובר"
+
+#: includes/Admin/Assets.php:343
+msgid ""
+"Domain propagation can take up to 24 hours. Your domain will propagate "
+"automatically, and you don't need to take any action during this time."
+msgstr ""
+"הפצת דומיין יכולה לקחת עד 24 שעות. הדומיין שלכם יופץ אוטומטית, ואתם לא "
+"צריכים לנקוט בשום פעולה במהלך הזמן הזה."
+
+#: includes/Admin/Assets.php:533
+#, fuzzy
+msgid "Domain registered with another provider"
+msgstr "הדומיין נרשם אצל ספק אחר"
+
+#: includes/Admin/Assets.php:537
+#, fuzzy
+msgid "Domain registration failed"
+msgstr "רישום הדומיין נכשל"
+
+#: includes/Admin/Assets.php:551
+#, fuzzy
+msgid "Domain status unavailable"
+msgstr "סטטוס הדומיין אינו זמין"
+
+#: includes/Admin/Onboarding/PluginManager.php:60
+msgid ""
+"Duitku Payment Gateway integrates with your WooCommerce store and lets you "
+"accept those payments through our payment gateway."
+msgstr ""
+"שער התשלומים Duitku Payment Gateway משתלב בחנות ה-WooCommerce שלכם ומאפשר "
+"לכם לקבל תשלומים אלה באמצעות שער התשלומים שלנו."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:19
+msgid "Edit"
+msgstr "עריכה"
+
+#: includes/Admin/Assets.php:259
+msgid "Edit an image"
+msgstr "ערוך תמונה"
+
+#: includes/Admin/Assets.php:253
+msgid "Edit description"
+msgstr "ערוך תיאור"
+
+#: includes/Hooks.php:341
+msgid "Edit Home Page"
+msgstr "ערוך דף בית"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:12
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:14
+msgid "Edit Page"
+msgstr "עריכת דף"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/index.js:139
+#: gutenberg/edit-pages-panel/src/index.js:145
+msgid "Edit Pages"
+msgstr "עריכת דפים"
+
+#: includes/Admin/Assets.php:251
+msgid "Edit post"
+msgstr "ערוך פוסט"
+
+#: includes/Admin/Assets.php:214
+msgid "Edit post description"
+msgstr "ערוך תיאור פוסט"
+
+#: includes/Admin/Assets.php:240 includes/Admin/Assets.php:370
+#: includes/Hooks.php:308
+msgid "Edit site"
+msgstr "ערוך אתר"
+
+#: includes/Admin/Assets.php:216
+msgid "Edit site title"
+msgstr "ערוך כותרת אתר"
+
+#: includes/Admin/Assets.php:496
+#, fuzzy
+msgid "Edit website"
+msgstr "ערוך את האתר"
+
+#: includes/Admin/Onboarding/Onboarding.php:356
+#, fuzzy
+msgid "Enhance your website with plugins"
+msgstr "שדרג את האתר שלך באמצעות תוספים"
+
+#: includes/Admin/Assets.php:228
+msgid ""
+"Enter your store details so we can help you set up your online store faster."
+msgstr ""
+"הזינו את פרטי החנות שלכם כדי שנוכל לעזור לכם להגדיר את החנות המקוונת שלכם "
+"מהר יותר."
+
+#: includes/Admin/Onboarding/PluginManager.php:82
+#| msgid ""
+#| "Epeken All Kurir Plugin is a wordpress plugin for woocommerce to enable "
+#| "shipping methods featuring many shipping companies in Indonesia for "
+#| "Indonesia e-commerce."
+msgid ""
+"Epeken All Kurir Plugin is a WordPress plugin for woocommerce to enable "
+"shipping methods featuring many shipping companies in Indonesia for "
+"Indonesia e-commerce."
+msgstr ""
+"Epeken All Kurir Plugin הוא תוסף WordPress עבור woocommerce aמאפשר שיטות "
+"משלוח של חברות משלוח רבות באינדונזיה עבור מסחר אלקטרוני באינדונזיה."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:46
+msgid "Error:"
+msgstr "שגיאה:"
+
+#: includes/Admin/Assets.php:458
+#, fuzzy
+msgid "Evening. Good time to check in on your site."
+msgstr "ערב טוב. זה זמן טוב לבקר באתר שלך."
+
+#: includes/Admin/Onboarding/Onboarding.php:426
+#| msgid ""
+#| "Every website needs a domain that makes it easy to access and remember. "
+#| "Get ours in just a few clicks."
+msgid ""
+"Every website needs a domain that makes it easy to access and remember. Get "
+"yours in just a few clicks."
+msgstr ""
+"כל אתר צריך דומיין שיהפוך אותו לקל לגישה ובלתי שכיח. השיגו דומיין מאיתנו תוך "
+"קליקים בודדים."
+
+#: includes/Admin/Assets.php:178
+msgid ""
+"Expand your audience with the help of Omnisend. Create email campaigns that "
+"drive sales."
+msgstr ""
+"הרחיבו את הקהל שלכם בעזרת Omnisend. צרו קמפייני אימייל שמגבירים מכירות."
+
+#: includes/Admin/Assets.php:502
+#, fuzzy
+msgid "Expiration date"
+msgstr "תאריך התפוגה"
+
+#: includes/Admin/Assets.php:375
+msgid "Expired"
+msgstr "פג תוקף"
+
+#: includes/Admin/Assets.php:374
+msgid "Expires on"
+msgstr "פג תוקף בתאריך"
+
+#: includes/Admin/Onboarding/PluginManager.php:45
+msgid "Extends WooCommerce with a RedSys gateway."
+msgstr "מרחיב את WooCommerce עם שער RedSys."
+
+#: includes/Rest/StepRoutes.php:379
+msgid "Failed to download theme."
+msgstr "הורדת ערכת הנושא נכשלה."
+
+#: includes/Rest/StepRoutes.php:395
+msgid "Failed to install theme."
+msgstr "התקנת ערכת הנושא נכשלה."
+
+#: includes/Admin/Assets.php:381 includes/Admin/Assets.php:565
+#, fuzzy
+msgid "File limit almost reached"
+msgstr "כמעט הושגה מגבלת הקבצים"
+
+#: includes/Admin/Assets.php:382 includes/Admin/Assets.php:567
+#, fuzzy
+msgid "File limit reached"
+msgstr "הגענו למגבלת הקבצים"
+
+#: includes/Admin/Assets.php:511
+#, fuzzy
+msgid "Files"
+msgstr "קבצים"
+
+#: includes/Admin/Assets.php:352
+msgid "Find the answers you need in our Knowledge Base"
+msgstr "מצאו את התשובות שאתם צריכים במאגר הידע שלנו."
+
+#: includes/Admin/Assets.php:255
+msgid "Find the Media page"
+msgstr "מצא את דף המדיה"
+
+#: includes/Admin/Assets.php:316
+msgid "Finish"
+msgstr "סיום"
+
+#: includes/Admin/Assets.php:541
+#, fuzzy
+msgid "Finish registering your domain"
+msgstr "השלם את רישום הדומיין שלך"
+
+#: includes/Admin/Assets.php:395
+msgid "Finish registration"
+msgstr "סיום ההרשמה"
+
+#: includes/Admin/Elementor/Assets.php:47
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/StoreSetupButton.js:26
+msgid "Finish Setup"
+msgstr "סיום ההתקנה"
+
+#: includes/Admin/Assets.php:297
+msgid "Flat rate"
+msgstr "תעריף קבוע"
+
+#: includes/Admin/Assets.php:367
+msgid "Follow these steps to complete your setup"
+msgstr "בצעו את צעדים אלה כדי להשלים את ההגדרה שלכם"
+
+#: includes/Admin/Assets.php:295
+msgid "Free shipping"
+msgstr "משלוח חינם"
+
+#: includes/Admin/Assets.php:296
+msgid "Free shipping is a great way to increase conversions."
+msgstr "משלוח חינם הוא דרך מצוינת להגדיל את מספר ההמרות."
+
+#: includes/Admin/Assets.php:305
+msgid "Free shipping requires"
+msgstr "משלוח חינם דורש"
+
+#: includes/Admin/Menu.php:115 includes/Admin/Menu.php:116
+msgid "Full Screen Onboarding"
+msgstr "קליטה במסך מלא"
+
+#: includes/Admin/Assets.php:272
+msgid "Generate content"
+msgstr "חולל תוכן"
+
+#: includes/Admin/Assets.php:274 includes/Admin/Onboarding/WelcomeCards.php:37
+msgid "Generate content with AI"
+msgstr "חולל תוכן עם AI"
+
+#: includes/Admin/Assets.php:483
+#, fuzzy
+msgid "Generate sales report"
+msgstr "הפקת דוח מכירות"
+
+#: includes/Admin/Assets.php:484
+#, fuzzy
+msgid "Generate WooCommerce sales report for my store"
+msgstr "הפקת דוח מכירות של WooCommerce עבור החנות שלי"
+
+#: includes/Admin/Assets.php:339
+msgid "Get a domain"
+msgstr "השג דומיין"
+
+#: includes/Admin/Assets.php:481
+#, fuzzy
+msgid "Get a list of orders"
+msgstr "קבל רשימת הזמנות"
+
+#: includes/Admin/Assets.php:159
+msgid "Get deal"
+msgstr "השג הטבה"
+
+#: includes/Admin/Hooks.php:390
+msgid "Get Discount"
+msgstr "השג הנחה"
+
+#: includes/Admin/Onboarding/Onboarding.php:692
+msgid "Get found on Google"
+msgstr "קבלו מציאות ב-Google"
+
+#: includes/Admin/Assets.php:275
+msgid ""
+"Get images, text, and SEO keywords created for you instantly – try <strong>"
+"AI Content Creator</strong>."
+msgstr ""
+"קבלו תמונות, טקסט, ומילות-מפתח SEO שנוצרו עבורכם באופן מיידי - נסו את יוצר "
+"התוכן AI."
+
+#: includes/Admin/Onboarding/WelcomeCards.php:39
+msgid "Get images, text, and SEO keywords created for you instantly."
+msgstr "קבלו תמונות, טקסט, ומילות-מפתח SEO שנוצרו עבורכם באופן מיידי."
+
+#: includes/Admin/Assets.php:365
+msgid "Get in touch with our live specialists"
+msgstr "צרו קשר עם המומחים שלנו בזמן-אמת"
+
+#: includes/Admin/Onboarding/Onboarding.php:596
+msgid ""
+"Get ready to sell online. Add your first product, then set up payments and "
+"shipping."
+msgstr ""
+"התכוננו למכור אונליין: הוסיפו את המוצר הראשון שלכם, ואז הגדירו את אפשרויות "
+"התשלום והמשלוח."
+
+#: includes/Admin/Onboarding/Onboarding.php:491
+msgid ""
+"Get ready to sell online. Add your first product, then set up shipping and "
+"payments."
+msgstr ""
+"התכוננו למכור אונליין. הוסיפו את המוצר הראשון שלכם, ואז הגדירו משלוחים "
+"ותשלומים."
+
+#: includes/Admin/Onboarding/Onboarding.php:493
+#: includes/Admin/Onboarding/Onboarding.php:545
+msgid "Get started"
+msgstr "התחילו"
+
+#: includes/Admin/Assets.php:225
+msgid "Get started!"
+msgstr "התחילו!"
+
+#: includes/Admin/Assets.php:463
+#, fuzzy
+msgid "Get WordPress site information"
+msgstr "קבל מידע על אתר וורדפרס"
+
+#: includes/Admin/Assets.php:187
+msgid "Getting your features ready"
+msgstr "אנחנו מכינים את הפיצ'רים שלכם"
+
+#: includes/Admin/Assets.php:249
+msgid "Go to Posts"
+msgstr "עבור אל פוסטים"
+
+#: includes/Admin/Assets.php:221 includes/Admin/Assets.php:261
+msgid "Go to the Customize page"
+msgstr "עבור אל עמוד ההתאמה-האישית"
+
+#: includes/Admin/Assets.php:335
+msgid ""
+"Google Site Kit is an essential plugin that makes sure that potential "
+"visitors can find your site on Google."
+msgstr ""
+"Google Site Kit הוא תוסף חיוני שמוודא שמבקרים פוטנציאלים יכולים למצוא את "
+"האתר שלכם ב-Google."
+
+#: includes/Admin/Assets.php:248
+msgid "Got it!"
+msgstr "יש!"
+
+#: includes/Admin/Assets.php:353
+msgid "Help Center"
+msgstr "מרכז תמיכה"
+
+#: includes/Admin/Assets.php:430
+msgid "Hey,"
+msgstr "היי,"
+
+#: includes/Admin/Assets.php:246
+msgid "Hide completed"
+msgstr "הסתר פריטים שהושלמו"
+
+#: includes/Admin/Assets.php:452
+#, fuzzy
+msgid "Hide completed and skipped steps"
+msgstr "הסתר שלבים שהושלמו ושלבים שדילגת עליהם"
+
+#: includes/Admin/Assets.php:239
+msgid "Hide list"
+msgstr "הסתר רשימה"
+
+#: includes/Admin/Assets.php:448
+#, fuzzy
+msgid "Home"
+msgstr "דף הבית"
+
+#: includes/Admin/Onboarding/PluginManager.php:64
+msgid ""
+"Hosted services for WooCommerce: automated tax calculation, shipping label "
+"printing, and smoother payment setup."
+msgstr ""
+"שירותים מאוחסנים עבור WooCommerce: חישוב מיסים אוטומטי, הדפסת תוויות משלוח, "
+"והגדרת תשלומים חלקה."
+
+#: includes/Admin/Assets.php:372
+msgid "Hosting"
+msgstr "אחסון"
+
+#: includes/Admin/Assets.php:373 includes/Admin/Assets.php:499
+msgid "Hosting plan"
+msgstr "תוכנית אחסון"
+
+#. Author of the plugin
+#: hostinger-easy-onboarding.php
+msgid "Hostinger"
+msgstr "Hostinger"
+
+#: includes/Admin/Assets.php:356 includes/Admin/Assets.php:359
+msgid "Hostinger Academy"
+msgstr "אקדמיית Hostinger"
+
+#: includes/Rest/StepRoutes.php:271
+msgid "Hostinger AI theme is not currently active."
+msgstr "ערכת הנושא Hostinger AI אינה פעילה כרגע."
+
+#: includes/Admin/Menu.php:74
+#, fuzzy
+msgid "Hostinger dashboard - Billing"
+msgstr "לוח הבקרה של Hostinger - חיובים"
+
+#: includes/Admin/Menu.php:56
+#, fuzzy
+msgid "Hostinger dashboard - Home"
+msgstr "לוח הבקרה של Hostinger - דף הבית"
+
+#: includes/Admin/Menu.php:65
+#, fuzzy
+msgid "Hostinger dashboard - Websites"
+msgstr "לוח הבקרה של Hostinger - אתרי אינטרנט"
+
+#. Plugin Name of the plugin
+#: hostinger-easy-onboarding.php includes/Admin/Assets.php:357
+#: includes/Admin/Menu.php:132 includes/Admin/Menu.php:133
+#, fuzzy
+msgid "Hostinger Hub"
+msgstr "מרכז Hostinger"
+
+#. Description of the plugin
+#: hostinger-easy-onboarding.php
+#, fuzzy
+msgid ""
+"Hostinger Hub WordPress plugin. Formerly known as Hostinger Easy Onboarding."
+msgstr "תוסף Hostinger Hub לוורדפרס. ידוע בעבר בשם Hostinger Easy Onboarding."
+
+#: includes/Admin/Assets.php:252
+msgid ""
+"Hover over the chosen post to see the options menu. Click on the Edit button "
+"to open the post editor."
+msgstr ""
+"הניחו את הסמן מעל הפוסט הנבחר כדי לראות את תפריט האפשרויות. הקליקו על כפתור "
+"'עריכה' כדי לפתוח את עורך הפוסטים."
+
+#: includes/Admin/Assets.php:348
+msgid "How to Back Up a WordPress Site"
+msgstr "איך לגבות אתר WordPress"
+
+#: includes/Admin/Assets.php:340
+msgid "How to Build an EFFECTIVE Landing Page with WordPress (2024)"
+msgstr "כיצד לבנות אתר נחיתה אפקטיבי עם WordPress (2024)"
+
+#: includes/Admin/Assets.php:344
+msgid "How to Create a WordPress Contact Us Page"
+msgstr "כיצד ליצור עמוד יצירת קשר ב-WordPress"
+
+#: includes/Admin/Assets.php:143
+msgid "How to Create a WordPress Website in 10 Minutes Using Hostinger"
+msgstr "כיצד ליצור אתר WordPress תוך 10 דקות עם Hostinger"
+
+#: includes/Admin/Assets.php:346
+msgid "How to Create Your Coming Soon Page in WordPress (2024)"
+msgstr "כיצד ליצור עמוד 'יגיע בקרוב' ב-WordPress (2024)"
+
+#: includes/Admin/Assets.php:349
+msgid "How to Import Images Into WordPress Website"
+msgstr "כיצד לייבא תמונות לתוך אתר WordPress"
+
+#: includes/Admin/Assets.php:342 includes/Admin/Assets.php:371
+msgid "How to Make a Website (2024): Simple, Quick, & Easy Tutorial"
+msgstr "כיצד ליצור אתר (2024): מדריך פשוט, מהיר, וקל"
+
+#: includes/Admin/Assets.php:203
+msgid "How to Point Domain Name to Web Hosting"
+msgstr "כיצד לכוון שם דומיין לאחסון אתר"
+
+#: includes/Admin/Assets.php:350
+msgid "How to Set Up WordPress SMTP"
+msgstr "כיצד להגדיר WordPress SMTP"
+
+#: includes/Admin/Surveys.php:31
+msgid ""
+"How would you rate your experience setting up a WooCommerce site on our "
+"hosting?"
+msgstr "איך הייתם מדרגים את החוויה של הגדרת אתר WooCommerce על האחסון שלנו?"
+
+#: includes/Admin/Surveys.php:38
+#, fuzzy
+#| msgid ""
+#| "How would you rate your experience using our AI content generation tools "
+#| "in onboarding? (Scale 1-10)"
+msgid ""
+"How would you rate your experience using our AI content generation tools in "
+"onboarding?"
+msgstr ""
+"איך הייתם מדרגים את החוויה שלכם עם כלי יצירת התוכן באמצעות AI שלנו במהלך "
+"הקליטה? (דירוג 1-10)"
+
+#. Plugin URI of the plugin
+#: hostinger-easy-onboarding.php
+msgid "https://hostinger.com"
+msgstr "https://hostinger.co.il"
+
+#. Author URI of the plugin
+#: hostinger-easy-onboarding.php
+msgid "https://www.hostinger.com"
+msgstr "https://www.hostinger.co.il"
+
+#: includes/Admin/Menu.php:33 includes/Admin/Menu.php:91
+#: includes/Admin/Menu.php:92
+#, fuzzy
+msgid "Hub"
+msgstr "מרכז"
+
+#: includes/Admin/Assets.php:345
+msgid "I Bought a Domain, Now What?"
+msgstr "רכשתי דומיין, מה עכשיו?"
+
+#: includes/Admin/Assets.php:260
+msgid ""
+"If you wish to edit the image, click on the chosen image and click the Edit "
+"Image button. You can now crop, rotate, flip or scale the selected image."
+msgstr ""
+"אם אתם רוצים לערוך את התמונה, הקליקו על התמונה הרצויה ולחצו על כפתור 'ערוך "
+"תמונה'. עכשיו תוכלו לחתוך, לסובב, להפוך או להגדיל את התמונה הנבחרת."
+
+#: includes/Admin/Assets.php:419
+msgid "in terms of functionality."
+msgstr "מבחינת הפונקציונליות."
+
+#: includes/Admin/Assets.php:213 includes/Admin/Assets.php:262
+msgid ""
+"In the left sidebar, click Appearance to expand the menu. In the Appearance "
+"section, click Customize. The Customize page will open."
+msgstr ""
+"בסרגל הצידי השמאלי, הקליקו 'מראה' (Appearance) כדי לפתוח את התפריט. באיזור "
+"ה'מראה', הקליקו 'התאם אישית'. עמוד ההתאמה האישית ייפתח."
+
+#: includes/Admin/Assets.php:264
+msgid "In the left sidebar, click Site Identity and edit your site title."
+msgstr "בסרגל הצידי השמאלי, הקליקו 'זהות אתר' וערכו את כותרת האתר שלכם."
+
+#: includes/Admin/Assets.php:223
+msgid ""
+"In the left sidebar, click Site Identity, then click on the Select Site Icon "
+"button. Here, you can upload your brand logo."
+msgstr ""
+"בסרגל הצידי השמאלי, הקליקו 'זהות אתר', אז הקליקו על כפתור 'בחירת אייקון אתר'."
+" כאן, תוכלו להעלות את לוגו המותג שלכם."
+
+#: includes/Admin/Assets.php:256
+msgid ""
+"In the left sidebar, find the Media button. Click on the Library button to "
+"see all the images you have uploaded to your website."
+msgstr ""
+"בסרגל הצידי השמאלי, מצאו את כפתור המדיה. הקליקו על כפתור 'ספריה' כדי לראות "
+"את כל התמונות שהעליתם לאתר שלכם."
+
+#: includes/Admin/Assets.php:279
+#| msgid ""
+#| "In the left sidebar, find the Pages menu and click on Add New button. You "
+#| "will see the WordPress page editor. Each paragraph, image, or video in "
+#| "the WordPress editor is presented as a “block” of content."
+msgid ""
+"In the left sidebar, find the Pages menu and click on Add New button. You "
+"will see the WordPress page editor. Each paragraph, image, or video in the "
+"WordPress editor is presented as a \"block\" of content."
+msgstr ""
+"בסרגל הצידי השמאלי, מצאו את תפריט העמודים והקליקו על כפתור 'הוסף חדש'. תראו "
+"את עמוד עריכת WordPress. כל פסקה, תמונה, או סרטון בעורך WordPress מוצג בתור "
+"'בלוק' של תוכן."
+
+#: includes/Admin/Assets.php:250
+msgid ""
+"In the left sidebar, find the Posts button. Click on the All Posts button "
+"and find the post for which you want to change the description."
+msgstr ""
+"בסרגל הצידי השמאלי, מצאו את כפתור הפוסטים. הקליקו על כפתור 'כל הפוסטים' "
+"ומצאו את הפוסט עבורו תרצו לשנות את התיאור."
+
+#: includes/Admin/Assets.php:195
+msgid ""
+"Increase your sites visibility by enabling its discoverability in the Google "
+"search engine."
+msgstr "הגבירו את החשיפה שלכם ע\"י הפעלת אפשרות הגילוי במנוע החיפוש של Google."
+
+#: includes/Admin/Assets.php:446
+#, fuzzy
+msgid "Install"
+msgstr "התקן"
+
+#: includes/Admin/Assets.php:439
+#, fuzzy
+msgid "Install Hostinger Agent"
+msgstr "התקן את Hostinger Agent"
+
+#: includes/Admin/Assets.php:432
+msgid "Install me, so I can help you:"
+msgstr "התקינו אותי, כדי שאוכל לעזור לכם:"
+
+#: includes/Admin/Assets.php:162
+msgid "Install plugin"
+msgstr "התקנת תוסף"
+
+#: includes/Admin/Onboarding/Onboarding.php:360
+#, fuzzy
+msgid "Install plugins"
+msgstr "התקן תוספים"
+
+#: includes/Admin/Onboarding/Onboarding.php:358
+#, fuzzy
+msgid ""
+"Install recommended plugins to add powerful features to your WordPress site."
+msgstr "התקן את התוספים המומלצים כדי להוסיף תכונות מתקדמות לאתר הוורדפרס שלך."
+
+#: includes/Admin/Assets.php:144
+msgid "Installation failed"
+msgstr "ההתקנה כשלה"
+
+#: includes/Admin/Assets.php:241 includes/Admin/Assets.php:273
+msgid "Installed"
+msgstr "מותקן"
+
+#: includes/Admin/Assets.php:206
+msgid "Invite a Friend, Earn Up to $100"
+msgstr "הזמינו חבר, הרוויחו עד ל-100$"
+
+#: includes/Admin/Assets.php:307
+msgid "Is shipping cost taxable?"
+msgstr "האם עלות המשלוח חייבת במס?"
+
+#: includes/Admin/Onboarding/PluginManager.php:42
+msgid ""
+"It enables a WooCommerce site to accept payments through UPI apps like BHIM, "
+"Google Pay, Paytm, PhonePe or any Banking UPI app. Avoid payment gateway "
+"charges."
+msgstr ""
+"זה מאפשר לאתר WooCommerce לקבל תשלומים דרך יישומי UPI כגון BHIM, Google Pay, "
+"Paytm, PhonePe, או כל יישום Banking UPI. הימנעו מעמלות שער תשלום."
+
+#: includes/Admin/Assets.php:431
+#, fuzzy
+msgid "I’m Hostinger Agent – your AI WordPress assistant"
+msgstr "אני Hostinger Agent – העוזר המבוסס על בינה מלאכותית שלך לוורדפרס"
+
+#: includes/Admin/Hooks.php:568
+msgid "Just a few more steps to launch your online store"
+msgstr "רק עוד כמה צעדים להשקת החנות המקוונת שלכם"
+
+#: includes/Admin/Assets.php:351
+msgid "Knowledge Base"
+msgstr "מאגר ידע"
+
+#: includes/Admin/Assets.php:361
+#, fuzzy
+msgid "Knowledge base"
+msgstr "מאגר הידע"
+
+#: includes/Admin/Assets.php:388
+msgid "Learn more"
+msgstr "למידע נוסף"
+
+#: includes/Admin/Assets.php:355
+msgid "Learn WordPress"
+msgstr "למדו WordPress"
+
+#: includes/Admin/Assets.php:412
+msgid "Let AI build a website that fit your business needs."
+msgstr "תנו ל-AI לבנות אתר שמתאים לצרכי העסק שלכם."
+
+#: includes/Admin/Onboarding/Onboarding.php:515
+msgid ""
+"Let AI explore, understand, and interact with your site. All content updates "
+"are auto-tracked so AI tools stay in sync with your site’s latest version."
+msgstr ""
+"תנו ל-AI לחקור, להבין, ולהתממשק עם האתר שלכם. כל עדכוני התוכן מנוטרים "
+"אוטומטית, כך שכלי ה-AI נשארים מסונכרנים עם הגרסה העדכנית של האתר.\n"
+
+#: includes/Admin/Onboarding/Onboarding.php:470
+#, fuzzy
+msgid ""
+"Link your Amazon or Mercado Livre affiliate account in just a few clicks, "
+"start promoting products, and earn rewards."
+msgstr ""
+"חבר את חשבון השותפים שלך באמזון או ב-Mercado Livre בכמה לחיצות בלבד, התחל "
+"לקדם מוצרים והרוויח תגמולים."
+
+#: includes/Admin/Assets.php:465
+#, fuzzy
+msgid "List users with their roles"
+msgstr "הצג רשימה של משתמשים עם תפקידיהם"
+
+#: includes/Admin/Assets.php:347
+msgid "LiteSpeed Cache: How to Get 100% WordPress Optimization"
+msgstr "LiteSpeed Cache: איך להגיע ל-100% אופטימיזציה ב-WordPress"
+
+#: includes/Admin/Assets.php:495
+#, fuzzy
+msgid "Live"
+msgstr "בשידור חי"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:27
+msgid "Loading..."
+msgstr "טוען..."
+
+#: includes/Admin/Assets.php:396
+msgid "Loading…"
+msgstr "טוען..."
+
+#: includes/Admin/Assets.php:299
+msgid "Local pickup"
+msgstr "איסוף מקומי"
+
+#: includes/Admin/Onboarding/Onboarding.php:694
+msgid ""
+"Make sure that your website shows up when visitors are looking for your "
+"business on Google."
+msgstr "ודאו שהאתר שלכם מופיע למבקרים כשהם מחפשים את העסק שלכם ב-Google."
+
+#: includes/Admin/Onboarding/Onboarding.php:513
+msgid "Make your site discoverable by AI"
+msgstr "הפכו את האתר שלכם לניתן לגילוי על ידי AI"
+
+#: includes/Admin/Assets.php:378 includes/Admin/Onboarding/Onboarding.php:706
+msgid "Manage"
+msgstr "ניהול"
+
+#: includes/Admin/Assets.php:507
+#, fuzzy
+msgid "Manage plan"
+msgstr "ניהול תוכנית"
+
+#: includes/Admin/Assets.php:508
+#, fuzzy
+msgid "Manage resources"
+msgstr "ניהול משאבים"
+
+#: includes/Admin/Assets.php:176 includes/Admin/Assets.php:302
+#: includes/Admin/Onboarding/Onboarding.php:614
+msgid "Manage shipping"
+msgstr "ניהול משלוחים"
+
+#: includes/Admin/Assets.php:436
+msgid "Manage users and permissions"
+msgstr "ניהול משתמשים והרשאות"
+
+#: includes/Admin/Assets.php:175
+msgid "Market your business"
+msgstr "שווקו את העסק שלכם"
+
+#: includes/Admin/Assets.php:434
+#, fuzzy
+msgid "Meet Hostinger Agent, the AI WordPress assistant"
+msgstr "הכירו את Hostinger Agent, העוזר המבוסס על בינה מלאכותית לוורדפרס"
+
+#: includes/Admin/Onboarding/PluginManager.php:58
+msgid ""
+"Midtrans-WooCommerce is official plugin from Midtrans. Midtrans is an online "
+"payment gateway."
+msgstr ""
+"Midtrans-WooCommerce הוא תוסף רשמי של Midtrans. Midtrans הוא שער תשלומים "
+"מקוון."
+
+#: includes/Admin/Assets.php:308
+msgid "Minimum spend for free shipping"
+msgstr "סכום מינימום להזמנה עם משלוח חינם"
+
+#: includes/Admin/Assets.php:408
+msgid "More info"
+msgstr "מידע נוסף"
+
+#: includes/Admin/Assets.php:456
+#, fuzzy
+msgid "Morning. Good time to check in on your site."
+msgstr "בוקר טוב. זה זמן טוב לבדוק מה קורה באתר שלך."
+
+#: includes/Admin/Assets.php:306
+msgid "Most popular"
+msgstr "פופולרי ביותר"
+
+#: includes/Admin/Assets.php:199
+msgid "Nameserver"
+msgstr "שרת שמות"
+
+#: includes/Rest/StepRoutes.php:303
+msgid "No default theme available to switch to."
+msgstr "אין ערכת נושא ברירת מחדל שאפשר לעבור אליה."
+
+#: includes/Admin/Assets.php:525
+#, fuzzy
+msgid "No domain yet"
+msgstr "עדיין אין דומיין"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:33
+msgid "No pages found."
+msgstr "לא נמצאו דפים."
+
+#: includes/Helper.php:321
+msgid "No PHP files found in plugin directory"
+msgstr "לא נמצאו קבצי PHP בספריית התוספים"
+
+#: includes/Admin/Assets.php:424
+msgid "No plugin image"
+msgstr "אין תמונה של תוסף"
+
+#: includes/Admin/Assets.php:422
+msgid "No plugins found"
+msgstr "לא נמצאו תוספים"
+
+#: includes/Admin/Assets.php:309
+msgid "No requirement"
+msgstr "ללא דרישות"
+
+#: includes/Admin/Assets.php:387
+msgid "Not connected"
+msgstr "לא מחובר"
+
+#: includes/Admin/Assets.php:158 includes/Admin/Assets.php:164
+msgid "Not interested"
+msgstr "לא מעוניין"
+
+#: includes/Admin/Onboarding/Onboarding.php:208
+#: includes/Admin/Onboarding/Onboarding.php:366
+#: includes/Admin/Onboarding/Onboarding.php:396
+#: includes/Admin/Onboarding/Onboarding.php:528
+#: includes/Admin/Onboarding/Onboarding.php:630
+#: includes/Admin/Onboarding/Onboarding.php:674
+#: includes/Admin/Onboarding/Onboarding.php:709
+msgid "Not needed"
+msgstr "לא נחוץ"
+
+#: includes/Admin/Onboarding/Onboarding.php:581
+msgid "Not now"
+msgstr "לא עכשיו"
+
+#: includes/Admin/Assets.php:390
+msgid "Not purchased"
+msgstr "לא נרכש"
+
+#: includes/Admin/Assets.php:400
+msgid "Not registered"
+msgstr "לא רשום"
+
+#: includes/Admin/Assets.php:421
+msgid "Nothing found"
+msgstr "לא נמצא דבר"
+
+#: includes/Admin/Assets.php:242
+#| msgid "Now <strong>finish setting up</strong> the plugins you’ve installed."
+msgid "Now <strong>finish setting up</strong> the plugins you've installed."
+msgstr "עכשיו <strong>סיימו להגדיר</strong> את התוספים שהתקנתם."
+
+#: includes/Admin/Assets.php:236
+msgid "Onboarding"
+msgstr "קליטה"
+
+#: includes/Admin/Assets.php:172 includes/Admin/Onboarding/Onboarding.php:287
+msgid "Online store setup"
+msgstr "הגדרת חנות מקוונת"
+
+#: includes/Admin/Assets.php:362
+msgid ""
+"Opt-in to receive tips, discounts, and recommendations from the WooCommerce "
+"team directly in your inbox."
+msgstr ""
+"הצטרפו כדי לקבל טיפים, הנחות, והמלצות מצוות WooCommerce ישירות לתיבת הדואר "
+"הנכנס שלכם."
+
+#: includes/Admin/Assets.php:323
+msgid "Or use payment plugins"
+msgstr "או השתמשו בתוספי תשלומים"
+
+#: includes/Admin/Assets.php:324
+msgid "Or use shipping plugins"
+msgstr "או השתמשו בתוספי משלוחים"
+
+#: includes/Admin/Assets.php:290
+msgid "Other"
+msgstr "אחר"
+
+#: includes/Admin/Assets.php:497
+#, fuzzy
+msgid "Overview"
+msgstr "סקירה כללית"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:41
+msgid "Page title:"
+msgstr "כותרת העמוד:"
+
+#: includes/Admin/Assets.php:282
+msgid "Payment plugins"
+msgstr "תוספי תשלום"
+
+#: includes/Admin/Assets.php:286
+msgid "Payment settings"
+msgstr "הגדרות תשלום"
+
+#: includes/Admin/Onboarding/PluginManager.php:27
+msgid ""
+"PayPal's latest complete payments processing solution. Accept PayPal, Pay "
+"Later, credit/debit cards, alternative digital wallets local payment types "
+"and bank accounts."
+msgstr ""
+"פתרון עיבוד התשלומים המקיף העדכני ביותר של PayPal. קבלו PayPal, Pay Later, "
+"כרטיסי אשראי/דביט, ארנקים דיגיטליים חלופיים, סוגי תשלומים מקומיים, וחשבונות "
+"בנק."
+
+#: includes/Admin/Assets.php:405
+msgid "Pending email verification"
+msgstr "בהמתנה לאימות אימייל"
+
+#: includes/Admin/Assets.php:406
+msgid "Pending phone verification"
+msgstr "בהמתנה לאימות טלפוני"
+
+#: includes/Admin/Assets.php:487
+#, fuzzy
+msgid "PHP version"
+msgstr "גרסת PHP"
+
+#: includes/Admin/Assets.php:315
+msgid "Pickup cost"
+msgstr "עלות איסוף"
+
+#: includes/Admin/Assets.php:509
+#, fuzzy
+msgid "Plan"
+msgstr "תוכנית"
+
+#: includes/Admin/Assets.php:506
+#, fuzzy
+msgid "Plan essentials"
+msgstr "יסודות התוכנית"
+
+#: includes/Admin/Assets.php:204
+msgid "Play on YouTube"
+msgstr "נגן ב-YouTube"
+
+#: includes/Admin/Assets.php:157
+msgid "Plugin activation failed"
+msgstr "הפעלת תוסף נכשלה"
+
+#: includes/Helper.php:316
+msgid "Plugin directory not found"
+msgstr "ספריית תוספים לא נמצאה"
+
+#: includes/Admin/Assets.php:153
+msgid "Plugin has been succesfully installed and activated"
+msgstr "התוסף הותקן והופעל בהצלחה"
+
+#: includes/Admin/Assets.php:155
+msgid "Plugin installation failed"
+msgstr "התקנת התוסף נכשלה"
+
+#: includes/Helper.php:331
+msgid "Plugin main file not found"
+msgstr "קובץ תוסף ראשי לא נמצא"
+
+#: includes/Admin/Assets.php:426
+#, fuzzy
+msgid "plugin selected"
+msgstr "התוסף שנבחר"
+
+#: includes/Admin/Assets.php:152
+msgid "Plugin sucessfully activated"
+msgstr "התוסף הופעל בהצלחה"
+
+#: includes/Admin/Assets.php:150
+msgid "Plugin sucessfully installed"
+msgstr "התוסף הותקן בהצלחה"
+
+#: includes/Admin/Assets.php:490
+#, fuzzy
+msgid "Plugins"
+msgstr "תוספים"
+
+#: includes/Admin/Assets.php:443
+#, fuzzy
+msgid "Plugins add new features and functionality to your WordPress site."
+msgstr "תוספים מוסיפים תכונות ופונקציונליות חדשות לאתר הוורדפרס שלכם."
+
+#: includes/Admin/Assets.php:427
+#, fuzzy
+msgid "plugins selected"
+msgstr "התוספים שנבחרו"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PreviewPageButton.js:37
+msgid "Preview"
+msgstr "תצוגה מקדימה"
+
+#: includes/Admin/Assets.php:369
+msgid "Preview site"
+msgstr "תצוגה מקדימה לאתר"
+
+#: includes/Admin/Assets.php:173
+msgid "Preview website"
+msgstr "תצוגה מקדימה לאתר"
+
+#: includes/Admin/Onboarding/Onboarding.php:462
+msgid "Promote products on your site"
+msgstr "קדמו מוצרים באתר שלכם"
+
+#: includes/Admin/Assets.php:330
+msgid "Publish the page"
+msgstr "פרסם את העמוד"
+
+#: includes/Admin/Assets.php:289
+msgid "Recommended for you"
+msgstr "מומלץ עבורכם"
+
+#: includes/Admin/Assets.php:414
+msgid "Recommended plugins"
+msgstr "תוספים מומלצים"
+
+#: includes/Admin/Assets.php:391
+msgid "Registered at another provider"
+msgstr "רשום אצל ספק אחר"
+
+#: includes/Admin/Assets.php:394
+msgid "Registering"
+msgstr "בהרשמה"
+
+#: includes/Admin/Assets.php:539
+#, fuzzy
+msgid "Registering your domain"
+msgstr "רישום הדומיין שלך"
+
+#: includes/Admin/Assets.php:503
+#, fuzzy
+msgid "Registration"
+msgstr "הרשמה"
+
+#: includes/Admin/Assets.php:393
+msgid "Registration didn't work"
+msgstr "ההרשמה לא הצליחה"
+
+#: includes/Admin/Assets.php:441
+msgid "Remind me later"
+msgstr "תזכיר לי מאוחר יותר"
+
+#: includes/Admin/Assets.php:377
+msgid "Renew"
+msgstr "חידוש"
+
+#: includes/Admin/Assets.php:505
+#, fuzzy
+msgid "Resources"
+msgstr "משאבים"
+
+#: includes/Admin/Assets.php:401
+msgid "Restore"
+msgstr "שחזור"
+
+#: includes/Admin/Assets.php:464
+#, fuzzy
+msgid "Retrieve detailed information about my WordPress site"
+msgstr "להציג מידע מפורט על אתר הוורדפרס שלי"
+
+#: includes/Admin/Assets.php:489
+#, fuzzy
+msgid "Review"
+msgstr "ביקורת"
+
+#: includes/Admin/Assets.php:535
+#, fuzzy
+msgid "Reviewing your domain"
+msgstr "בדיקת הדומיין שלך"
+
+#: includes/Admin/Assets.php:276 includes/Admin/Onboarding/WelcomeCards.php:27
+msgid "Run an Amazon Affiliate site"
+msgstr "הפעל אתר Amazon Affiliate"
+
+#: includes/Admin/Assets.php:177
+msgid "Run email marketing campaigns"
+msgstr "הפעל קמפייני שיווק אימייל"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:62
+msgid "Save"
+msgstr "שמירה"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:59
+msgid "Saving"
+msgstr "שומר"
+
+#: includes/Admin/Assets.php:471
+#, fuzzy
+msgid "Search blog posts"
+msgstr "חפש פוסטים בבלוג"
+
+#: includes/Admin/Assets.php:425
+msgid "Search for a plugin"
+msgstr "חפש תוסף"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/SearchBar.js:7
+#: gutenberg/edit-pages-panel/src/components/SearchBar.js:8
+msgid "Search pages"
+msgstr "חיפוש דפים"
+
+#: includes/Admin/Assets.php:472
+#, fuzzy
+msgid "Search posts on my WordPress website"
+msgstr "חפש פוסטים באתר הוורדפרס שלי"
+
+#: includes/Admin/Assets.php:482
+#, fuzzy
+msgid "Search WooCommerce orders for my store"
+msgstr "חיפוש בהזמנות WooCommerce של החנות שלי"
+
+#: includes/Admin/Assets.php:466
+#, fuzzy
+msgid "Search WordPress users on my website"
+msgstr "חפש משתמשי וורדפרס באתר שלי"
+
+#: includes/Admin/Onboarding/PluginManager.php:36
+msgid ""
+"Securely accept payments, synchronize sales, and seamlessly manage inventory "
+"and product data between WooCommerce and Square POS."
+msgstr ""
+"קבלו בבטחה תשלומים, סנכרנו מכירות, ונהלו מלאים ונתוני מוצרים באופן חלק בין "
+"WooCommerce ו-Square POS."
+
+#: includes/Admin/Assets.php:451
+#, fuzzy
+msgid "See all steps"
+msgstr "ראה את כל השלבים"
+
+#: includes/Admin/Assets.php:485
+#, fuzzy
+msgid "See details"
+msgstr "ראה פרטים"
+
+#: includes/Admin/Assets.php:416
+msgid "Select all"
+msgstr "בחר הכל"
+
+#: includes/Admin/Assets.php:420
+msgid "Select one for best experience"
+msgstr "בחרו אחד לקבלת החוויה הטובה ביותר"
+
+#: includes/Admin/Assets.php:417
+msgid "Selected plugins conflict with each other"
+msgstr "התוספים שנבחרו מתנגשים זה עם זה"
+
+#: includes/Admin/Onboarding/Onboarding.php:567
+msgid ""
+"Sell products, services and digital downloads. Set up and customize each "
+"item to fit your business needs."
+msgstr ""
+"מכרו מוצרים, שירותים, והורדות דיגיטליות. הגדירו והתאימו-אישית כל פריט כדי "
+"שיתאים לצרכים העסקיים שלכם."
+
+#: includes/Admin/Assets.php:193
+msgid ""
+"Sell products, services, and digital downloads. Set up and customize each "
+"item to fit your business needs."
+msgstr ""
+"מכרו מוצרים, שירותים, והורדות דיגיטליות. הגדירו והתאימו-אישית כל פריט כדי "
+"שיתאים לצרכים העסקיים שלכם."
+
+#: includes/Admin/Onboarding/Onboarding.php:704
+#, fuzzy
+msgid "Set up"
+msgstr "הגדרה"
+
+#: includes/Admin/Onboarding/WelcomeCards.php:17
+msgid "Set up an online store"
+msgstr "הגדר חנות מקוונת"
+
+#: includes/Admin/Onboarding/Onboarding.php:699
+msgid "Set up Google Site Kit"
+msgstr "הגדרת Google Site Kit"
+
+#: includes/Admin/Assets.php:190 includes/Admin/Onboarding/Onboarding.php:598
+msgid "Set up payment method"
+msgstr "הגדר אמצעי תשלום"
+
+#: includes/Admin/Assets.php:287 includes/Admin/Onboarding/Onboarding.php:594
+msgid "Set up payments"
+msgstr "הגדר תשלומים"
+
+#: includes/Admin/Onboarding/Onboarding.php:645
+#, fuzzy
+msgid "Set up professional email to build trust with your customers."
+msgstr "הגדר כתובת דוא\"ל מקצועית כדי לבנות אמון בקרב הלקוחות שלך."
+
+#: includes/Admin/Assets.php:332
+msgid "Set up shipping"
+msgstr "הגדר משלוחים"
+
+#: includes/Admin/Onboarding/Onboarding.php:618
+msgid "Set up shipping method"
+msgstr "הגדרת שיטת משלוח"
+
+#: includes/Admin/Assets.php:331
+msgid "Set up Site Kit"
+msgstr "הגדרת Site Kit"
+
+#: includes/Admin/Onboarding/Onboarding.php:489
+msgid "Set up your online store"
+msgstr "הגדרת החנות המקוונת שלכם"
+
+#: includes/Admin/Assets.php:321
+msgid "Set up your site"
+msgstr "הגדירו את האתר שלכם"
+
+#: includes/Admin/Assets.php:449
+#, fuzzy
+msgid "Set up your website"
+msgstr "הקימו את האתר שלכם"
+
+#: includes/Admin/Assets.php:148
+msgid "Setting up..."
+msgstr "מגדיר..."
+
+#: includes/Admin/Onboarding/WelcomeCards.php:19
+msgid ""
+"Setup <strong>WooCommerce</strong>, add products or services, and start "
+"selling today."
+msgstr ""
+"הגדירו <strong>WooCommerce</strong>, הוסיפו מוצרים או שירותים, והתחילו למכור "
+"עוד היום."
+
+#: includes/Admin/Assets.php:194
+msgid "Setup Google Site Kit"
+msgstr "הגדרת Google Site Kit"
+
+#: includes/Admin/Assets.php:189 includes/Admin/Assets.php:227
+msgid "Setup my online store"
+msgstr "הגדרת החנות המקוונת שלי"
+
+#: includes/Admin/Assets.php:233
+msgid "Setup website"
+msgstr "הגדרת אתר"
+
+#: includes/Admin/Assets.php:205
+msgid ""
+"Share your referral link with friends and family and <strong>receive 20% "
+"commission</strong> for every successful referral."
+msgstr ""
+"שתפו את קישור ההפניה שלכם עם חברים ומשפחה ו<strong>קבלו 20% עמלה</strong> "
+"עבור כל הפניה מוצלחת."
+
+#: includes/Admin/Assets.php:179
+msgid "Ship products with ease"
+msgstr "שלחו מוצרים בקלות"
+
+#: includes/Admin/Assets.php:314
+msgid "Shipping cost"
+msgstr "עלות משלוח"
+
+#: includes/Admin/Assets.php:320
+msgid "Shipping method saved successfully!"
+msgstr "שיטת המשלוח נשמרה בהצלחה!"
+
+#: includes/Admin/Assets.php:180
+msgid "Shipping methods"
+msgstr "שיטות משלוח"
+
+#: includes/Admin/Assets.php:304
+msgid "Shipping option"
+msgstr "אפשרות משלוח"
+
+#: includes/Admin/Assets.php:283
+msgid "Shipping plugins"
+msgstr "תוספי משלוחים"
+
+#: includes/Admin/Assets.php:301
+msgid "Shipping settings"
+msgstr "הגדרת משלוחים"
+
+#: includes/Rest/WooRoutes.php:45
+msgid "Shop locale is empty, please setup store first"
+msgstr "לוקאל החנות ריק, אנא הגדירו חנות קודם"
+
+#: includes/Admin/Assets.php:237
+msgid "Show list"
+msgstr "הצג רשימה"
+
+#: includes/Admin/Onboarding/PluginManager.php:51
+msgid ""
+"Simpaisa is providing Easy To Integrate Jazzcash & Easypaisa Digital Payment "
+"Services."
+msgstr ""
+"Simpaisa מספקת שירותי תשלום דיגיטליים קלים לשילוב של Jazzcash ו-Easypaisa."
+
+#: includes/Admin/Assets.php:226
+msgid "Skip"
+msgstr "דלג"
+
+#: includes/Admin/Assets.php:429
+#, fuzzy
+msgid "Skipped"
+msgstr "נדלג"
+
+#: includes/Admin/Assets.php:409
+msgid "Something went wrong"
+msgstr "משהו השתבש"
+
+#: includes/Rest/StepRoutes.php:210
+msgid "Sorry, there are activation errors."
+msgstr "מצטערים, יש שגיאות הפעלה."
+
+#: includes/Rest/StepRoutes.php:96 includes/Rest/StepRoutes.php:185
+#: includes/Rest/StepRoutes.php:196 includes/Rest/StepRoutes.php:247
+#: includes/Rest/StepRoutes.php:334 includes/Rest/StepRoutes.php:350
+#: includes/Rest/WooRoutes.php:51 includes/Rest/WooRoutes.php:94
+msgid "Sorry, there are validation errors."
+msgstr "מצטערים, יש שגיאות אימות."
+
+#: includes/Admin/Menu.php:151
+#, fuzzy
+msgid "Sorry, you are not allowed to access this page."
+msgstr "מצטערים, אין לך הרשאה לגשת לדף זה."
+
+#: includes/Admin/Assets.php:284
+#| msgid "Started creating your site"
+msgid "Start creating your site"
+msgstr "התחילו ליצור את האתר שלכם"
+
+#: includes/Admin/Assets.php:196
+msgid "Start earning"
+msgstr "התחילו להרוויח"
+
+#: includes/Admin/Onboarding/Onboarding.php:466
+msgid "Start promoting"
+msgstr "התחילו לקדם"
+
+#: includes/Admin/Onboarding/Onboarding.php:464
+msgid ""
+"Start promoting affiliate products and earn rewards. It’s quick and easy to "
+"get started."
+msgstr "התחילו לקדם מוצרי שותפים ולקבל תגמולים. ההתחלה מהירה וקלה."
+
+#: includes/Rest/StepRoutes.php:116
+msgid "Step category and/or step does not exist."
+msgstr "קטגוריית צעד ו/או צעד לא קיימים."
+
+#: includes/Admin/Assets.php:450
+#, fuzzy
+msgid "steps completed"
+msgstr "שלבים שהושלמו"
+
+#: includes/Admin/Assets.php:510
+#, fuzzy
+msgid "Storage"
+msgstr "אחסון"
+
+#: includes/Admin/Assets.php:561
+#, fuzzy
+msgid "Storage is almost full"
+msgstr "שטח האחסון כמעט מלא"
+
+#: includes/Admin/Assets.php:563
+#, fuzzy
+msgid "Storage limit reached"
+msgstr "הגענו למגבלת האחסון"
+
+#: includes/WooCommerce/SetupHandler.php:53
+msgid "Store location locale not found"
+msgstr "מיקום לוקאל חנות לא נמצא"
+
+#: includes/Admin/Assets.php:437
+msgid "Summarize your store or site performance"
+msgstr "סכמו את ביצועי החנות או האתר שלכם"
+
+#: includes/Admin/Assets.php:386
+msgid "Suspended"
+msgstr "מושעה"
+
+#: includes/Admin/Onboarding/PluginManager.php:24
+msgid "Take credit card payments on your store using Stripe."
+msgstr "קבלו תשלומי כרטיס אשראי בחנות שלכם עם Stripe."
+
+#: includes/Admin/Assets.php:224
+msgid "Take me there"
+msgstr "קח אותי לשם"
+
+#: includes/Admin/Assets.php:292
+msgid "Take payments in cash upon delivery."
+msgstr "קבלו תשלומים במזומן בעת המסירה."
+
+#: includes/Admin/Assets.php:294
+msgid "Take payments via bank transfer."
+msgstr "קבלו תשלומים באמצעות העברה בנקאית."
+
+#: includes/Admin/Assets.php:363
+msgid "Tell us a bit about your business"
+msgstr "ספרו לנו קצת אודות העסק שלכם"
+
+#: includes/Admin/Assets.php:389
+msgid "Temporary"
+msgstr "זמני"
+
+#: includes/Admin/Assets.php:523
+#, fuzzy
+msgid "Temporary domain expired"
+msgstr "תוקף הדומיין הזמני פג"
+
+#: includes/Admin/Assets.php:169
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Amazing Friday</span> sale!"
+msgstr ""
+"מבצע <span style=\"color: #8C85FF\">בלאק פריידי</span> הגדול בכל הזמנים!"
+
+#: includes/Admin/Assets.php:167
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Black Friday</span> sale!"
+msgstr ""
+"מבצע <span style=\"color: #8C85FF\">בלאק פריידי</span> הגדול בכל הזמנים!"
+
+#: includes/Admin/Assets.php:170
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Blessed Friday</span> sale!"
+msgstr ""
+"מבצע <span style=\"color: #8C85FF\">בלאק פריידי</span> הגדול בכל הזמנים!"
+
+#: includes/Admin/Assets.php:166
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Cyber Monday</span> sale!"
+msgstr ""
+"מבצע <span style=\"color: #8C85FF\">סייבר מאנדיי</span> הגדול בכל הזמנים!"
+
+#: includes/Admin/Assets.php:171
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">End of the year</span> sale!"
+msgstr ""
+"מבצע <span style=\"color: #8C85FF\">מכירת סוף השנה</span> הגדול בכל הזמנים!"
+
+#: includes/Admin/Assets.php:168
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">White Friday</span> sale!"
+msgstr ""
+"מבצע <span style=\"color: #8C85FF\">וויט פריידי</span> הגדול בכל הזמנים!"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:81
+#, fuzzy, php-format
+#| msgid ""
+#| "The Hostinger Easy Onboarding plugin requires minimum PHP version of <b>"
+#| "%s</b>. "
+msgid "The Hostinger Hub plugin requires minimum PHP version of <b>%s</b>. "
+msgstr "התוסף Hostinger Easy Onboarding דורש גרסת PHP של לפחות <b>%s</b>."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:49
+msgid "The page was deleted!"
+msgstr "הדף נמחק!"
+
+#: includes/Admin/Onboarding/PluginManager.php:54
+msgid "The plugin allows you to accept digital payments from Satispay users."
+msgstr "התוסף מאפשר לכם לקבל תשלומים דיגיטליים ממשתמשי Satispay."
+
+#: includes/Admin/Assets.php:530
+#, fuzzy
+msgid ""
+"The renewal window has passed, but you can still recover your domain for a "
+"limited time for an extra fee. Restore it now before it’s released to the "
+"public."
+msgstr ""
+"תקופת החידוש הסתיימה, אך עדיין תוכל לשחזר את הדומיין שלך למשך זמן מוגבל "
+"תמורת תשלום נוסף. שחזר אותו כעת, לפני שהוא יועבר לציבור הרחב."
+
+#: includes/Admin/Assets.php:524
+#, fuzzy
+msgid ""
+"The temporary address for your website has expired and is no longer working. "
+"Connect your own domain to make your site reachable again."
+msgstr ""
+"כתובת האתר הזמנית שלך פקעה ואינה פעילה עוד. חבר את הדומיין שלך כדי שהאתר "
+"יהיה נגיש שוב."
+
+#: includes/Admin/Onboarding/PluginManager.php:76
+msgid ""
+"The USPS Simple plugin calculates rates for domestic shipping dynamically "
+"using USPS API during checkout."
+msgstr ""
+"תוסף ה-USPS Simple מחשב מחירים עבור משלוחים מקומיים באופן דינאמי בעזרת USPS "
+"API בעת הרכישה."
+
+#: includes/Admin/Assets.php:156
+msgid "Theme activation failed"
+msgstr "הפעלת ערכת הנושא נכשלה"
+
+#: includes/Admin/Assets.php:145
+msgid "Theme has been succesfully activated"
+msgstr "ערכת הנושא הופעלה בהצלחה"
+
+#: includes/Admin/Assets.php:146
+msgid "Theme has been succesfully installed"
+msgstr "ערכת הנושא הותקנה בהצלחה"
+
+#: includes/Admin/Assets.php:147
+msgid "Theme has been succesfully installed and activated"
+msgstr "ערכת הנושא הותקנה והופעלה בהצלחה"
+
+#: includes/Admin/Assets.php:154
+msgid "Theme installation failed"
+msgstr "התקנת ערכת הנושא כשלה"
+
+#: includes/Admin/Assets.php:151
+msgid "Theme sucessfully activated"
+msgstr "ערכת הנושא הופעלה בהצלחה"
+
+#: includes/Admin/Assets.php:149
+msgid "Theme sucessfully installed"
+msgstr "ערכת הנושא הותקנה בהצלחה"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:62
+msgid "There was an error."
+msgstr "אירעה שגיאה."
+
+#: includes/Admin/Onboarding/PluginManager.php:57
+msgid ""
+"This enables you to accept various payments via Xendit with just a few "
+"clicks."
+msgstr "כך תוכלו לקבל תשלומים שונים באמצעות Xendit בכמה לחיצות בלבד."
+
+#: includes/Admin/Onboarding/PluginManager.php:73
+msgid ""
+"This extension gives you the possibility to use the Colissimo shipping "
+"methods in WooCommerce"
+msgstr "תוסף זה מאפשר לכם להשתמש בשיטות המשלוח של Colissimo ב-WooCommerce."
+
+#: includes/Admin/Assets.php:368
+msgid "This field is required"
+msgstr "שדה זה הכרחי"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:41
+msgid "Title"
+msgstr "כותרת"
+
+#: includes/Admin/Assets.php:258
+msgid ""
+"To upload a new image, click on Add New button on the Media Library page and "
+"select files."
+msgstr ""
+"כדי להעלות תמונה חדשה, הקליקו על כפתור 'הוסף חדש' בספריית המדיה ובחרו קבצים."
+
+#: includes/Admin/Assets.php:403
+msgid "Transfer"
+msgstr "העברה"
+
+#: includes/Admin/Assets.php:404
+msgid "Try again"
+msgstr "נסו שוב"
+
+#: includes/Admin/Assets.php:423
+msgid "Try another search term."
+msgstr "נסו מונח חיפוש אחר."
+
+#: includes/Admin/Assets.php:181
+msgid "Try Omnisend"
+msgstr "נסו את Omnisend"
+
+#: includes/Admin/Onboarding/Onboarding.php:517
+msgid "Turn on"
+msgstr "הפעלה"
+
+#: includes/Admin/Assets.php:160
+msgid "Turn site visitors into loyal customers"
+msgstr "הפכו את המבקרים באתר ללקוחות נאמנים"
+
+#: includes/Admin/Onboarding/Onboarding.php:380
+msgid "Turn site visitors into subscribers"
+msgstr "הפכו את המבקרים באתר למנויים"
+
+#: includes/Admin/Assets.php:238
+msgid "Tutorials"
+msgstr "מדריכים"
+
+#: includes/Admin/Assets.php:455
+#, fuzzy
+msgid "Type what you’re looking for or ask a question"
+msgstr "הקלד את מה שאתה מחפש או שאל שאלה"
+
+#: includes/Errors.php:31
+msgid "Unknown error code."
+msgstr "קוד שגיאה לא ידוע."
+
+#: includes/Admin/Assets.php:493
+#, fuzzy
+msgid "Up to date"
+msgstr "מעודכן"
+
+#: includes/Admin/Assets.php:491
+#, fuzzy
+msgid "update"
+msgstr "עדכון"
+
+#: includes/Admin/Assets.php:476
+#, fuzzy
+msgid "Update a post category on my WordPress website"
+msgstr "עדכון קטגוריית פוסט באתר הוורדפרס שלי"
+
+#: includes/Admin/Assets.php:474
+#, fuzzy
+msgid "Update a post tag on my WordPress website"
+msgstr "עדכון תגית בפוסט באתר הוורדפרס שלי"
+
+#: includes/Admin/Assets.php:462
+#, fuzzy
+msgid "Update an existing page on my WordPress website"
+msgstr "עדכון דף קיים באתר הוורדפרס שלי"
+
+#: includes/Admin/Assets.php:470
+#, fuzzy
+msgid "Update an existing post on my WordPress site"
+msgstr "לעדכן פוסט קיים באתר הוורדפרס שלי"
+
+#: includes/Admin/Assets.php:469
+#, fuzzy
+msgid "Update blog post"
+msgstr "עדכון פוסט בבלוג"
+
+#: includes/Admin/Assets.php:475
+#, fuzzy
+msgid "Update post category"
+msgstr "עדכון קטגוריית הפוסט"
+
+#: includes/Admin/Assets.php:473
+#, fuzzy
+msgid "Update post tag"
+msgstr "עדכון תגית הפוסט"
+
+#: includes/Admin/Assets.php:461
+#, fuzzy
+msgid "Update WordPress page"
+msgstr "עדכון דף בוורדפרס"
+
+#: includes/Admin/Assets.php:492
+#, fuzzy
+msgid "updates"
+msgstr "עדכונים"
+
+#: includes/Admin/Assets.php:215 includes/Admin/Assets.php:257
+msgid "Upload an image"
+msgstr "העלו תמונה"
+
+#: includes/Admin/Assets.php:208 includes/Admin/Assets.php:222
+msgid "Upload your logo"
+msgstr "העלו את הלוגו שלכם"
+
+#: includes/Admin/Onboarding/Onboarding.php:186
+#, fuzzy
+msgid ""
+"Use AI to build your website in minutes — just answer a few questions and "
+"we'll generate a site tailored to your needs."
+msgstr ""
+"השתמש בבינה מלאכותית כדי לבנות את האתר שלך תוך דקות ספורות — כל שעליך לעשות "
+"הוא לענות על כמה שאלות, ואנו ניצור עבורך אתר המותאם לצרכיך."
+
+#: includes/Admin/Hooks.php:386
+msgid ""
+"Use the special discount code <b>ONLYHOSTINGER30</b> to get 30% off on "
+"Omnisend for 6 months when you upgrade."
+msgstr ""
+"השתמשו בקוד ההנחה המיוחד <b>ONLYHOSTINGER30</b> כדי לקבל 30% הנחה על "
+"Omnisend ל-6 חודשים כשתשדרגו."
+
+#: includes/Admin/Assets.php:521
+#, fuzzy
+msgid "Using a temporary domain"
+msgstr "שימוש בדומיין זמני"
+
+#: includes/Admin/Assets.php:407
+msgid "Verify phone"
+msgstr "אמתו את מספר הטלפון"
+
+#: includes/Admin/Assets.php:547
+#, fuzzy
+msgid "Verify your email address"
+msgstr "אמת את כתובת הדוא\"ל שלך"
+
+#: includes/Admin/Assets.php:549
+#, fuzzy
+msgid "Verify your phone number"
+msgstr "אמת את מספר הטלפון שלך"
+
+#: includes/Admin/Assets.php:358
+#, fuzzy
+msgid "Version"
+msgstr "גרסה"
+
+#: includes/Admin/Hooks.php:584
+msgid "View checklist"
+msgstr "הצג צ'ק-ליסט"
+
+#: includes/Admin/Assets.php:245
+msgid "View completed"
+msgstr "הצג פריטים שהושלמו"
+
+#: includes/Admin/Assets.php:318
+msgid "View less"
+msgstr "הצג פחות"
+
+#: includes/Admin/Onboarding/Onboarding.php:498
+msgid "View list"
+msgstr "הצג רשימה"
+
+#: includes/Admin/Assets.php:317
+msgid "View more"
+msgstr "הצג יותר"
+
+#: includes/Admin/Assets.php:243
+msgid "View plugins"
+msgstr "הצג תוספים"
+
+#: includes/Admin/Assets.php:444
+#, fuzzy
+msgid "Visit site"
+msgstr "בקר באתר"
+
+#: includes/Admin/Assets.php:198
+msgid "Wait for domain propagation"
+msgstr "המתינו לעדכון דומיין"
+
+#: includes/Errors.php:20
+msgid ""
+"We apologize for the inconvenience. The AI content generation process "
+"encountered a server error. Please try again later, and if the issue "
+"persists, kindly contact our support team for assistance."
+msgstr ""
+"אנחנו מתנצלים על אי-הנוחות. תהליך יצירת התוכן AI נתקל בשגיאת שרת. אנא נסו "
+"שנית מאוחר יותר, ואם הבעיה נמשכת, אנא צרו קשר עם צוות התמיכה שלנו."
+
+#: includes/Admin/Assets.php:552
+#, fuzzy
+msgid ""
+"We couldn’t determine the current status of your domain. Refresh the page, "
+"or contact support if this keeps happening."
+msgstr ""
+"לא הצלחנו לקבוע את הסטטוס הנוכחי של הדומיין שלך. רענן את הדף, או פנה לתמיכה "
+"אם הבעיה נמשכת."
+
+#: includes/Admin/Assets.php:538
+#, fuzzy
+msgid ""
+"We couldn’t register your domain. Please try again, and contact support if "
+"the problem continues."
+msgstr ""
+"לא הצלחנו לרשום את הדומיין שלך. אנא נסה שוב, ופנה לתמיכה אם הבעיה נמשכת."
+
+#: includes/Admin/Assets.php:364 includes/Admin/Onboarding/Onboarding.php:543
+msgid "We'll use this information to help you set up your store faster."
+msgstr "אנחנו נשתמש במידע הזה כדי לעזור לכם להגדיר את החנות שלכם מהר יותר."
+
+#: includes/Admin/Onboarding/Onboarding.php:250
+msgid "Website setup"
+msgstr "הגדרת אתר"
+
+#: includes/Admin/Assets.php:210
+msgid "Website URL"
+msgstr "URL של האתר"
+
+#: includes/Admin/Assets.php:454
+#, fuzzy
+msgid "Welcome back"
+msgstr "ברוכים השבים"
+
+#: includes/Admin/Assets.php:366
+msgid "Welcome to WordPress!"
+msgstr "ברוכים הבאים ל-WordPress!"
+
+#: includes/Admin/Assets.php:536
+#, fuzzy
+msgid ""
+"We’re checking the details of your domain registration. This is usually "
+"quick, and we’ll let you know once it’s done."
+msgstr ""
+"אנו בודקים את פרטי רישום הדומיין שלך. בדרך כלל התהליך קצר, ונעדכן אותך ברגע "
+"שיסתיים."
+
+#: includes/Admin/Assets.php:544
+#, fuzzy
+msgid "We’re loading your domain details. This will only take a moment."
+msgstr "אנו טוענים את פרטי הדומיין שלך. זה ייקח רק רגע."
+
+#: includes/Admin/Assets.php:540
+#, fuzzy
+msgid ""
+"We’re registering your domain now. This usually takes a few minutes, so no "
+"action is needed right now."
+msgstr ""
+"אנו מבצעים כעת את רישום הדומיין שלך. תהליך זה אורך בדרך כלל מספר דקות, ולכן "
+"אין צורך לבצע שום פעולה בשלב זה."
+
+#: includes/Admin/Assets.php:185
+msgid "What type of products or services will you sell?"
+msgstr "אילו סוגים של מוצרים או שירותים תמכרו?"
+
+#: includes/Admin/Assets.php:184
+msgid "Where is your store located?"
+msgstr "היכן ממוקמת החנות שלכם?"
+
+#: includes/Admin/Assets.php:354
+msgid "WordPress tutorials"
+msgstr "מדריכי WordPress"
+
+#: includes/Admin/Assets.php:486
+#, fuzzy
+msgid "WordPress version"
+msgstr "גרסת וורדפרס"
+
+#: includes/Admin/Assets.php:360
+#, fuzzy
+msgid "WP tutorials"
+msgstr "מדריכים ל-WP"
+
+#: includes/Admin/Assets.php:334
+msgid "Yes, skip step"
+msgstr "כן, דלג צעד"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:85
+#, php-format
+msgid "You are running <b>%s</b> PHP version."
+msgstr "אתם מריצים <b>%s</b> גרסת PHP."
+
+#: includes/Admin/Assets.php:322
+msgid ""
+"You can also set up a shipping method without installing additional plugins."
+msgstr "אתם יכולים גם להגדיר שיטת משלוח מבלי להתקין תוספים נוספים."
+
+#: includes/Admin/Assets.php:201
+#| msgid ""
+#| "You can connect domain to Hostinger by changing the nameservers. "
+#| "Different domain providers are have unique procedures for changing "
+#| "nameservers. Here are Hostinger's nameservers:"
+msgid ""
+"You can connect a domain to Hostinger by changing the nameservers. Different "
+"domain providers are have unique procedures for changing nameservers. Here "
+"are Hostinger's nameservers:"
+msgstr ""
+"ניתן לחבר דומיין ל-Hostinger ע\"י שינוי שמות השרתים. לספקיות דומיין שונות יש "
+"הליכים ייחודיים לשינוי שמות שרתים. הנה שמות השרתים של Hostinger:"
+
+#: includes/Admin/Assets.php:254
+msgid ""
+"You can see the whole post in the editor. Find the description part and "
+"change it to your preferences."
+msgstr ""
+"ניתן לראות את כל הפוסט בעורך. מצאו את חלק התיאור ושנו אותו לפי העדפתכם."
+
+#: includes/Admin/Assets.php:526
+#, fuzzy
+msgid ""
+"You haven’t added a domain to your website. Buy or connect one to give your "
+"site its own web address."
+msgstr ""
+"עדיין לא הוספת דומיין לאתר שלך. רכוש דומיין או חבר אותו לאתר כדי להעניק לאתר "
+"כתובת אינטרנט משלו."
+
+#: includes/Admin/Assets.php:212
+msgid ""
+"You need to purchase a domain for your website before the preview domain "
+"becomes inaccessible. Find a desired website name using a <a style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\" target=\"_blank\" "
+"href=\"https://hpanel.hostinger.com/domains/domain-checker\" >domain name "
+"searcher.</a >"
+msgstr ""
+"יש לרכוש דומיין עבור האתר שלכם לפני שדומיין התצוגה המקדימה נהיה לא-נגיש. "
+"מצאו לכם שם אתר בעזרת <a style=\"text-decoration:none; font-weight:bold; "
+"color:#673de6\" target=\"_blank\" href=\"https://hpanel.hostinger."
+"com/domains/domain-checker\" >כלי חיפוש שמות דומיין.</a >"
+
+#: includes/Admin/Assets.php:165
+#| msgid "You’ll love these great deals that were handpicked just for you."
+msgid "You'll love these great deals that were handpicked just for you."
+msgstr "בחרנו הטבות מדהימות במיוחד בשבילכם."
+
+#: includes/Admin/Assets.php:244
+#| msgid "You’re done setting up your online store!"
+msgid "You're done setting up your online store!"
+msgstr "סיימתם להגדיר את החנות המקוונת שלכם!"
+
+#: includes/Admin/Assets.php:183
+msgid "Your business email"
+msgstr "האימייל העסקי שלכם"
+
+#: includes/Admin/Assets.php:572
+#, fuzzy
+msgid ""
+"Your database has reached its size limit. Clean up unused data or upgrade "
+"your plan so your website can keep running smoothly."
+msgstr ""
+"מסד הנתונים שלך הגיע לגבול הגודל המותר. נקה נתונים שאינם בשימוש או שדרג את "
+"התוכנית שלך כדי שהאתר שלך יוכל להמשיך לפעול בצורה חלקה."
+
+#: includes/Admin/Assets.php:570
+#, fuzzy
+msgid ""
+"Your database is close to its size limit. Clean up unused data or upgrade "
+"your plan to avoid issues."
+msgstr ""
+"מסד הנתונים שלך מתקרב לגבול הגודל המותר. נקה נתונים שאינם בשימוש או שדרג את "
+"התוכנית שלך כדי למנוע בעיות."
+
+#: includes/Admin/Assets.php:500
+#, fuzzy
+msgid "Your domain"
+msgstr "הדומיין שלך"
+
+#: includes/Admin/Assets.php:548
+#, fuzzy
+msgid ""
+"Your domain can’t go live until you confirm your email address. Check your "
+"inbox and click the verification link we sent you."
+msgstr ""
+"הדומיין שלך לא יוכל לעלות לאוויר עד שתאשר את כתובת הדוא\"ל שלך. בדוק את תיבת "
+"הדואר הנכנס שלך ולחץ על קישור האימות ששלחנו לך."
+
+#: includes/Admin/Assets.php:550
+#, fuzzy
+msgid ""
+"Your domain can’t go live until you confirm your phone number. Follow the "
+"verification steps to finish setting it up."
+msgstr ""
+"הדומיין שלך לא יוכל לעלות לאוויר עד שתאשר את מספר הטלפון שלך. בצע את שלבי "
+"האימות כדי להשלים את ההגדרה."
+
+#: includes/Admin/Assets.php:546
+#, fuzzy
+msgid ""
+"Your domain expired and your website can no longer be reached at this "
+"address. Renew it to bring your site back online."
+msgstr ""
+"תוקף הדומיין שלך פג, וכעת לא ניתן לגשת לאתר שלך בכתובת זו. חידש את הרישום "
+"כדי להחזיר את האתר שלך לאוויר."
+
+#: includes/Admin/Assets.php:528
+#, fuzzy
+msgid ""
+"Your domain expired but can still be renewed at the normal price for a short "
+"time. Renew it now to keep your address and avoid losing it."
+msgstr ""
+"תוקף הדומיין שלך פג, אך עדיין ניתן לחדש אותו במחיר הרגיל למשך פרק זמן קצר. "
+"חידש אותו כעת כדי לשמור על הכתובת שלך ולמנוע את אובדנה."
+
+#: includes/Admin/Assets.php:531
+#, fuzzy
+msgid "Your domain expires soon"
+msgstr "תוקף הדומיין שלך יפוג בקרוב"
+
+#: includes/Admin/Assets.php:516
+#, fuzzy
+msgid ""
+"Your domain has been temporarily disabled, so your website can’t be reached. "
+"This usually happens when required details need to be confirmed. Contact "
+"support to get it reactivated."
+msgstr ""
+"הדומיין שלך הושבת באופן זמני, ולכן לא ניתן לגשת לאתר שלך. בדרך כלל זה קורה "
+"כאשר יש צורך לאמת פרטים נדרשים. פנה לשירות התמיכה כדי להפעיל אותו מחדש."
+
+#: includes/Admin/Assets.php:527 includes/Admin/Assets.php:545
+#, fuzzy
+msgid "Your domain has expired"
+msgstr "תוקף הדומיין שלך פג"
+
+#: includes/Admin/Assets.php:532
+#, fuzzy
+msgid ""
+"Your domain is about to expire. Renew it now to keep your website online and "
+"avoid any interruption."
+msgstr ""
+"תוקף הדומיין שלך עומד לפוג. חידש אותו כעת כדי שהאתר שלך יישאר מקוון ולמנוע "
+"כל הפרעה."
+
+#: includes/Admin/Assets.php:513
+#, fuzzy
+msgid "Your domain is active"
+msgstr "הדומיין שלך פעיל"
+
+#: includes/Admin/Assets.php:518
+#, fuzzy
+msgid ""
+"Your domain is registered with another provider and isn’t pointing to your "
+"website yet. Update its nameservers or DNS records to connect it."
+msgstr ""
+"הדומיין שלך רשום אצל ספק אחר ועדיין אינו מפנה לאתר שלך. עדכן את שרתי השמות "
+"או את רשומות ה-DNS שלו כדי לחבר אותו."
+
+#: includes/Admin/Assets.php:534
+#, fuzzy
+msgid ""
+"Your domain is registered with another provider. Transfer it to Hostinger to "
+"manage your domain and website in one place."
+msgstr ""
+"הדומיין שלך רשום אצל ספק אחר. העבר אותו ל-Hostinger כדי לנהל את הדומיין ואת "
+"האתר שלך במקום אחד."
+
+#: includes/Admin/Assets.php:514
+#, fuzzy
+msgid ""
+"Your domain is set up and pointing to your website. Visitors can reach your "
+"site at this address."
+msgstr ""
+"הדומיין שלך הוגדר והוא מפנה לאתר שלך. המבקרים יכולים לגשת לאתר שלך בכתובת זו."
+
+#: includes/Admin/Assets.php:515
+#, fuzzy
+msgid "Your domain is suspended"
+msgstr "הדומיין שלך הושעה"
+
+#: includes/Admin/Assets.php:520
+#, fuzzy
+msgid ""
+"Your domain isn’t pointing to this website yet. Finish connecting it so "
+"visitors can reach your site at this address."
+msgstr ""
+"הדומיין שלך עדיין לא מפנה לאתר זה. השלם את תהליך החיבור כדי שהמבקרים יוכלו "
+"לגשת לאתר שלך בכתובת זו."
+
+#: includes/Admin/Assets.php:529
+#, fuzzy
+msgid "Your domain needs to be restored"
+msgstr "יש לשחזר את הדומיין שלך"
+
+#: includes/Admin/Assets.php:542
+#, fuzzy
+msgid ""
+"Your domain registration needs a few more details from you to be completed. "
+"Finish the remaining steps to activate it."
+msgstr ""
+"כדי להשלים את רישום הדומיין שלך, נדרשים עוד כמה פרטים ממך. השלם את השלבים "
+"הנותרים כדי להפעיל אותו."
+
+#: includes/Admin/Assets.php:560
+#, fuzzy
+msgid ""
+"Your hosting plan expired and your website may go offline. Renew it now to "
+"bring your site back online and keep it running."
+msgstr ""
+"תוכנית האחסון שלך פקעה, והאתר שלך עלול לרדת מהרשת. חידש אותה כעת כדי להחזיר "
+"את האתר שלך לרשת ולהמשיך להפעיל אותו."
+
+#: includes/Admin/Assets.php:555
+#, fuzzy
+msgid "Your hosting plan expires in a few days"
+msgstr "תוכנית האחסון שלך תפוג בעוד מספר ימים"
+
+#: includes/Admin/Assets.php:556
+#, fuzzy
+msgid ""
+"Your hosting plan expires in just a few days. Renew it now so your website "
+"stays online without interruption."
+msgstr ""
+"תוכנית האחסון שלך תפוג בעוד מספר ימים בלבד. חידש אותה כעת כדי שהאתר שלך "
+"יישאר מקוון ללא הפרעה."
+
+#: includes/Admin/Assets.php:553
+#, fuzzy
+msgid "Your hosting plan expires soon"
+msgstr "תוכנית האחסון שלך עומדת לפוג בקרוב"
+
+#: includes/Admin/Assets.php:557
+#, fuzzy
+msgid "Your hosting plan expires very soon"
+msgstr "תוכנית האחסון שלך עומדת לפוג בקרוב מאוד"
+
+#: includes/Admin/Assets.php:559
+#, fuzzy
+msgid "Your hosting plan has expired"
+msgstr "תוכנית האחסון שלך פקעה"
+
+#: includes/Admin/Assets.php:558
+#, fuzzy
+msgid ""
+"Your hosting plan is about to expire and your website could go offline at "
+"any moment. Renew it now to keep your site running."
+msgstr ""
+"תוכנית האחסון שלך עומדת לפוג, והאתר שלך עלול לרדת מהרשת בכל רגע. חידש אותה "
+"כעת כדי שהאתר ימשיך לפעול."
+
+#: includes/Admin/Assets.php:573
+#, fuzzy
+msgid "Your hosting plan is active"
+msgstr "חבילת האחסון שלך פעילה"
+
+#: includes/Admin/Assets.php:554
+#, fuzzy
+msgid ""
+"Your hosting plan is approaching its renewal date. Renew it now to keep your "
+"website online and avoid any interruption."
+msgstr ""
+"תוכנית האחסון שלך מתקרבת למועד החידוש. חידש אותה כעת כדי שהאתר שלך יישאר "
+"באוויר ולמנוע כל הפרעה."
+
+#: includes/Admin/Assets.php:574
+#, fuzzy
+msgid "Your hosting plan is running normally. No action is needed right now."
+msgstr "חבילת האחסון שלכם פועלת כרגיל. אין צורך לנקוט בפעולה כלשהי כרגע."
+
+#: includes/Admin/Assets.php:188 includes/Admin/Assets.php:229
+msgid "Your progress"
+msgstr "ההתקדמות שלכם"
+
+#: includes/Admin/Assets.php:182
+msgid "Your store name"
+msgstr "שם החנות שלכם"
+
+#: includes/Admin/Assets.php:494
+#, fuzzy
+msgid "Your website"
+msgstr "האתר שלך"
+
+#: includes/Admin/Assets.php:568
+#, fuzzy
+msgid ""
+"Your website has reached its file limit. Remove unused files or upgrade your "
+"plan so new files can be added."
+msgstr ""
+"האתר שלך הגיע למגבלת הקבצים. הסר קבצים שאינם בשימוש או שדרג את החבילה שלך "
+"כדי שתוכל להוסיף קבצים חדשים."
+
+#: includes/Admin/Assets.php:564
+#, fuzzy
+msgid ""
+"Your website has used all available storage. Free up space or upgrade your "
+"plan so new files can be saved."
+msgstr ""
+"האתר שלך ניצל את כל שטח האחסון הזמין. פנה שטח או שדרג את התוכנית שלך כדי "
+"שניתן יהיה לשמור קבצים חדשים."
+
+#: includes/Admin/Assets.php:211
+msgid ""
+"Your website is already published and can be accessed using Hostinger free "
+"temporary subdomain right now. Here is the current URL of your website:"
+msgstr ""
+"האתר שלכם כבר הושק וניתן לגשת אליו באמצעות תת-דומיין זמני בחינם של Hostinger "
+"כבר עכשיו. הנה ה-URL הנוכחי של האתר שלכם:"
+
+#: includes/Admin/Assets.php:566
+#, fuzzy
+msgid ""
+"Your website is close to its file limit. Remove unused files or upgrade your "
+"plan to stay within the limit."
+msgstr ""
+"האתר שלך מתקרב למגבלת הקבצים. הסר קבצים שאינם בשימוש או שדרג את התוכנית שלך "
+"כדי להישאר בגבולות המגבלה."
+
+#: includes/Admin/Assets.php:562
+#, fuzzy
+msgid ""
+"Your website is close to its storage limit. Free up space or upgrade your "
+"plan to keep everything running smoothly."
+msgstr ""
+"האתר שלך מתקרב לגבול שטח האחסון. פנה שטח אחסון או שדרג את החבילה שלך כדי "
+"להבטיח שהכל ימשיך לפעול כרגיל."
+
+#: includes/Admin/Assets.php:522
+#, fuzzy
+msgid ""
+"Your website is live on a temporary address for now. Connect your own domain "
+"to give your site a permanent web address."
+msgstr ""
+"האתר שלך פועל כרגע בכתובת זמנית. חבר את הדומיין שלך כדי להקצות לאתר כתובת "
+"אינטרנט קבועה."
+
+#: includes/Admin/Assets.php:209
+msgid "👋 Welcome to WordPress"
+msgstr "👋ברוכים הבאים ל-WordPress"

@@ -1,0 +1,2731 @@
+# Copyright (C) 2024 Hostinger
+# This file is distributed under the GPL v3.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hostinger Easy Onboarding 2.0.45\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hostinger-easy-"
+"onboarding\n"
+"Last-Translator: \n"
+"Language-Team: Korean\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-12-03T07:13:05+00:00\n"
+"PO-Revision-Date: 2026-12-09 10:54+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: hostinger-easy-onboarding\n"
+"Language: ko_KR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Loco-Version: 2.8.4; wp-7.0; php-8.2.30"
+
+#: includes/Admin/Assets.php:202
+msgid ""
+" Learn how to connect your domain to Hostinger by watching this tutorial on "
+"YouTube for a step-by-step guide:"
+msgstr " 단계별 가이드가 담긴 유튜브 튜토리얼을 통해 도메인을 호스팅어에 연결하는 방법을 알아보세요:"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:66
+msgid " Please refresh the page and try again."
+msgstr " 페이지를 새로고침하고 다시 시도하세요."
+
+#. translators: %s plugin slug
+#: includes/Rest/StepRoutes.php:200
+#, php-format
+msgid "%s is already active"
+msgstr "%s가 이미 활성화되었습니다"
+
+#. translators: %s field name that is missing
+#: includes/Rest/StepRoutes.php:85 includes/Rest/StepRoutes.php:90
+#: includes/Rest/StepRoutes.php:172 includes/Rest/StepRoutes.php:241
+#: includes/Rest/WooRoutes.php:39 includes/WooCommerce/SetupHandler.php:34
+#: includes/WooCommerce/SetupHandler.php:44
+#, php-format
+msgid "%s missing or empty"
+msgstr "%s 항목이 누락되었거나 비어 있음"
+
+#: includes/Admin/Assets.php:288
+msgid "(Credit/Debit card)"
+msgstr "(신용/직불 카드)"
+
+#: includes/Admin/Assets.php:234
+msgid ""
+"<strong>Almost there!</strong> Just a few more steps to get your site ready "
+"for online success."
+msgstr ""
+"<strong>거의 다 왔습니다! </strong> 이제 몇 단계만 더 거치면 온라인에서 성공할 수 있는 사이트를 준비할 수 있습니다."
+
+#: includes/Admin/Assets.php:326
+msgid ""
+"<strong>Use built-in payment methods</strong> - no extra plugins needed."
+msgstr "<strong>기본 제공 결제 수단 사용</strong> - 추가 플러그인이 필요 없습니다."
+
+#: includes/Admin/Assets.php:325
+msgid ""
+"<strong>Use built-in shipping methods</strong> - no extra plugins needed."
+msgstr "<strong>기본 제공 배송 방법 사용</strong> - 추가 플러그인이 필요하지 않습니다."
+
+#: includes/Admin/Assets.php:310
+msgid "A minimum order amount"
+msgstr "최소 주문 금액"
+
+#: includes/Admin/Assets.php:313
+msgid "A minimum order amount AND coupon"
+msgstr "최소 주문 금액 및 쿠폰"
+
+#: includes/Admin/Assets.php:312
+msgid "A minimum order amount OR coupon"
+msgstr "최소 주문 금액 또는 쿠폰"
+
+#: includes/Admin/Assets.php:311
+msgid "A valid free shipping coupon"
+msgstr "유효한 무료 배송 쿠폰"
+
+#: includes/Admin/Onboarding/PluginManager.php:30
+msgid "Accept payments via credit card. Manage transactions within WordPress."
+msgstr "신용카드를 통한 결제 수락. 워드프레스 내에서 거래를 관리합니다."
+
+#: includes/Admin/Assets.php:263
+msgid "Access site identity and edit title"
+msgstr "사이트 ID 액세스 및 제목 편집"
+
+#: includes/Errors.php:14
+msgid "Action Failed. Try again or contact support. Apologies."
+msgstr "작업이 실패했습니다. 다시 시도하거나 지원팀에 문의하세요. 죄송합니다."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:44
+msgid "Actions"
+msgstr "작업"
+
+#: includes/Admin/Assets.php:278
+msgid "Activate"
+msgstr "활성화"
+
+#: includes/Admin/Assets.php:440
+#, fuzzy
+msgid "Activate Hostinger Agent"
+msgstr "Hostinger 에이전트 활성화"
+
+#: includes/Admin/Assets.php:433
+#, fuzzy
+msgid "Activate me, so I can help you:"
+msgstr "저를 활성화해 주세요. 그래야 제가 도와드릴 수 있습니다:"
+
+#: includes/Admin/Assets.php:163
+msgid "Activate plugin"
+msgstr "플러그인 활성화"
+
+#: includes/Admin/Assets.php:376
+msgid "Active"
+msgstr "활성화"
+
+#: includes/Admin/Assets.php:488
+#, fuzzy
+msgid "Active theme"
+msgstr "현재 적용된 테마"
+
+#: includes/Admin/Assets.php:267
+msgid "Add"
+msgstr "추가"
+
+#: includes/Admin/Onboarding/Onboarding.php:417
+msgid "Add a domain"
+msgstr "도메인 추가"
+
+#: includes/Admin/Assets.php:218 includes/Admin/Assets.php:265
+msgid "Add a new page"
+msgstr "새 페이지 추가"
+
+#: includes/Admin/Assets.php:460
+#, fuzzy
+msgid "Add a new page to my WordPress website"
+msgstr "내 워드프레스 웹사이트에 새 페이지 추가하기"
+
+#: includes/Admin/Assets.php:468
+#, fuzzy
+msgid "Add a new post to my WordPress website"
+msgstr "내 워드프레스 웹사이트에 새 게시글 추가하기"
+
+#: includes/Admin/Assets.php:477
+#, fuzzy
+msgid "Add a product"
+msgstr "상품 추가하기"
+
+#: includes/Admin/Assets.php:479
+#, fuzzy
+msgid "Add a product category"
+msgstr "상품 카테고리 추가하기"
+
+#: includes/Admin/Assets.php:280
+msgid "Add a title"
+msgstr "제목 추가"
+
+#: includes/Admin/Assets.php:438
+msgid "Add and manage WooCommerce products"
+msgstr "WooCommerce 제품 추가 및 관리"
+
+#: includes/Admin/Assets.php:467
+#, fuzzy
+msgid "Add blog post"
+msgstr "블로그 글 추가하기"
+
+#: includes/Admin/Assets.php:328
+msgid "Add content"
+msgstr "콘텐츠 추가"
+
+#: includes/Admin/Onboarding/Onboarding.php:419
+msgid "Add domain"
+msgstr "도메인 추가"
+
+#: includes/Admin/Assets.php:266
+msgid "Add plugin"
+msgstr "플러그인 추가"
+
+#: includes/Admin/Assets.php:413
+msgid "Add plugins to your site"
+msgstr "사이트에 플러그인 추가"
+
+#: includes/Admin/Onboarding/Onboarding.php:569
+msgid "Add product"
+msgstr "제품 추가"
+
+#: includes/Admin/Assets.php:319
+msgid "Add shipping method"
+msgstr "배송 방법 추가"
+
+#: includes/Admin/Onboarding/Onboarding.php:541
+msgid "Add store details"
+msgstr "스토어 세부 정보 추가"
+
+#: includes/Admin/Assets.php:327
+msgid ""
+"Add the title of the page, for example, About. Click the Add Title text to "
+"open the text box where you will add your title. The title of your page "
+"should be descriptive of the information the page will have."
+msgstr ""
+"페이지의 제목을 추가합니다(예: 소개). 제목 텍스트 추가를 클릭하여 제목을 추가할 텍스트 상자를 엽니다. 페이지 제목은 페이지에 포함될 "
+"정보를 설명할 수 있어야 합니다."
+
+#: includes/Admin/Assets.php:459
+#, fuzzy
+msgid "Add WordPress page"
+msgstr "워드프레스 페이지 추가"
+
+#: includes/Admin/Assets.php:191
+msgid "Add your first product"
+msgstr "첫 번째 제품 추가"
+
+#: includes/Admin/Assets.php:192 includes/Admin/Onboarding/Onboarding.php:565
+msgid "Add your first product or service"
+msgstr "첫 번째 제품 또는 서비스 추가"
+
+#: includes/Admin/Assets.php:268
+msgid "Added"
+msgstr "추가됨"
+
+#: includes/Admin/Assets.php:207
+msgid ""
+"Adding a logo is a great way to personalize a website or add branding "
+"information. You can use your existing logo or create a new one using the <a "
+"href=\"https://logo.hostinger.com/?ref=wordpress-onboarding\" style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\">AI Logo Maker.</a>"
+msgstr ""
+"로고를 추가하는 것은 웹사이트를 개인화하거나 브랜딩 정보를 추가할 수 있는 좋은 방법입니다. 기존 로고를 사용하거나 <a "
+"href=\"https://logo.hostinger.com/?ref=wordpress-onboarding\" style=\"text-"
+"decoration:none; font-weight:굵게; color:#673de6\">AI 로고 메이커를 사용하여 새 로고를 만들 수 "
+"있습니다.\"</a>"
+
+#: includes/Admin/Onboarding/PluginManager.php:70
+msgid "Adds Correios shipping methods to your WooCommerce store."
+msgstr "우커머스 스토어에 Correios 배송 방법을 추가합니다."
+
+#: includes/Admin/Onboarding/PluginManager.php:48
+msgid ""
+"Adiciona PagSeguro como meio de pagamento (com desconto nas taxas oficiais)."
+msgstr "PagSeguro를 결제 수단으로 추가합니다(사무실 세금에서 제외됨)."
+
+#: includes/Admin/Assets.php:457
+#, fuzzy
+msgid "Afternoon. Good time to check in on your site."
+msgstr "안녕하세요. 사이트를 둘러보기에 딱 좋은 시간이에요."
+
+#: includes/Admin/Assets.php:300
+msgid "Allow customers to pick up orders themselves."
+msgstr "고객이 직접 주문을 수령할 수 있도록 허용합니다."
+
+#: includes/Admin/Onboarding/PluginManager.php:39
+msgid ""
+"Amazon Pay is embedded directly into your existing web site, and all the "
+"buyer interactions with Amazon Pay and Login with Amazon take place in "
+"embedded widgets so that the buyer never leaves your site. "
+msgstr ""
+"Amazon Pay는 기존 웹사이트에 직접 임베드되며, 구매자가 사이트를 떠나지 않도록 임베드된 위젯에서 Amazon Pay 및 "
+"Login with Amazon과의 모든 구매자와의 상호 작용이 이루어집니다."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:106
+msgid "An error occurred while deleting the page."
+msgstr "페이지를 삭제하는 동안 오류가 발생했습니다."
+
+#: includes/Errors.php:17
+msgid "An unexpected error occurred. Please try again or contact support."
+msgstr "예기치 않은 오류가 발생했습니다. 다시 시도하거나 지원팀에 문의하세요."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:76
+msgid "An unexpected error occurred. Please try again."
+msgstr "예기치 않은 오류가 발생했습니다. 다시 시도해 주세요."
+
+#: includes/Admin/Assets.php:504
+#, fuzzy
+msgid "Another Hostinger account"
+msgstr "또 다른 Hostinger 계정"
+
+#: includes/Admin/Onboarding/PluginManager.php:83
+msgid ""
+"Anteraja Plugin is a WordPress plugin for WooCommerce for integrate Anteraja"
+msgstr "Anteraja 플러그인은 Anteraja를 통합하기 위한 WooCommerce용 워드프레스 플러그인입니다"
+
+#: includes/Admin/Assets.php:410
+msgid "Apply minimum order rule before discount"
+msgstr "할인 전 최소 주문 규칙 적용"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:31
+msgid "Are you sure you want to delete this page?"
+msgstr "이 페이지를 삭제하시겠습니까?"
+
+#: includes/Admin/Assets.php:336
+msgid "Are you sure?"
+msgstr "정말 진행할까요?"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:81
+msgid "Attention:"
+msgstr "주의:"
+
+#: includes/Admin/Assets.php:281
+msgid "Back"
+msgstr "뒤로"
+
+#: includes/Admin/Hooks.php:577
+#, fuzzy
+msgid "Back to Hub"
+msgstr "허브로 돌아가기"
+
+#: includes/Admin/Assets.php:338
+msgid ""
+"Before publishing, you can preview your created page by clicking on the "
+"Preview button. If you are happy with the result, click the Publish button."
+msgstr "게시하기 전에 미리보기 버튼을 클릭하여 생성한 페이지를 미리 볼 수 있습니다. 결과가 마음에 들면 게시 버튼을 클릭합니다."
+
+#: includes/Admin/Assets.php:392
+msgid "Being reviewed"
+msgstr "검토 중"
+
+#: includes/Admin/Assets.php:399
+msgid "Buy domain"
+msgstr "도메인 구매"
+
+#: includes/Admin/Assets.php:217 gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:70
+msgid "Cancel"
+msgstr "취소"
+
+#: includes/Admin/Assets.php:291
+msgid "Cash on delivery"
+msgstr "CoD"
+
+#: includes/Admin/Assets.php:298
+msgid "Charge a fixed rate for shipping regardless of the order."
+msgstr "주문에 관계없이 고정 요금으로 배송비를 청구합니다."
+
+#: includes/Admin/Assets.php:397
+msgid "Check guide"
+msgstr "가이드 확인"
+
+#: includes/Admin/Assets.php:543
+#, fuzzy
+msgid "Checking your domain"
+msgstr "도메인 확인하기"
+
+#: includes/Rest/WelcomeRoutes.php:66
+msgid "Choice parameter missing or empty"
+msgstr "선택 매개변수 누락 또는 비어 있음"
+
+#: includes/Rest/WelcomeRoutes.php:94
+msgid "Choice parameter missing or invalid"
+msgstr "선택 매개변수 누락 또는 유효하지 않음"
+
+#: includes/Admin/Assets.php:186 includes/Admin/Onboarding/Onboarding.php:616
+msgid ""
+"Choose the ways you'd like to ship orders to customers. You can always add "
+"others later."
+msgstr "고객에게 주문을 배송할 방법을 선택합니다. 나중에 언제든지 다른 방법을 추가할 수 있습니다."
+
+#: includes/Admin/Onboarding/Onboarding.php:643
+#, fuzzy
+msgid "Claim a free business email"
+msgstr "무료 비즈니스 이메일 신청하기"
+
+#: includes/Admin/Onboarding/Onboarding.php:661
+#, fuzzy
+msgid "Claim now"
+msgstr "지금 신청하기"
+
+#: includes/Admin/Onboarding/Onboarding.php:382
+msgid ""
+"Collect emails from forms on your site and start sending on-brand email "
+"campaigns with Hostinger Reach – all powered by AI."
+msgstr "사이트의 양식에서 이메일을 수집하고 AI로 구동되는 Hostinger Reach로 브랜드 이메일 캠페인을 시작하세요."
+
+#: includes/Admin/Assets.php:161
+msgid ""
+"Collect emails from forms on your site and start sending on-brand email "
+"campaigns, powered by AI. Start free."
+msgstr "사이트의 양식에서 이메일을 수집하고 AI 기반의 브랜드 이메일 캠페인을 전송하세요. 무료로 시작하세요."
+
+#: includes/Admin/Assets.php:230
+msgid "Complete"
+msgstr "완료"
+
+#: includes/Admin/Assets.php:428
+#, fuzzy
+#| msgid "Completed!"
+msgid "Completed"
+msgstr "완료!"
+
+#: includes/Admin/Assets.php:235
+msgid "Completed steps"
+msgstr "완료된 단계"
+
+#: includes/Admin/Assets.php:269
+msgid "Configure"
+msgstr "구성"
+
+#: includes/Admin/Onboarding/PluginManager.php:33
+msgid ""
+"Configure the payment options and accept payments with cards, ticket and "
+"money of Mercado Pago account."
+msgstr "결제 옵션을 구성하고 카드, 티켓, 메르카도 파고 계정의 현금으로 결제를 수락합니다."
+
+#: includes/Admin/Assets.php:442
+#, fuzzy
+msgid "Confirm"
+msgstr "확인"
+
+#: includes/Admin/Assets.php:418
+msgid "conflicts with"
+msgstr "다음과 충돌함:"
+
+#: includes/Admin/Hooks.php:588
+msgid "Congrats, you have connected WooPayments!"
+msgstr "축하합니다, WooPayments를 연결하셨습니다!"
+
+#: includes/Admin/Assets.php:231
+msgid "Congrats, you're ready to show off your site!"
+msgstr "축하합니다, 사이트를 자랑할 준비가 되었습니다!"
+
+#: includes/Admin/Hooks.php:581
+msgid "Congrats, you’re ready to show off your site!"
+msgstr "축하합니다, 사이트를 자랑할 준비가 되었습니다!"
+
+#: includes/Admin/Assets.php:270
+msgid "Connect"
+msgstr "연결"
+
+#: includes/Admin/Onboarding/Onboarding.php:472
+#, fuzzy
+msgid "Connect affiliate account"
+msgstr "제휴 계정 연결"
+
+#: includes/Admin/Assets.php:398
+msgid "Connect domain"
+msgstr "도메인 연결"
+
+#: includes/Admin/Assets.php:247
+msgid "Connect domain now"
+msgstr "지금 도메인 연결"
+
+#: includes/Admin/Onboarding/Onboarding.php:384
+#, fuzzy
+msgid "Connect to Reach"
+msgstr "Reach에 연결"
+
+#: includes/Admin/Assets.php:277 includes/Admin/Onboarding/WelcomeCards.php:29
+msgid ""
+"Connect your <strong>Amazon Associate</strong> account to fetch API details."
+msgstr "Amazon Associate 계정을 연결하여 API 세부 정보를 가져옵니다."
+
+#: includes/Admin/Onboarding/Onboarding.php:468
+#, fuzzy
+msgid "Connect your affiliate account"
+msgstr "제휴 계정을 연결하세요"
+
+#: includes/Admin/Assets.php:219
+msgid "Connect your domain"
+msgstr "도메인 연결"
+
+#: includes/Admin/Assets.php:337 includes/Admin/Onboarding/Onboarding.php:666
+#: includes/Admin/Onboarding/Onboarding.php:716
+msgid "Connect your domain first"
+msgstr "먼저 도메인을 연결하세요"
+
+#: includes/Admin/Assets.php:197 includes/Admin/Assets.php:200
+#: includes/Admin/Assets.php:341
+msgid "Connect your domain to Hostinger"
+msgstr "도메인을 호스팅어에 연결"
+
+#: includes/Admin/Onboarding/Onboarding.php:422
+msgid "Connected a domain"
+msgstr "도메인 연결"
+
+#: includes/Admin/Assets.php:329
+msgid ""
+"Content can be anything you wish, for example, text, images, videos, tables, "
+"and lots more. Click on a plus sign and choose any block you want to add to "
+"the page."
+msgstr ""
+"콘텐츠는 텍스트, 이미지, 동영상, 표 등 원하는 모든 것이 될 수 있습니다. 더하기 기호를 클릭하고 페이지에 추가할 블록을 선택합니다."
+
+#: includes/Admin/Assets.php:174 includes/Admin/Assets.php:411
+msgid "Continue"
+msgstr "계속"
+
+#: includes/Admin/Hooks.php:576
+#, fuzzy
+msgid "Continue setting up your site in Hostinger Hub"
+msgstr "Hostinger Hub에서 사이트 설정을 계속 진행하세요"
+
+#: includes/Admin/Assets.php:333 includes/Admin/Hooks.php:571
+#: includes/Admin/Hooks.php:591
+msgid "Continue setup"
+msgstr "설정 계속"
+
+#: includes/Admin/Assets.php:220
+msgid "Create a logo"
+msgstr "로고 생성"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/CreatePageButton.js:23
+msgid "Create a new Page"
+msgstr "새 페이지 만들기"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/CreatePageButton.js:26
+msgid "Create a new page"
+msgstr "새 페이지 만들기"
+
+#: includes/Admin/Assets.php:480
+#, fuzzy
+msgid "Create a new WooCommerce product category for my store"
+msgstr "내 스토어에 새로운 WooCommerce 상품 카테고리 만들기"
+
+#: includes/Admin/Assets.php:478
+#, fuzzy
+msgid "Create a new WooCommerce product for my store"
+msgstr "내 스토어에 새로운 WooCommerce 상품을 생성하기"
+
+#: includes/Admin/Assets.php:285
+msgid "Create a website with AI"
+msgstr "AI로 웹사이트 만들기"
+
+#: includes/Admin/Onboarding/PluginManager.php:67
+msgid ""
+"Create additional shipment methods in WooCommerce and enable pricing based "
+"on cart weight or total."
+msgstr "WooCommerce에서 추가 배송 방법을 생성하고 카트 무게 또는 총액을 기준으로 가격을 책정할 수 있습니다."
+
+#: includes/Admin/Onboarding/Onboarding.php:190
+#, fuzzy
+msgid "Create again"
+msgstr "다시 만들기"
+
+#: includes/Admin/Assets.php:435
+msgid "Create and edit pages or posts"
+msgstr "페이지 또는 글 만들기 및 편집"
+
+#: includes/Admin/Onboarding/PluginManager.php:79
+msgid "Create Chronopost & Mondial relay shipping labels and send them easily."
+msgstr "크로노포스트 및 몬디알 릴레이 배송 라벨을 생성하여 간편하게 발송하세요."
+
+#: includes/Admin/Onboarding/Onboarding.php:196
+#: includes/Admin/Onboarding/Onboarding.php:201
+#, fuzzy
+#| msgid "Create a site with AI"
+msgid "Create new site with AI"
+msgstr "AI로 사이트 생성"
+
+#: includes/Admin/Onboarding/Onboarding.php:185
+msgid "Create site with AI"
+msgstr "AI로 사이트 생성"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:59
+msgid "Current page"
+msgstr "현재 페이지"
+
+#: includes/Admin/Assets.php:303
+#| msgid "Current page"
+msgid "Current zone"
+msgstr "현재 페이지"
+
+#: includes/Admin/Assets.php:232
+msgid "Customize the way your site looks and start welcoming visitors."
+msgstr "사이트 디자인을 맞춤화하고 방문자를 맞이하세요."
+
+#: includes/Admin/Assets.php:445
+#, fuzzy
+msgid "Dashboard"
+msgstr "대시보드"
+
+#: includes/Admin/Assets.php:383 includes/Admin/Assets.php:569
+msgid "Database limit almost reached"
+msgstr "데이터베이스 한도에 거의 도달"
+
+#: includes/Admin/Assets.php:384 includes/Admin/Assets.php:571
+msgid "Database limit reached"
+msgstr "데이터베이스 한도에 도달"
+
+#: includes/Admin/Assets.php:512
+#, fuzzy
+msgid "Databases"
+msgstr "데이터베이스"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:123
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:125
+msgid "Delete page"
+msgstr "페이지 삭제"
+
+#: includes/Admin/Assets.php:415
+msgid "Deselect all"
+msgstr "모두 선택 해제"
+
+#: includes/Admin/Assets.php:644
+msgid "Digital products"
+msgstr "디지털 제품"
+
+#: includes/Admin/Assets.php:293
+msgid "Direct bank transfer"
+msgstr "은행 직접 송금"
+
+#: includes/Admin/Assets.php:453
+#, fuzzy
+msgid "Discover"
+msgstr "발견하기"
+
+#: includes/Admin/Assets.php:379
+msgid "Disk usage limit almost reached"
+msgstr "디스크 사용량 제한에 거의 도달"
+
+#: includes/Admin/Assets.php:380
+msgid "Disk usage limit reached"
+msgstr "디스크 사용량 제한에 도달"
+
+#: includes/Admin/Assets.php:271
+msgid "Dismiss"
+msgstr "해지"
+
+#: includes/Admin/Assets.php:447
+#, fuzzy
+msgid "Dismiss suggestion"
+msgstr "제안 무시하기"
+
+#: includes/Admin/Surveys.php:39
+msgid "Do you have any comments/suggestions to improve our AI tools?"
+msgstr "AI 도구를 개선하기 위한 의견이나 제안이 있으신가요?"
+
+#: includes/Admin/Surveys.php:32
+msgid ""
+"Do you have any comments/suggestions to improve our WooCommerce onboarding?"
+msgstr "우커머스 온보딩을 개선하기 위한 의견이나 제안이 있으신가요?"
+
+#: includes/Admin/Onboarding/PluginManager.php:59
+msgid ""
+"DOKU plugin offers a seamless, secure payment solution allowing your "
+"customers to choose from various payment methods and complete transactions "
+"directly on your WooCommerce store."
+msgstr ""
+"DOKU 플러그인은 원활하고 안전한 결제 솔루션을 제공하여 고객이 다양한 결제 방법 중에서 선택하고 WooCommerce 스토어에서 직접 "
+"거래를 완료할 수 있도록 합니다."
+
+#: includes/Admin/Assets.php:385 includes/Admin/Assets.php:498
+msgid "Domain"
+msgstr "도메인"
+
+#: includes/Admin/Assets.php:501
+#, fuzzy
+msgid "Domain address"
+msgstr "도메인 주소"
+
+#: includes/Admin/Assets.php:402
+msgid "Domain needs setup"
+msgstr "도메인 설정 필요"
+
+#: includes/Admin/Assets.php:517 includes/Admin/Assets.php:519
+#, fuzzy
+msgid "Domain not connected yet"
+msgstr "도메인이 아직 연결되지 않았습니다."
+
+#: includes/Admin/Assets.php:343
+msgid ""
+"Domain propagation can take up to 24 hours. Your domain will propagate "
+"automatically, and you don't need to take any action during this time."
+msgstr ""
+"도메인 전파에는 최대 24시간이 걸릴 수 있습니다. 도메인은 자동으로 전파되며 이 기간 동안에는 아무런 조치를 취할 필요가 없습니다."
+
+#: includes/Admin/Assets.php:533
+#, fuzzy
+msgid "Domain registered with another provider"
+msgstr "다른 업체에 등록된 도메인"
+
+#: includes/Admin/Assets.php:537
+#, fuzzy
+msgid "Domain registration failed"
+msgstr "도메인 등록에 실패했습니다."
+
+#: includes/Admin/Assets.php:551
+#, fuzzy
+msgid "Domain status unavailable"
+msgstr "도메인 상태를 확인할 수 없음"
+
+#: includes/Admin/Onboarding/PluginManager.php:60
+msgid ""
+"Duitku Payment Gateway integrates with your WooCommerce store and lets you "
+"accept those payments through our payment gateway."
+msgstr ""
+"Duitku Payment Gateway는 WooCommerce 스토어와 통합되어 결제 게이트웨이를 통해 결제를 수락할 수 있습니다."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:19
+msgid "Edit"
+msgstr "편집"
+
+#: includes/Admin/Assets.php:259
+msgid "Edit an image"
+msgstr "이미지 편집"
+
+#: includes/Admin/Assets.php:253
+msgid "Edit description"
+msgstr "설명 수정"
+
+#: includes/Hooks.php:341
+msgid "Edit Home Page"
+msgstr "홈페이지 편집"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:12
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:14
+msgid "Edit Page"
+msgstr "페이지 편집"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/index.js:139
+#: gutenberg/edit-pages-panel/src/index.js:145
+msgid "Edit Pages"
+msgstr "페이지 편집"
+
+#: includes/Admin/Assets.php:251
+msgid "Edit post"
+msgstr "게시물 수정"
+
+#: includes/Admin/Assets.php:214
+msgid "Edit post description"
+msgstr "게시물 설명 수정"
+
+#: includes/Admin/Assets.php:240 includes/Admin/Assets.php:370
+#: includes/Hooks.php:308
+msgid "Edit site"
+msgstr "사이트 편집"
+
+#: includes/Admin/Assets.php:216
+msgid "Edit site title"
+msgstr "사이트 제목 편집"
+
+#: includes/Admin/Assets.php:496
+#, fuzzy
+msgid "Edit website"
+msgstr "웹사이트 편집"
+
+#: includes/Admin/Onboarding/Onboarding.php:356
+#, fuzzy
+msgid "Enhance your website with plugins"
+msgstr "플러그인으로 웹사이트 향상"
+
+#: includes/Admin/Assets.php:228
+msgid ""
+"Enter your store details so we can help you set up your online store faster."
+msgstr "스토어 세부 정보를 입력하면 온라인 스토어를 더 빠르게 설정할 수 있도록 도와드립니다."
+
+#: includes/Admin/Onboarding/PluginManager.php:82
+#| msgid ""
+#| "Epeken All Kurir Plugin is a wordpress plugin for woocommerce to enable "
+#| "shipping methods featuring many shipping companies in Indonesia for "
+#| "Indonesia e-commerce."
+msgid ""
+"Epeken All Kurir Plugin is a WordPress plugin for woocommerce to enable "
+"shipping methods featuring many shipping companies in Indonesia for "
+"Indonesia e-commerce."
+msgstr ""
+"Epeken All Kurir 플러그인은 인도네시아 이커머스를 위해 인도네시아의 많은 배송업체가 참여하는 배송 방법을 지원하는 우커머스용 "
+"워드프레스 플러그인입니다."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:46
+msgid "Error:"
+msgstr "오류:"
+
+#: includes/Admin/Assets.php:458
+#, fuzzy
+msgid "Evening. Good time to check in on your site."
+msgstr "저녁이네요. 사이트를 둘러보기에 딱 좋은 시간이에요."
+
+#: includes/Admin/Onboarding/Onboarding.php:426
+msgid ""
+"Every website needs a domain that makes it easy to access and remember. Get "
+"yours in just a few clicks."
+msgstr "모든 웹사이트에는 쉽게 액세스하고 기억할 수 있는 도메인이 필요합니다. 클릭 몇 번으로 도메인을 확보하세요."
+
+#: includes/Admin/Assets.php:178
+msgid ""
+"Expand your audience with the help of Omnisend. Create email campaigns that "
+"drive sales."
+msgstr "옴니센드의 도움으로 잠재고객을 확장하세요. 판매를 촉진하는 이메일 캠페인을 생성하세요."
+
+#: includes/Admin/Assets.php:502
+#, fuzzy
+msgid "Expiration date"
+msgstr "유효기간"
+
+#: includes/Admin/Assets.php:375
+msgid "Expired"
+msgstr "만료됨"
+
+#: includes/Admin/Assets.php:374
+msgid "Expires on"
+msgstr "만료일"
+
+#: includes/Admin/Onboarding/PluginManager.php:45
+msgid "Extends WooCommerce with a RedSys gateway."
+msgstr "RedSys 게이트웨이로 WooCommerce를 확장합니다."
+
+#: includes/Rest/StepRoutes.php:379
+msgid "Failed to download theme."
+msgstr "테마를 다운로드하지 못했습니다."
+
+#: includes/Rest/StepRoutes.php:395
+msgid "Failed to install theme."
+msgstr "테마를 설치하지 못했습니다."
+
+#: includes/Admin/Assets.php:381 includes/Admin/Assets.php:565
+#, fuzzy
+msgid "File limit almost reached"
+msgstr "파일 용량 한도에 거의 도달했습니다"
+
+#: includes/Admin/Assets.php:382 includes/Admin/Assets.php:567
+#, fuzzy
+msgid "File limit reached"
+msgstr "파일 제한에 도달했습니다"
+
+#: includes/Admin/Assets.php:511
+#, fuzzy
+msgid "Files"
+msgstr "파일"
+
+#: includes/Admin/Assets.php:352
+msgid "Find the answers you need in our Knowledge Base"
+msgstr "기술 자료에서 필요한 답변을 찾아보세요"
+
+#: includes/Admin/Assets.php:255
+msgid "Find the Media page"
+msgstr "미디어 페이지 찾기"
+
+#: includes/Admin/Assets.php:316
+msgid "Finish"
+msgstr "완료"
+
+#: includes/Admin/Assets.php:541
+#, fuzzy
+msgid "Finish registering your domain"
+msgstr "도메인 등록을 완료하세요"
+
+#: includes/Admin/Assets.php:395
+msgid "Finish registration"
+msgstr "등록 완료"
+
+#: includes/Admin/Elementor/Assets.php:47
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/StoreSetupButton.js:26
+msgid "Finish Setup"
+msgstr "설정 완료"
+
+#: includes/Admin/Assets.php:297
+msgid "Flat rate"
+msgstr "정액 요금"
+
+#: includes/Admin/Assets.php:367
+msgid "Follow these steps to complete your setup"
+msgstr "설정을 완료하려면 다음 단계를 따르세요"
+
+#: includes/Admin/Assets.php:295
+msgid "Free shipping"
+msgstr "무료 배송"
+
+#: includes/Admin/Assets.php:296
+msgid "Free shipping is a great way to increase conversions."
+msgstr "무료 배송은 전환율을 높일 수 있는 좋은 방법입니다."
+
+#: includes/Admin/Assets.php:305
+msgid "Free shipping requires"
+msgstr "무료 배송에는 다음이 필요합니다"
+
+#: includes/Admin/Menu.php:115 includes/Admin/Menu.php:116
+msgid "Full Screen Onboarding"
+msgstr "전체 화면 온보딩"
+
+#: includes/Admin/Assets.php:272
+msgid "Generate content"
+msgstr "콘텐츠 생성"
+
+#: includes/Admin/Assets.php:274 includes/Admin/Onboarding/WelcomeCards.php:37
+msgid "Generate content with AI"
+msgstr "AI로 콘텐츠 생성"
+
+#: includes/Admin/Assets.php:483
+#, fuzzy
+msgid "Generate sales report"
+msgstr "매출 보고서 생성"
+
+#: includes/Admin/Assets.php:484
+#, fuzzy
+msgid "Generate WooCommerce sales report for my store"
+msgstr "내 상점에 대한 WooCommerce 판매 보고서 생성하기"
+
+#: includes/Admin/Assets.php:339
+msgid "Get a domain"
+msgstr "도메인 확보"
+
+#: includes/Admin/Assets.php:481
+#, fuzzy
+msgid "Get a list of orders"
+msgstr "주문 목록 확인하기"
+
+#: includes/Admin/Assets.php:159
+msgid "Get deal"
+msgstr "혜택 받기"
+
+#: includes/Admin/Hooks.php:390
+msgid "Get Discount"
+msgstr "할인 받기"
+
+#: includes/Admin/Onboarding/Onboarding.php:692
+msgid "Get found on Google"
+msgstr "구글에서 검색하기"
+
+#: includes/Admin/Assets.php:275
+msgid ""
+"Get images, text, and SEO keywords created for you instantly – try <strong>"
+"AI Content Creator</strong>."
+msgstr "이미지, 텍스트, SEO 키워드를 즉시 생성해 주는 <strong>AI 콘텐츠 크리에이터</strong>를 사용해 보세요."
+
+#: includes/Admin/Onboarding/WelcomeCards.php:39
+msgid "Get images, text, and SEO keywords created for you instantly."
+msgstr "이미지, 텍스트, SEO 키워드를 즉시 생성할 수 있습니다."
+
+#: includes/Admin/Assets.php:365
+msgid "Get in touch with our live specialists"
+msgstr "라이브 전문가에게 문의하기"
+
+#: includes/Admin/Onboarding/Onboarding.php:596
+msgid ""
+"Get ready to sell online. Add your first product, then set up payments and "
+"shipping."
+msgstr "온라인 판매를 준비합니다. 첫 번째 제품을 추가한 다음 결제 및 배송을 설정합니다."
+
+#: includes/Admin/Onboarding/Onboarding.php:491
+msgid ""
+"Get ready to sell online. Add your first product, then set up shipping and "
+"payments."
+msgstr "온라인 판매를 준비합니다. 첫 번째 제품을 추가한 다음 배송 및 결제를 설정합니다."
+
+#: includes/Admin/Onboarding/Onboarding.php:493
+#: includes/Admin/Onboarding/Onboarding.php:545
+msgid "Get started"
+msgstr "시작하기"
+
+#: includes/Admin/Assets.php:225
+msgid "Get started!"
+msgstr "바로 시작하세요!"
+
+#: includes/Admin/Assets.php:463
+#, fuzzy
+msgid "Get WordPress site information"
+msgstr "워드프레스 사이트 정보 확인하기"
+
+#: includes/Admin/Assets.php:187
+msgid "Getting your features ready"
+msgstr "기능 준비하기"
+
+#: includes/Admin/Assets.php:249
+msgid "Go to Posts"
+msgstr "게시물로 이동"
+
+#: includes/Admin/Assets.php:221 includes/Admin/Assets.php:261
+msgid "Go to the Customize page"
+msgstr "사용자 지정 페이지로 이동합니다"
+
+#: includes/Admin/Assets.php:335
+msgid ""
+"Google Site Kit is an essential plugin that makes sure that potential "
+"visitors can find your site on Google."
+msgstr "Google 사이트 키트는 잠재 방문자가 Google에서 사이트를 찾을 수 있도록 하는 필수 플러그인입니다."
+
+#: includes/Admin/Assets.php:248
+msgid "Got it!"
+msgstr "알겠습니다!"
+
+#: includes/Admin/Assets.php:353
+msgid "Help Center"
+msgstr "지원 센터"
+
+#: includes/Admin/Assets.php:430
+msgid "Hey,"
+msgstr "안녕하세요,"
+
+#: includes/Admin/Assets.php:246
+msgid "Hide completed"
+msgstr "완료 숨기기"
+
+#: includes/Admin/Assets.php:452
+#, fuzzy
+msgid "Hide completed and skipped steps"
+msgstr "완료된 단계 및 건너뛴 단계 숨기기"
+
+#: includes/Admin/Assets.php:239
+msgid "Hide list"
+msgstr "목록 숨기기"
+
+#: includes/Admin/Assets.php:448
+#, fuzzy
+msgid "Home"
+msgstr "홈"
+
+#: includes/Admin/Onboarding/PluginManager.php:64
+msgid ""
+"Hosted services for WooCommerce: automated tax calculation, shipping label "
+"printing, and smoother payment setup."
+msgstr "우커머스용 호스팅 서비스: 자동 세금 계산, 배송 라벨 인쇄, 원활한 결제 설정."
+
+#: includes/Admin/Assets.php:372
+msgid "Hosting"
+msgstr "호스팅"
+
+#: includes/Admin/Assets.php:373 includes/Admin/Assets.php:499
+msgid "Hosting plan"
+msgstr "호스팅 요금제"
+
+#. Author of the plugin
+#: hostinger-easy-onboarding.php
+msgid "Hostinger"
+msgstr "호스팅어"
+
+#: includes/Admin/Assets.php:356 includes/Admin/Assets.php:359
+msgid "Hostinger Academy"
+msgstr "호스팅어 아카데미"
+
+#: includes/Rest/StepRoutes.php:271
+msgid "Hostinger AI theme is not currently active."
+msgstr "Hostinger AI 테마는 현재 활성화되어 있지 않습니다."
+
+#: includes/Admin/Menu.php:74
+#, fuzzy
+msgid "Hostinger dashboard - Billing"
+msgstr "Hostinger 대시보드 - 청구"
+
+#: includes/Admin/Menu.php:56
+#, fuzzy
+msgid "Hostinger dashboard - Home"
+msgstr "Hostinger 대시보드 - 홈"
+
+#: includes/Admin/Menu.php:65
+#, fuzzy
+msgid "Hostinger dashboard - Websites"
+msgstr "Hostinger 대시보드 - 웹사이트"
+
+#. Plugin Name of the plugin
+#: hostinger-easy-onboarding.php includes/Admin/Assets.php:357
+#: includes/Admin/Menu.php:132 includes/Admin/Menu.php:133
+#, fuzzy
+msgid "Hostinger Hub"
+msgstr "호스팅거 허브"
+
+#. Description of the plugin
+#: hostinger-easy-onboarding.php
+#, fuzzy
+msgid ""
+"Hostinger Hub WordPress plugin. Formerly known as Hostinger Easy Onboarding."
+msgstr "Hostinger Hub 워드프레스 플러그인. 이전 명칭은 Hostinger Easy Onboarding입니다."
+
+#: includes/Admin/Assets.php:252
+msgid ""
+"Hover over the chosen post to see the options menu. Click on the Edit button "
+"to open the post editor."
+msgstr "선택한 글 위로 마우스를 가져가면 옵션 메뉴가 표시됩니다. 편집 버튼을 클릭하여 글 편집기를 엽니다."
+
+#: includes/Admin/Assets.php:348
+msgid "How to Back Up a WordPress Site"
+msgstr "워드프레스 사이트 백업하는 방법"
+
+#: includes/Admin/Assets.php:340
+msgid "How to Build an EFFECTIVE Landing Page with WordPress (2024)"
+msgstr "워드프레스로 효과적인 랜딩 페이지를 구축하는 방법 (2024)"
+
+#: includes/Admin/Assets.php:344
+msgid "How to Create a WordPress Contact Us Page"
+msgstr "워드프레스 문의 페이지 만드는 방법"
+
+#: includes/Admin/Assets.php:143
+msgid "How to Create a WordPress Website in 10 Minutes Using Hostinger"
+msgstr "Hostinger로 10분 만에 워드프레스 웹사이트 만드는 방법"
+
+#: includes/Admin/Assets.php:346
+msgid "How to Create Your Coming Soon Page in WordPress (2024)"
+msgstr "워드프레스에서 출시 예정 페이지를 만드는 방법 (2024)"
+
+#: includes/Admin/Assets.php:349
+msgid "How to Import Images Into WordPress Website"
+msgstr "워드프레스 웹사이트로 이미지를 가져오는 방법"
+
+#: includes/Admin/Assets.php:342 includes/Admin/Assets.php:371
+msgid "How to Make a Website (2024): Simple, Quick, & Easy Tutorial"
+msgstr "웹사이트 만드는 방법 (2024): 간단하고 빠르고 쉬운 튜토리얼"
+
+#: includes/Admin/Assets.php:203
+msgid "How to Point Domain Name to Web Hosting"
+msgstr "도메인 네임을 웹 호스팅으로 가리키는 방법"
+
+#: includes/Admin/Assets.php:350
+msgid "How to Set Up WordPress SMTP"
+msgstr "워드프레스 SMTP 설정 방법"
+
+#: includes/Admin/Surveys.php:31
+msgid ""
+"How would you rate your experience setting up a WooCommerce site on our "
+"hosting?"
+msgstr "호스팅에서 우커머스 사이트를 설정한 경험에 대해 어떻게 평가하시나요?"
+
+#: includes/Admin/Surveys.php:38
+#, fuzzy
+#| msgid ""
+#| "How would you rate your experience using our AI content generation tools "
+#| "in onboarding? (Scale 1-10)"
+msgid ""
+"How would you rate your experience using our AI content generation tools in "
+"onboarding?"
+msgstr "온보딩에서 AI 콘텐츠 생성 도구를 사용한 경험에 대해 어떻게 평가하시겠습니까? (1~10점 기준)"
+
+#. Plugin URI of the plugin
+#: hostinger-easy-onboarding.php
+msgid "https://hostinger.com"
+msgstr "https://hostinger.com"
+
+#. Author URI of the plugin
+#: hostinger-easy-onboarding.php
+msgid "https://www.hostinger.com"
+msgstr "https://www.hostinger.com"
+
+#: includes/Admin/Menu.php:33 includes/Admin/Menu.php:91
+#: includes/Admin/Menu.php:92
+#, fuzzy
+msgid "Hub"
+msgstr "허브"
+
+#: includes/Admin/Assets.php:345
+msgid "I Bought a Domain, Now What?"
+msgstr "도메인을 구입했는데 이제 어떻게 하나요?"
+
+#: includes/Admin/Assets.php:260
+msgid ""
+"If you wish to edit the image, click on the chosen image and click the Edit "
+"Image button. You can now crop, rotate, flip or scale the selected image."
+msgstr ""
+"이미지를 수정하려면 선택한 이미지를 클릭하고 이미지 수정 버튼을 클릭합니다. 이제 선택한 이미지를 자르고, 회전하고, 뒤집거나, 크기를 "
+"조정할 수 있습니다."
+
+#: includes/Admin/Assets.php:419
+msgid "in terms of functionality."
+msgstr "기능적인 측면에서도 마찬가지입니다."
+
+#: includes/Admin/Assets.php:213 includes/Admin/Assets.php:262
+msgid ""
+"In the left sidebar, click Appearance to expand the menu. In the Appearance "
+"section, click Customize. The Customize page will open."
+msgstr "왼쪽 사이드바에서 모양을 클릭하여 메뉴를 펼칩니다. 모양 섹션에서 사용자 지정을 클릭합니다. 사용자 지정 페이지가 열립니다."
+
+#: includes/Admin/Assets.php:264
+msgid "In the left sidebar, click Site Identity and edit your site title."
+msgstr "왼쪽 사이드바에서 사이트 ID를 클릭하고 사이트 제목을 편집합니다."
+
+#: includes/Admin/Assets.php:223
+msgid ""
+"In the left sidebar, click Site Identity, then click on the Select Site Icon "
+"button. Here, you can upload your brand logo."
+msgstr ""
+"왼쪽 사이드바에서 사이트 아이덴티티를 클릭한 다음 사이트 아이콘 선택 버튼을 클릭합니다. 여기에서 브랜드 로고를 업로드할 수 있습니다."
+
+#: includes/Admin/Assets.php:256
+msgid ""
+"In the left sidebar, find the Media button. Click on the Library button to "
+"see all the images you have uploaded to your website."
+msgstr "왼쪽 사이드바에서 미디어 버튼을 찾습니다. 라이브러리 버튼을 클릭하면 웹사이트에 업로드한 모든 이미지를 볼 수 있습니다."
+
+#: includes/Admin/Assets.php:279
+#| msgid ""
+#| "In the left sidebar, find the Pages menu and click on Add New button. You "
+#| "will see the WordPress page editor. Each paragraph, image, or video in "
+#| "the WordPress editor is presented as a “block” of content."
+msgid ""
+"In the left sidebar, find the Pages menu and click on Add New button. You "
+"will see the WordPress page editor. Each paragraph, image, or video in the "
+"WordPress editor is presented as a \"block\" of content."
+msgstr ""
+"왼쪽 사이드바에서 페이지 메뉴를 찾아 새로 추가 버튼을 클릭합니다. 워드프레스 페이지 편집기가 표시됩니다. 워드프레스 편집기의 각 단락, "
+"이미지 또는 동영상은 콘텐츠의 '블록'으로 표시됩니다."
+
+#: includes/Admin/Assets.php:250
+msgid ""
+"In the left sidebar, find the Posts button. Click on the All Posts button "
+"and find the post for which you want to change the description."
+msgstr "왼쪽 사이드바에서 글 버튼을 찾습니다. 모든 글 버튼을 클릭하고 설명을 변경하려는 글을 찾습니다."
+
+#: includes/Admin/Assets.php:195
+msgid ""
+"Increase your sites visibility by enabling its discoverability in the Google "
+"search engine."
+msgstr "구글 검색 엔진에서 검색 기능을 활성화하여 사이트 가시성을 높이세요."
+
+#: includes/Admin/Assets.php:446
+#, fuzzy
+msgid "Install"
+msgstr "설치"
+
+#: includes/Admin/Assets.php:439
+#, fuzzy
+msgid "Install Hostinger Agent"
+msgstr "Hostinger Agent 설치"
+
+#: includes/Admin/Assets.php:432
+msgid "Install me, so I can help you:"
+msgstr "제가 도와드릴 수 있도록 설치해 주세요:"
+
+#: includes/Admin/Assets.php:162
+msgid "Install plugin"
+msgstr "플러그인 설치"
+
+#: includes/Admin/Onboarding/Onboarding.php:360
+#, fuzzy
+msgid "Install plugins"
+msgstr "플러그인 설치"
+
+#: includes/Admin/Onboarding/Onboarding.php:358
+#, fuzzy
+msgid ""
+"Install recommended plugins to add powerful features to your WordPress site."
+msgstr "권장 플러그인을 설치하여 워드프레스 사이트에 강력한 기능을 추가하세요."
+
+#: includes/Admin/Assets.php:144
+msgid "Installation failed"
+msgstr "설치 실패"
+
+#: includes/Admin/Assets.php:241 includes/Admin/Assets.php:273
+msgid "Installed"
+msgstr "설치됨"
+
+#: includes/Admin/Assets.php:206
+msgid "Invite a Friend, Earn Up to $100"
+msgstr "친구 초대, 최대 $100 적립하기"
+
+#: includes/Admin/Assets.php:307
+msgid "Is shipping cost taxable?"
+msgstr "배송비는 과세 대상인가요?"
+
+#: includes/Admin/Onboarding/PluginManager.php:42
+msgid ""
+"It enables a WooCommerce site to accept payments through UPI apps like BHIM, "
+"Google Pay, Paytm, PhonePe or any Banking UPI app. Avoid payment gateway "
+"charges."
+msgstr ""
+"이를 통해 WooCommerce 사이트에서 BHIM, Google Pay, Paytm, PhonePe 또는 모든 뱅킹 UPI 앱과 같은 "
+"UPI 앱을 통해 결제를 수락할 수 있습니다. 결제 게이트웨이 수수료 없이 이용하세요."
+
+#: includes/Admin/Assets.php:431
+#, fuzzy
+msgid "I’m Hostinger Agent – your AI WordPress assistant"
+msgstr "저는 Hostinger Agent입니다 – 여러분의 AI 워드프레스 비서입니다"
+
+#: includes/Admin/Hooks.php:568
+msgid "Just a few more steps to launch your online store"
+msgstr "온라인 스토어를 시작하기 위한 몇 단계만 더 거치면 됩니다"
+
+#: includes/Admin/Assets.php:351
+msgid "Knowledge Base"
+msgstr "도움말"
+
+#: includes/Admin/Assets.php:361
+#, fuzzy
+msgid "Knowledge base"
+msgstr "지식 기반"
+
+#: includes/Admin/Assets.php:388
+msgid "Learn more"
+msgstr "자세히 알아보기"
+
+#: includes/Admin/Assets.php:355
+msgid "Learn WordPress"
+msgstr "워드프레스 배우기"
+
+#: includes/Admin/Assets.php:412
+msgid "Let AI build a website that fit your business needs."
+msgstr "인공지능이 비즈니스 요구에 맞는 웹사이트를 구축해 드립니다."
+
+#: includes/Admin/Onboarding/Onboarding.php:515
+msgid ""
+"Let AI explore, understand, and interact with your site. All content updates "
+"are auto-tracked so AI tools stay in sync with your site’s latest version."
+msgstr ""
+"AI가 사이트를 탐색하고, 이해하고, 상호 작용하도록 하세요. 모든 콘텐츠 업데이트가 자동으로 추적되므로 AI 도구가 사이트의 최신 "
+"버전과 동기화 상태를 유지합니다."
+
+#: includes/Admin/Onboarding/Onboarding.php:470
+#, fuzzy
+msgid ""
+"Link your Amazon or Mercado Livre affiliate account in just a few clicks, "
+"start promoting products, and earn rewards."
+msgstr "몇 번의 클릭만으로 아마존 또는 메르카도 리브레 제휴 계정을 연동하고, 상품 홍보를 시작해 보상을 받아보세요."
+
+#: includes/Admin/Assets.php:465
+#, fuzzy
+msgid "List users with their roles"
+msgstr "사용자와 해당 역할 목록 표시"
+
+#: includes/Admin/Assets.php:347
+msgid "LiteSpeed Cache: How to Get 100% WordPress Optimization"
+msgstr "라이트스피드 캐시: 100% 워드프레스 최적화를 얻는 방법"
+
+#: includes/Admin/Assets.php:495
+#, fuzzy
+msgid "Live"
+msgstr "라이브"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:27
+msgid "Loading..."
+msgstr "로드 중..."
+
+#: includes/Admin/Assets.php:396
+msgid "Loading…"
+msgstr "로드 중.."
+
+#: includes/Admin/Assets.php:299
+msgid "Local pickup"
+msgstr "현지 픽업"
+
+#: includes/Admin/Onboarding/Onboarding.php:694
+msgid ""
+"Make sure that your website shows up when visitors are looking for your "
+"business on Google."
+msgstr "방문자가 Google에서 비즈니스를 검색할 때 웹사이트가 표시되도록 하세요."
+
+#: includes/Admin/Onboarding/Onboarding.php:513
+msgid "Make your site discoverable by AI"
+msgstr "AI가 검색 가능한 사이트 만들기"
+
+#: includes/Admin/Assets.php:378 includes/Admin/Onboarding/Onboarding.php:706
+msgid "Manage"
+msgstr "관리"
+
+#: includes/Admin/Assets.php:507
+#, fuzzy
+msgid "Manage plan"
+msgstr "요금제 관리"
+
+#: includes/Admin/Assets.php:508
+#, fuzzy
+msgid "Manage resources"
+msgstr "리소스 관리"
+
+#: includes/Admin/Assets.php:176 includes/Admin/Assets.php:302
+#: includes/Admin/Onboarding/Onboarding.php:614
+msgid "Manage shipping"
+msgstr "배송 관리"
+
+#: includes/Admin/Assets.php:436
+msgid "Manage users and permissions"
+msgstr "사용자 및 권한 관리"
+
+#: includes/Admin/Assets.php:175
+msgid "Market your business"
+msgstr "비즈니스 마케팅"
+
+#: includes/Admin/Assets.php:434
+#, fuzzy
+msgid "Meet Hostinger Agent, the AI WordPress assistant"
+msgstr "AI 기반 워드프레스 어시스턴트, ‘호스팅거 에이전트’를 만나보세요"
+
+#: includes/Admin/Onboarding/PluginManager.php:58
+msgid ""
+"Midtrans-WooCommerce is official plugin from Midtrans. Midtrans is an online "
+"payment gateway."
+msgstr "Midtrans-WooCommerce는 Midtrans 공식 플러그인입니다. Midtrans는 온라인 결제 게이트웨이입니다."
+
+#: includes/Admin/Assets.php:308
+msgid "Minimum spend for free shipping"
+msgstr "무료 배송을 위한 최소 구매 금액"
+
+#: includes/Admin/Assets.php:408
+msgid "More info"
+msgstr "자세한 정보"
+
+#: includes/Admin/Assets.php:456
+#, fuzzy
+msgid "Morning. Good time to check in on your site."
+msgstr "좋은 아침입니다. 사이트를 확인해 보기에 딱 좋은 시간이네요."
+
+#: includes/Admin/Assets.php:306
+msgid "Most popular"
+msgstr "가장 인기 있는"
+
+#: includes/Admin/Assets.php:199
+msgid "Nameserver"
+msgstr "네임서버"
+
+#: includes/Rest/StepRoutes.php:303
+msgid "No default theme available to switch to."
+msgstr "전환할 수 있는 기본 테마가 없습니다."
+
+#: includes/Admin/Assets.php:525
+#, fuzzy
+msgid "No domain yet"
+msgstr "아직 도메인이 없습니다"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:33
+msgid "No pages found."
+msgstr "페이지를 찾을 수 없습니다."
+
+#: includes/Helper.php:321
+msgid "No PHP files found in plugin directory"
+msgstr "플러그인 디렉토리에 PHP 파일이 없습니다"
+
+#: includes/Admin/Assets.php:424
+msgid "No plugin image"
+msgstr "플러그인 이미지 없음"
+
+#: includes/Admin/Assets.php:422
+msgid "No plugins found"
+msgstr "플러그인을 찾을 수 없습니다"
+
+#: includes/Admin/Assets.php:309
+msgid "No requirement"
+msgstr "요구 사항 없음"
+
+#: includes/Admin/Assets.php:387
+msgid "Not connected"
+msgstr "연결되지 않음"
+
+#: includes/Admin/Assets.php:158 includes/Admin/Assets.php:164
+msgid "Not interested"
+msgstr "관심 없음"
+
+#: includes/Admin/Onboarding/Onboarding.php:208
+#: includes/Admin/Onboarding/Onboarding.php:366
+#: includes/Admin/Onboarding/Onboarding.php:396
+#: includes/Admin/Onboarding/Onboarding.php:528
+#: includes/Admin/Onboarding/Onboarding.php:630
+#: includes/Admin/Onboarding/Onboarding.php:674
+#: includes/Admin/Onboarding/Onboarding.php:709
+msgid "Not needed"
+msgstr "필요 없음"
+
+#: includes/Admin/Onboarding/Onboarding.php:581
+msgid "Not now"
+msgstr "지금은 아닙니다"
+
+#: includes/Admin/Assets.php:390
+msgid "Not purchased"
+msgstr "구매하지 않음"
+
+#: includes/Admin/Assets.php:400
+msgid "Not registered"
+msgstr "등록되지 않음"
+
+#: includes/Admin/Assets.php:421
+msgid "Nothing found"
+msgstr "찾을 수 없음"
+
+#: includes/Admin/Assets.php:242
+#| msgid "Now <strong>finish setting up</strong> the plugins you’ve installed."
+msgid "Now <strong>finish setting up</strong> the plugins you've installed."
+msgstr "이제 설치한 플러그인 설정을 <strong>완료합니다."
+
+#: includes/Admin/Assets.php:236
+msgid "Onboarding"
+msgstr "온보딩"
+
+#: includes/Admin/Assets.php:172 includes/Admin/Onboarding/Onboarding.php:287
+msgid "Online store setup"
+msgstr "온라인 스토어 설정"
+
+#: includes/Admin/Assets.php:362
+msgid ""
+"Opt-in to receive tips, discounts, and recommendations from the WooCommerce "
+"team directly in your inbox."
+msgstr "옵트인하여 받은 편지함에서 우커머스 팀의 팁, 할인, 추천을 직접 받아보세요."
+
+#: includes/Admin/Assets.php:323
+msgid "Or use payment plugins"
+msgstr "또는 결제 플러그인 사용"
+
+#: includes/Admin/Assets.php:324
+msgid "Or use shipping plugins"
+msgstr "또는 배송 플러그인 사용"
+
+#: includes/Admin/Assets.php:290
+msgid "Other"
+msgstr "기타"
+
+#: includes/Admin/Assets.php:497
+#, fuzzy
+msgid "Overview"
+msgstr "개요"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:41
+msgid "Page title:"
+msgstr "페이지 제목:"
+
+#: includes/Admin/Assets.php:282
+msgid "Payment plugins"
+msgstr "결제 플러그인"
+
+#: includes/Admin/Assets.php:286
+msgid "Payment settings"
+msgstr "결제 설정"
+
+#: includes/Admin/Onboarding/PluginManager.php:27
+msgid ""
+"PayPal's latest complete payments processing solution. Accept PayPal, Pay "
+"Later, credit/debit cards, alternative digital wallets local payment types "
+"and bank accounts."
+msgstr ""
+"PayPal의 최신 종합 결제 처리 솔루션입니다. PayPal, 나중에 결제, 신용/직불 카드, 대체 디지털 지갑 현지 결제 유형 및 "
+"은행 계좌를 수락합니다."
+
+#: includes/Admin/Assets.php:405
+msgid "Pending email verification"
+msgstr "이메일 인증 대기 중"
+
+#: includes/Admin/Assets.php:406
+msgid "Pending phone verification"
+msgstr "대기 중인 전화 인증"
+
+#: includes/Admin/Assets.php:487
+#, fuzzy
+msgid "PHP version"
+msgstr "PHP 버전"
+
+#: includes/Admin/Assets.php:315
+msgid "Pickup cost"
+msgstr "픽업 비용"
+
+#: includes/Admin/Assets.php:509
+#, fuzzy
+msgid "Plan"
+msgstr "계획"
+
+#: includes/Admin/Assets.php:506
+#, fuzzy
+msgid "Plan essentials"
+msgstr "계획의 핵심 사항"
+
+#: includes/Admin/Assets.php:204
+msgid "Play on YouTube"
+msgstr "유튜브에서 재생"
+
+#: includes/Admin/Assets.php:157
+msgid "Plugin activation failed"
+msgstr "플러그인 활성화 실패"
+
+#: includes/Helper.php:316
+msgid "Plugin directory not found"
+msgstr "플러그인 디렉토리를 찾을 수 없습니다"
+
+#: includes/Admin/Assets.php:153
+msgid "Plugin has been succesfully installed and activated"
+msgstr "플러그인이 성공적으로 설치 및 활성화되었습니다"
+
+#: includes/Admin/Assets.php:155
+msgid "Plugin installation failed"
+msgstr "플러그인 설치 실패"
+
+#: includes/Helper.php:331
+msgid "Plugin main file not found"
+msgstr "플러그인 메인 파일을 찾을 수 없습니다"
+
+#: includes/Admin/Assets.php:426
+#, fuzzy
+msgid "plugin selected"
+msgstr "플러그인 선택"
+
+#: includes/Admin/Assets.php:152
+msgid "Plugin sucessfully activated"
+msgstr "플러그인이 성공적으로 활성화되었습니다"
+
+#: includes/Admin/Assets.php:150
+msgid "Plugin sucessfully installed"
+msgstr "플러그인이 성공적으로 설치되었습니다"
+
+#: includes/Admin/Assets.php:490
+#, fuzzy
+msgid "Plugins"
+msgstr "플러그인"
+
+#: includes/Admin/Assets.php:443
+#, fuzzy
+msgid "Plugins add new features and functionality to your WordPress site."
+msgstr "플러그인은 워드프레스 사이트에 새로운 기능과 성능을 추가해 줍니다."
+
+#: includes/Admin/Assets.php:427
+#, fuzzy
+msgid "plugins selected"
+msgstr "선택한 플러그인"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PreviewPageButton.js:37
+msgid "Preview"
+msgstr "미리 보기"
+
+#: includes/Admin/Assets.php:369
+msgid "Preview site"
+msgstr "사이트 미리보기"
+
+#: includes/Admin/Assets.php:173
+msgid "Preview website"
+msgstr "웹사이트 미리보기"
+
+#: includes/Admin/Onboarding/Onboarding.php:462
+msgid "Promote products on your site"
+msgstr "사이트에서 제품 홍보"
+
+#: includes/Admin/Assets.php:330
+msgid "Publish the page"
+msgstr "페이지 게시"
+
+#: includes/Admin/Assets.php:289
+msgid "Recommended for you"
+msgstr "추천 상품"
+
+#: includes/Admin/Assets.php:414
+msgid "Recommended plugins"
+msgstr "권장 플러그인"
+
+#: includes/Admin/Assets.php:391
+msgid "Registered at another provider"
+msgstr "다른 제공업체에서 등록함"
+
+#: includes/Admin/Assets.php:394
+msgid "Registering"
+msgstr "등록하기"
+
+#: includes/Admin/Assets.php:539
+#, fuzzy
+msgid "Registering your domain"
+msgstr "도메인 등록하기"
+
+#: includes/Admin/Assets.php:503
+#, fuzzy
+msgid "Registration"
+msgstr "등록"
+
+#: includes/Admin/Assets.php:393
+msgid "Registration didn't work"
+msgstr "등록이 되지 않았습니다"
+
+#: includes/Admin/Assets.php:441
+msgid "Remind me later"
+msgstr "나중에 알림"
+
+#: includes/Admin/Assets.php:377
+msgid "Renew"
+msgstr "갱신"
+
+#: includes/Admin/Assets.php:505
+#, fuzzy
+msgid "Resources"
+msgstr "자료"
+
+#: includes/Admin/Assets.php:401
+msgid "Restore"
+msgstr "복원"
+
+#: includes/Admin/Assets.php:464
+#, fuzzy
+msgid "Retrieve detailed information about my WordPress site"
+msgstr "내 워드프레스 사이트에 대한 상세 정보 조회하기"
+
+#: includes/Admin/Assets.php:489
+#, fuzzy
+msgid "Review"
+msgstr "리뷰"
+
+#: includes/Admin/Assets.php:535
+#, fuzzy
+msgid "Reviewing your domain"
+msgstr "도메인 검토하기"
+
+#: includes/Admin/Assets.php:276 includes/Admin/Onboarding/WelcomeCards.php:27
+msgid "Run an Amazon Affiliate site"
+msgstr "아마존 제휴 사이트 운영"
+
+#: includes/Admin/Assets.php:177
+msgid "Run email marketing campaigns"
+msgstr "이메일 마케팅 캠페인 실행"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:62
+msgid "Save"
+msgstr "저장"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PageForm.js:59
+msgid "Saving"
+msgstr "저장 중"
+
+#: includes/Admin/Assets.php:471
+#, fuzzy
+msgid "Search blog posts"
+msgstr "블로그 게시물 검색"
+
+#: includes/Admin/Assets.php:425
+msgid "Search for a plugin"
+msgstr "플러그인 검색"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/SearchBar.js:7
+#: gutenberg/edit-pages-panel/src/components/SearchBar.js:8
+msgid "Search pages"
+msgstr "검색 페이지"
+
+#: includes/Admin/Assets.php:472
+#, fuzzy
+msgid "Search posts on my WordPress website"
+msgstr "내 워드프레스 웹사이트의 게시물 검색하기"
+
+#: includes/Admin/Assets.php:482
+#, fuzzy
+msgid "Search WooCommerce orders for my store"
+msgstr "내 상점의 WooCommerce 주문 검색하기"
+
+#: includes/Admin/Assets.php:466
+#, fuzzy
+msgid "Search WordPress users on my website"
+msgstr "내 웹사이트에서 워드프레스 사용자 검색하기"
+
+#: includes/Admin/Onboarding/PluginManager.php:36
+msgid ""
+"Securely accept payments, synchronize sales, and seamlessly manage inventory "
+"and product data between WooCommerce and Square POS."
+msgstr ""
+"결제를 안전하게 수락하고, 판매를 동기화하며, 우커머스와 Square POS 간에 재고 및 제품 데이터를 원활하게 관리할 수 있습니다."
+
+#: includes/Admin/Assets.php:451
+#, fuzzy
+msgid "See all steps"
+msgstr "모든 단계 보기"
+
+#: includes/Admin/Assets.php:485
+#, fuzzy
+msgid "See details"
+msgstr "자세히 보기"
+
+#: includes/Admin/Assets.php:416
+msgid "Select all"
+msgstr "모두 선택"
+
+#: includes/Admin/Assets.php:420
+msgid "Select one for best experience"
+msgstr "최상의 경험을 위해 하나를 선택하세요"
+
+#: includes/Admin/Assets.php:417
+msgid "Selected plugins conflict with each other"
+msgstr "선택한 플러그인이 서로 충돌합니다"
+
+#: includes/Admin/Onboarding/Onboarding.php:567
+msgid ""
+"Sell products, services and digital downloads. Set up and customize each "
+"item to fit your business needs."
+msgstr "제품, 서비스 및 디지털 다운로드를 판매하세요. 비즈니스 요구에 맞게 각 항목을 설정하고 사용자 지정하세요."
+
+#: includes/Admin/Assets.php:193
+msgid ""
+"Sell products, services, and digital downloads. Set up and customize each "
+"item to fit your business needs."
+msgstr "제품, 서비스, 디지털 다운로드를 판매하세요. 비즈니스 요구에 맞게 각 항목을 설정하고 사용자 지정하세요."
+
+#: includes/Admin/Onboarding/Onboarding.php:704
+#, fuzzy
+msgid "Set up"
+msgstr "설정"
+
+#: includes/Admin/Onboarding/WelcomeCards.php:17
+msgid "Set up an online store"
+msgstr "온라인 스토어 설정"
+
+#: includes/Admin/Onboarding/Onboarding.php:699
+msgid "Set up Google Site Kit"
+msgstr "구글 사이트 키트 설정"
+
+#: includes/Admin/Assets.php:190 includes/Admin/Onboarding/Onboarding.php:598
+msgid "Set up payment method"
+msgstr "결제 방법 설정"
+
+#: includes/Admin/Assets.php:287 includes/Admin/Onboarding/Onboarding.php:594
+msgid "Set up payments"
+msgstr "결제 설정"
+
+#: includes/Admin/Onboarding/Onboarding.php:645
+#, fuzzy
+msgid "Set up professional email to build trust with your customers."
+msgstr "전문적인 이메일을 설정하여 고객과의 신뢰를 구축하세요."
+
+#: includes/Admin/Assets.php:332
+msgid "Set up shipping"
+msgstr "배송 설정"
+
+#: includes/Admin/Onboarding/Onboarding.php:618
+msgid "Set up shipping method"
+msgstr "배송 방법 설정"
+
+#: includes/Admin/Assets.php:331
+msgid "Set up Site Kit"
+msgstr "사이트 키트 설정"
+
+#: includes/Admin/Onboarding/Onboarding.php:489
+msgid "Set up your online store"
+msgstr "온라인 스토어 설정"
+
+#: includes/Admin/Assets.php:321
+msgid "Set up your site"
+msgstr "사이트 설정"
+
+#: includes/Admin/Assets.php:449
+#, fuzzy
+msgid "Set up your website"
+msgstr "웹사이트를 개설하세요"
+
+#: includes/Admin/Assets.php:148
+msgid "Setting up..."
+msgstr "설정 중..."
+
+#: includes/Admin/Onboarding/WelcomeCards.php:19
+msgid ""
+"Setup <strong>WooCommerce</strong>, add products or services, and start "
+"selling today."
+msgstr "<strong>우커머스</strong>를 설정하고 제품이나 서비스를 추가한 후 지금 바로 판매를 시작하세요."
+
+#: includes/Admin/Assets.php:194
+msgid "Setup Google Site Kit"
+msgstr "구글 사이트 키트 설정"
+
+#: includes/Admin/Assets.php:189 includes/Admin/Assets.php:227
+msgid "Setup my online store"
+msgstr "내 온라인 스토어 설정"
+
+#: includes/Admin/Assets.php:233
+msgid "Setup website"
+msgstr "설정 웹사이트"
+
+#: includes/Admin/Assets.php:205
+msgid ""
+"Share your referral link with friends and family and <strong>receive 20% "
+"commission</strong> for every successful referral."
+msgstr "친구 및 가족과 추천 링크를 공유하면 추천이 성공할 때마다 20%의 수수료를 <strong>받습니다."
+
+#: includes/Admin/Assets.php:179
+msgid "Ship products with ease"
+msgstr "간편하게 제품 배송"
+
+#: includes/Admin/Assets.php:314
+msgid "Shipping cost"
+msgstr "배송비"
+
+#: includes/Admin/Assets.php:320
+msgid "Shipping method saved successfully!"
+msgstr "배송 방법이 성공적으로 저장되었습니다!"
+
+#: includes/Admin/Assets.php:180
+msgid "Shipping methods"
+msgstr "배송 방법"
+
+#: includes/Admin/Assets.php:304
+msgid "Shipping option"
+msgstr "배송 옵션"
+
+#: includes/Admin/Assets.php:283
+msgid "Shipping plugins"
+msgstr "배송 플러그인"
+
+#: includes/Admin/Assets.php:301
+msgid "Shipping settings"
+msgstr "배송 설정"
+
+#: includes/Rest/WooRoutes.php:45
+msgid "Shop locale is empty, please setup store first"
+msgstr "상점 정보가 비어있습니다. 먼저 스토어를 설정해주세요"
+
+#: includes/Admin/Assets.php:237
+msgid "Show list"
+msgstr "목록 표시"
+
+#: includes/Admin/Onboarding/PluginManager.php:51
+msgid ""
+"Simpaisa is providing Easy To Integrate Jazzcash & Easypaisa Digital Payment "
+"Services."
+msgstr "Simpaisa는 Jazzcash & Easypaisa 디지털 결제 서비스를 쉽게 통합할 수 있는 서비스를 제공합니다."
+
+#: includes/Admin/Assets.php:226
+msgid "Skip"
+msgstr "건너뛰기"
+
+#: includes/Admin/Assets.php:429
+#, fuzzy
+msgid "Skipped"
+msgstr "건뜀"
+
+#: includes/Admin/Assets.php:409
+msgid "Something went wrong"
+msgstr "문제가 발생했습니다"
+
+#: includes/Rest/StepRoutes.php:210
+msgid "Sorry, there are activation errors."
+msgstr "죄송합니다, 활성화 오류가 발생했습니다."
+
+#: includes/Rest/StepRoutes.php:96 includes/Rest/StepRoutes.php:185
+#: includes/Rest/StepRoutes.php:196 includes/Rest/StepRoutes.php:247
+#: includes/Rest/StepRoutes.php:334 includes/Rest/StepRoutes.php:350
+#: includes/Rest/WooRoutes.php:51 includes/Rest/WooRoutes.php:94
+msgid "Sorry, there are validation errors."
+msgstr "유효성 검사 오류가 발생했습니다."
+
+#: includes/Admin/Menu.php:151
+#, fuzzy
+msgid "Sorry, you are not allowed to access this page."
+msgstr "죄송합니다. 이 페이지에 접속할 수 없습니다."
+
+#: includes/Admin/Assets.php:284
+#| msgid "Started creating your site"
+msgid "Start creating your site"
+msgstr "사이트 만들기 시작"
+
+#: includes/Admin/Assets.php:196
+msgid "Start earning"
+msgstr "적립 시작"
+
+#: includes/Admin/Onboarding/Onboarding.php:466
+msgid "Start promoting"
+msgstr "홍보 시작"
+
+#: includes/Admin/Onboarding/Onboarding.php:464
+msgid ""
+"Start promoting affiliate products and earn rewards. It’s quick and easy to "
+"get started."
+msgstr "제휴 제품 홍보를 시작하고 보상을 받으세요. 빠르고 쉽게 시작할 수 있습니다."
+
+#: includes/Rest/StepRoutes.php:116
+msgid "Step category and/or step does not exist."
+msgstr "단계 카테고리 및/또는 단계가 존재하지 않습니다."
+
+#: includes/Admin/Assets.php:450
+#, fuzzy
+msgid "steps completed"
+msgstr "완료된 단계"
+
+#: includes/Admin/Assets.php:510
+#, fuzzy
+msgid "Storage"
+msgstr "저장"
+
+#: includes/Admin/Assets.php:561
+#, fuzzy
+msgid "Storage is almost full"
+msgstr "저장 공간이 거의 꽉 찼습니다"
+
+#: includes/Admin/Assets.php:563
+#, fuzzy
+msgid "Storage limit reached"
+msgstr "저장 용량 한도에 도달했습니다"
+
+#: includes/WooCommerce/SetupHandler.php:53
+msgid "Store location locale not found"
+msgstr "상점 위치 정보를 찾을 수 없습니다"
+
+#: includes/Admin/Assets.php:437
+msgid "Summarize your store or site performance"
+msgstr "스토어 또는 사이트 실적 요약"
+
+#: includes/Admin/Assets.php:386
+msgid "Suspended"
+msgstr "일시 중단됨"
+
+#: includes/Admin/Onboarding/PluginManager.php:24
+msgid "Take credit card payments on your store using Stripe."
+msgstr "Stripe을 사용하여 스토어에서 신용 카드 결제를 받습니다."
+
+#: includes/Admin/Assets.php:224
+msgid "Take me there"
+msgstr "바로가기"
+
+#: includes/Admin/Assets.php:292
+msgid "Take payments in cash upon delivery."
+msgstr "배송 시 현금으로 결제하세요."
+
+#: includes/Admin/Assets.php:294
+msgid "Take payments via bank transfer."
+msgstr "은행 송금을 통해 결제를 받습니다."
+
+#: includes/Admin/Assets.php:363
+msgid "Tell us a bit about your business"
+msgstr "비즈니스에 대해 간단히 알려주세요"
+
+#: includes/Admin/Assets.php:389
+msgid "Temporary"
+msgstr "임시"
+
+#: includes/Admin/Assets.php:523
+#, fuzzy
+msgid "Temporary domain expired"
+msgstr "임시 도메인 만료됨"
+
+#: includes/Admin/Assets.php:169
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Amazing Friday</span> sale!"
+msgstr "역대 최대 규모의 <span style=\"color: #8C85FF\">놀라운 프라이데이</span> 세일!"
+
+#: includes/Admin/Assets.php:167
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Black Friday</span> sale!"
+msgstr "역대 최대 규모의 <span style=\"color: #8C85FF\">블랙 프라이데이</span> 세일!"
+
+#: includes/Admin/Assets.php:170
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Blessed Friday</span> sale!"
+msgstr "역대 최대 규모의 <span style=\"color: #8C85FF\">특별한 프라이데이</span> 세일!"
+
+#: includes/Admin/Assets.php:166
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">Cyber Monday</span> sale!"
+msgstr "역대 최대 규모의 <span style=\"color: #8C85FF\">사이버 먼데이</span> 세일!"
+
+#: includes/Admin/Assets.php:171
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">End of the year</span> sale!"
+msgstr "역대 최대 규모의 <span style=\"color: #8C85FF\">연말</span> 세일!"
+
+#: includes/Admin/Assets.php:168
+msgid ""
+"The biggest ever <span style=\"color: #8C85FF\">White Friday</span> sale!"
+msgstr "역대 최대 규모의 <span style=\"color: #8C85FF\">화이트 프라이데이</span> 세일!"
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:81
+#, fuzzy, php-format
+#| msgid ""
+#| "The Hostinger Easy Onboarding plugin requires minimum PHP version of <b>"
+#| "%s</b>. "
+msgid "The Hostinger Hub plugin requires minimum PHP version of <b>%s</b>. "
+msgstr "호스팅어 간편 온보딩 플러그인에는 최소 PHP 버전 <b>%s</b>가 필요합니다."
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:49
+msgid "The page was deleted!"
+msgstr "페이지가 삭제되었습니다!"
+
+#: includes/Admin/Onboarding/PluginManager.php:54
+msgid "The plugin allows you to accept digital payments from Satispay users."
+msgstr "이 플러그인을 사용하면 Satispay 사용자의 디지털 결제를 수락할 수 있습니다."
+
+#: includes/Admin/Assets.php:530
+#, fuzzy
+msgid ""
+"The renewal window has passed, but you can still recover your domain for a "
+"limited time for an extra fee. Restore it now before it’s released to the "
+"public."
+msgstr ""
+"갱신 기간은 지났지만, 제한된 기간 동안 추가 비용을 지불하면 도메인을 복구할 수 있습니다. 도메인이 일반에 공개되기 전에 지금 바로 "
+"복구하세요."
+
+#: includes/Admin/Assets.php:524
+#, fuzzy
+msgid ""
+"The temporary address for your website has expired and is no longer working. "
+"Connect your own domain to make your site reachable again."
+msgstr ""
+"귀하의 웹사이트 임시 주소가 만료되어 더 이상 작동하지 않습니다. 사이트를 다시 이용할 수 있도록 본인 소유의 도메인을 연결해 주세요."
+
+#: includes/Admin/Onboarding/PluginManager.php:76
+msgid ""
+"The USPS Simple plugin calculates rates for domestic shipping dynamically "
+"using USPS API during checkout."
+msgstr "USPS Simple 플러그인은 결제 시 USPS API를 사용하여 국내 배송 요금을 동적으로 계산합니다."
+
+#: includes/Admin/Assets.php:156
+msgid "Theme activation failed"
+msgstr "테마 활성화에 실패했습니다"
+
+#: includes/Admin/Assets.php:145
+msgid "Theme has been succesfully activated"
+msgstr "테마가 성공적으로 활성화되었습니다"
+
+#: includes/Admin/Assets.php:146
+msgid "Theme has been succesfully installed"
+msgstr "테마가 성공적으로 설치되었습니다"
+
+#: includes/Admin/Assets.php:147
+msgid "Theme has been succesfully installed and activated"
+msgstr "테마가 성공적으로 설치 및 활성화되었습니다"
+
+#: includes/Admin/Assets.php:154
+msgid "Theme installation failed"
+msgstr "테마 설치에 실패했습니다"
+
+#: includes/Admin/Assets.php:151
+msgid "Theme sucessfully activated"
+msgstr "테마가 성공적으로 활성화되었습니다"
+
+#: includes/Admin/Assets.php:149
+msgid "Theme sucessfully installed"
+msgstr "테마가 성공적으로 설치되었습니다"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/DeletePageButton.js:62
+msgid "There was an error."
+msgstr "오류가 발생했습니다."
+
+#: includes/Admin/Onboarding/PluginManager.php:57
+msgid ""
+"This enables you to accept various payments via Xendit with just a few "
+"clicks."
+msgstr "이를 통해 몇 번의 클릭만으로 Xendit을 통해 다양한 결제를 수락할 수 있습니다."
+
+#: includes/Admin/Onboarding/PluginManager.php:73
+msgid ""
+"This extension gives you the possibility to use the Colissimo shipping "
+"methods in WooCommerce"
+msgstr "이 확장 기능을 사용하면 우커머스에서 Colissimo 배송 방법을 사용할 수 있습니다"
+
+#: includes/Admin/Assets.php:368
+msgid "This field is required"
+msgstr "이 필드는 필수 입력 사항입니다"
+
+#: gutenberg/edit-pages-panel/build/index.js:1
+#: gutenberg/edit-pages-panel/src/components/PagesList.js:41
+msgid "Title"
+msgstr "제목"
+
+#: includes/Admin/Assets.php:258
+msgid ""
+"To upload a new image, click on Add New button on the Media Library page and "
+"select files."
+msgstr "새 이미지를 업로드하려면 미디어 라이브러리 페이지에서 새로 추가 버튼을 클릭하고 파일을 선택합니다."
+
+#: includes/Admin/Assets.php:403
+msgid "Transfer"
+msgstr "이전"
+
+#: includes/Admin/Assets.php:404
+msgid "Try again"
+msgstr "다시 시도"
+
+#: includes/Admin/Assets.php:423
+msgid "Try another search term."
+msgstr "다른 검색어를 사용해 보세요."
+
+#: includes/Admin/Assets.php:181
+msgid "Try Omnisend"
+msgstr "Omnisend 체험하기"
+
+#: includes/Admin/Onboarding/Onboarding.php:517
+msgid "Turn on"
+msgstr "켜기"
+
+#: includes/Admin/Assets.php:160
+msgid "Turn site visitors into loyal customers"
+msgstr "사이트 방문자를 충성도 높은 고객으로 전환"
+
+#: includes/Admin/Onboarding/Onboarding.php:380
+msgid "Turn site visitors into subscribers"
+msgstr "사이트 방문자를 구독자로 전환"
+
+#: includes/Admin/Assets.php:238
+msgid "Tutorials"
+msgstr "튜토리얼"
+
+#: includes/Admin/Assets.php:455
+#, fuzzy
+msgid "Type what you’re looking for or ask a question"
+msgstr "찾고 있는 내용을 입력하거나 질문을 남겨주세요"
+
+#: includes/Errors.php:31
+msgid "Unknown error code."
+msgstr "알 수 없는 오류 코드입니다."
+
+#: includes/Admin/Assets.php:493
+#, fuzzy
+msgid "Up to date"
+msgstr "최신 정보"
+
+#: includes/Admin/Assets.php:491
+#, fuzzy
+msgid "update"
+msgstr "업데이트"
+
+#: includes/Admin/Assets.php:476
+#, fuzzy
+msgid "Update a post category on my WordPress website"
+msgstr "내 워드프레스 웹사이트에서 게시물 카테고리 업데이트하기"
+
+#: includes/Admin/Assets.php:474
+#, fuzzy
+msgid "Update a post tag on my WordPress website"
+msgstr "내 워드프레스 웹사이트의 게시물 태그 업데이트하기"
+
+#: includes/Admin/Assets.php:462
+#, fuzzy
+msgid "Update an existing page on my WordPress website"
+msgstr "내 워드프레스 웹사이트의 기존 페이지를 업데이트하기"
+
+#: includes/Admin/Assets.php:470
+#, fuzzy
+msgid "Update an existing post on my WordPress site"
+msgstr "내 워드프레스 사이트의 기존 게시물 업데이트하기"
+
+#: includes/Admin/Assets.php:469
+#, fuzzy
+msgid "Update blog post"
+msgstr "블로그 게시물 업데이트"
+
+#: includes/Admin/Assets.php:475
+#, fuzzy
+msgid "Update post category"
+msgstr "게시물 카테고리 업데이트"
+
+#: includes/Admin/Assets.php:473
+#, fuzzy
+msgid "Update post tag"
+msgstr "게시물 태그 업데이트"
+
+#: includes/Admin/Assets.php:461
+#, fuzzy
+msgid "Update WordPress page"
+msgstr "워드프레스 페이지 업데이트"
+
+#: includes/Admin/Assets.php:492
+#, fuzzy
+msgid "updates"
+msgstr "최신 정보"
+
+#: includes/Admin/Assets.php:215 includes/Admin/Assets.php:257
+msgid "Upload an image"
+msgstr "이미지 업로드"
+
+#: includes/Admin/Assets.php:208 includes/Admin/Assets.php:222
+msgid "Upload your logo"
+msgstr "로고 업로드"
+
+#: includes/Admin/Onboarding/Onboarding.php:186
+#, fuzzy
+msgid ""
+"Use AI to build your website in minutes — just answer a few questions and "
+"we'll generate a site tailored to your needs."
+msgstr "몇 가지 질문에 답하기만 하면 필요에 맞는 사이트를 생성해 드립니다."
+
+#: includes/Admin/Hooks.php:386
+msgid ""
+"Use the special discount code <b>ONLYHOSTINGER30</b> to get 30% off on "
+"Omnisend for 6 months when you upgrade."
+msgstr ""
+"특별 할인 코드 <b>ONLYHOSTINGER30</b>를 사용하면 업그레이드 시 6개월 동안 Omnisend를 30% 할인된 가격에 "
+"이용할 수 있습니다."
+
+#: includes/Admin/Assets.php:521
+#, fuzzy
+msgid "Using a temporary domain"
+msgstr "임시 도메인 사용"
+
+#: includes/Admin/Assets.php:407
+msgid "Verify phone"
+msgstr "휴대폰 인증"
+
+#: includes/Admin/Assets.php:547
+#, fuzzy
+msgid "Verify your email address"
+msgstr "이메일 주소를 확인해 주세요"
+
+#: includes/Admin/Assets.php:549
+#, fuzzy
+msgid "Verify your phone number"
+msgstr "휴대폰 번호를 확인해 주세요"
+
+#: includes/Admin/Assets.php:358
+#, fuzzy
+msgid "Version"
+msgstr "버전"
+
+#: includes/Admin/Hooks.php:584
+msgid "View checklist"
+msgstr "체크리스트 보기"
+
+#: includes/Admin/Assets.php:245
+msgid "View completed"
+msgstr "보기 완료"
+
+#: includes/Admin/Assets.php:318
+msgid "View less"
+msgstr "적게 보기"
+
+#: includes/Admin/Onboarding/Onboarding.php:498
+msgid "View list"
+msgstr "목록 보기"
+
+#: includes/Admin/Assets.php:317
+msgid "View more"
+msgstr "자세히 보기"
+
+#: includes/Admin/Assets.php:243
+msgid "View plugins"
+msgstr "플러그인 보기"
+
+#: includes/Admin/Assets.php:444
+#, fuzzy
+msgid "Visit site"
+msgstr "사이트 방문하기"
+
+#: includes/Admin/Assets.php:198
+msgid "Wait for domain propagation"
+msgstr "도메인 전파 대기"
+
+#: includes/Errors.php:20
+msgid ""
+"We apologize for the inconvenience. The AI content generation process "
+"encountered a server error. Please try again later, and if the issue "
+"persists, kindly contact our support team for assistance."
+msgstr ""
+"불편을 드려 죄송합니다. AI 콘텐츠 생성 과정에서 서버 오류가 발생했습니다. 잠시 후 다시 시도해 보시고 문제가 지속되면 지원팀에 "
+"문의해 주세요."
+
+#: includes/Admin/Assets.php:552
+#, fuzzy
+msgid ""
+"We couldn’t determine the current status of your domain. Refresh the page, "
+"or contact support if this keeps happening."
+msgstr ""
+"귀하의 도메인 현재 상태를 확인할 수 없습니다. 페이지를 새로고침하거나, 이 문제가 계속 발생하면 고객 지원팀에 문의해 주십시오."
+
+#: includes/Admin/Assets.php:538
+#, fuzzy
+msgid ""
+"We couldn’t register your domain. Please try again, and contact support if "
+"the problem continues."
+msgstr "도메인을 등록할 수 없습니다. 다시 시도해 주시고, 문제가 계속되면 고객 지원팀에 문의해 주세요."
+
+#: includes/Admin/Assets.php:364 includes/Admin/Onboarding/Onboarding.php:543
+msgid "We'll use this information to help you set up your store faster."
+msgstr "이 정보를 사용하여 스토어를 더 빠르게 설정할 수 있도록 도와드리겠습니다."
+
+#: includes/Admin/Onboarding/Onboarding.php:250
+msgid "Website setup"
+msgstr "웹사이트 설정"
+
+#: includes/Admin/Assets.php:210
+msgid "Website URL"
+msgstr "웹사이트 URL"
+
+#: includes/Admin/Assets.php:454
+#, fuzzy
+msgid "Welcome back"
+msgstr "다시 오신 것을 환영합니다"
+
+#: includes/Admin/Assets.php:366
+msgid "Welcome to WordPress!"
+msgstr "워드프레스에 오신 것을 환영합니다!"
+
+#: includes/Admin/Assets.php:536
+#, fuzzy
+msgid ""
+"We’re checking the details of your domain registration. This is usually "
+"quick, and we’ll let you know once it’s done."
+msgstr "귀하의 도메인 등록 내역을 확인 중입니다. 보통은 금방 끝나며, 확인이 완료되는 대로 알려드리겠습니다."
+
+#: includes/Admin/Assets.php:544
+#, fuzzy
+msgid "We’re loading your domain details. This will only take a moment."
+msgstr "귀하의 도메인 정보를 불러오고 있습니다. 잠시만 기다려 주세요."
+
+#: includes/Admin/Assets.php:540
+#, fuzzy
+msgid ""
+"We’re registering your domain now. This usually takes a few minutes, so no "
+"action is needed right now."
+msgstr "지금 귀하의 도메인을 등록하고 있습니다. 이 과정은 보통 몇 분 정도 소요되므로, 당장은 별도의 조치가 필요하지 않습니다."
+
+#: includes/Admin/Assets.php:185
+msgid "What type of products or services will you sell?"
+msgstr "어떤 유형의 제품이나 서비스를 판매할 예정인가요?"
+
+#: includes/Admin/Assets.php:184
+msgid "Where is your store located?"
+msgstr "스토어 위치는 어디인가요?"
+
+#: includes/Admin/Assets.php:354
+msgid "WordPress tutorials"
+msgstr "워드프레스 튜토리얼"
+
+#: includes/Admin/Assets.php:486
+#, fuzzy
+msgid "WordPress version"
+msgstr "워드프레스 버전"
+
+#: includes/Admin/Assets.php:360
+#, fuzzy
+msgid "WP tutorials"
+msgstr "WP 튜토리얼"
+
+#: includes/Admin/Assets.php:334
+msgid "Yes, skip step"
+msgstr "네, 이 단계를 건너뜁니다."
+
+#. translators: %s php version
+#: hostinger-easy-onboarding.php:85
+#, php-format
+msgid "You are running <b>%s</b> PHP version."
+msgstr "<b>%s</b> PHP 버전을 실행 중입니다."
+
+#: includes/Admin/Assets.php:322
+msgid ""
+"You can also set up a shipping method without installing additional plugins."
+msgstr "추가 플러그인을 설치하지 않고도 배송 방법을 설정할 수도 있습니다."
+
+#: includes/Admin/Assets.php:201
+msgid ""
+"You can connect a domain to Hostinger by changing the nameservers. Different "
+"domain providers are have unique procedures for changing nameservers. Here "
+"are Hostinger's nameservers:"
+msgstr ""
+"네임서버를 변경하여 도메인을 호스팅어에 연결할 수 있습니다. 도메인 공급업체마다 네임서버를 변경하는 고유한 절차가 있습니다. 다음은 "
+"호스팅어의 네임서버입니다:"
+
+#: includes/Admin/Assets.php:254
+msgid ""
+"You can see the whole post in the editor. Find the description part and "
+"change it to your preferences."
+msgstr "편집기에서 전체 글을 볼 수 있습니다. 설명 부분을 찾아 원하는 대로 변경합니다."
+
+#: includes/Admin/Assets.php:526
+#, fuzzy
+msgid ""
+"You haven’t added a domain to your website. Buy or connect one to give your "
+"site its own web address."
+msgstr "웹사이트에 도메인을 추가하지 않았습니다. 도메인을 구매하거나 연결하여 사이트에 고유한 웹 주소를 지정하세요."
+
+#: includes/Admin/Assets.php:212
+msgid ""
+"You need to purchase a domain for your website before the preview domain "
+"becomes inaccessible. Find a desired website name using a <a style=\"text-"
+"decoration:none; font-weight:bold; color:#673de6\" target=\"_blank\" "
+"href=\"https://hpanel.hostinger.com/domains/domain-checker\" >domain name "
+"searcher.</a >"
+msgstr ""
+"미리 보기 도메인에 액세스할 수 없게 되기 전에 웹사이트용 도메인을 구매해야 합니다. <a style=\"text-decoration:"
+"none; font-weight:굵게; color:#673de6\" target=\"_blank\" href=\"https:"
+"//hpanel.hostinger.com/domains/domain-checker\">도메인 이름 검색기를 사용하여 원하는 웹사이트 "
+"이름을 찾으세요.\"</a >"
+
+#: includes/Admin/Assets.php:165
+#| msgid "You’ll love these great deals that were handpicked just for you."
+msgid "You'll love these great deals that were handpicked just for you."
+msgstr "고객님을 위해 엄선한 특별한 혜택을 만나보세요."
+
+#: includes/Admin/Assets.php:244
+#| msgid "You’re done setting up your online store!"
+msgid "You're done setting up your online store!"
+msgstr "온라인 스토어 설정이 완료되었습니다!"
+
+#: includes/Admin/Assets.php:183
+msgid "Your business email"
+msgstr "비즈니스 이메일"
+
+#: includes/Admin/Assets.php:572
+#, fuzzy
+msgid ""
+"Your database has reached its size limit. Clean up unused data or upgrade "
+"your plan so your website can keep running smoothly."
+msgstr ""
+"데이터베이스가 용량 한도에 도달했습니다. 웹사이트가 원활하게 계속 운영될 수 있도록 사용하지 않는 데이터를 정리하거나 요금제를 "
+"업그레이드해 주세요."
+
+#: includes/Admin/Assets.php:570
+#, fuzzy
+msgid ""
+"Your database is close to its size limit. Clean up unused data or upgrade "
+"your plan to avoid issues."
+msgstr ""
+"데이터베이스 용량이 제한에 거의 도달했습니다. 문제가 발생하지 않도록 사용하지 않는 데이터를 정리하거나 요금제를 업그레이드하십시오."
+
+#: includes/Admin/Assets.php:500
+#, fuzzy
+msgid "Your domain"
+msgstr "귀하의 도메인"
+
+#: includes/Admin/Assets.php:548
+#, fuzzy
+msgid ""
+"Your domain can’t go live until you confirm your email address. Check your "
+"inbox and click the verification link we sent you."
+msgstr ""
+"이메일 주소를 확인하기 전까지는 도메인을 사용할 수 없습니다. 수신함을 확인하신 후, 저희가 보내드린 인증 링크를 클릭해 주세요."
+
+#: includes/Admin/Assets.php:550
+#, fuzzy
+msgid ""
+"Your domain can’t go live until you confirm your phone number. Follow the "
+"verification steps to finish setting it up."
+msgstr "전화번호를 확인하기 전까지는 도메인을 활성화할 수 없습니다. 인증 절차를 따라 설정을 완료해 주세요."
+
+#: includes/Admin/Assets.php:546
+#, fuzzy
+msgid ""
+"Your domain expired and your website can no longer be reached at this "
+"address. Renew it to bring your site back online."
+msgstr ""
+"도메인 유효기간이 만료되어 이 주소로는 더 이상 웹사이트에 접속할 수 없습니다. 도메인을 갱신하여 사이트를 다시 온라인 상태로 "
+"복구하십시오."
+
+#: includes/Admin/Assets.php:528
+#, fuzzy
+msgid ""
+"Your domain expired but can still be renewed at the normal price for a short "
+"time. Renew it now to keep your address and avoid losing it."
+msgstr ""
+"도메인 등록 기간이 만료되었지만, 당분간은 정상 가격으로 갱신할 수 있습니다. 지금 갱신하여 도메인 주소를 유지하고, 도메인을 잃지 "
+"않도록 하세요."
+
+#: includes/Admin/Assets.php:531
+#, fuzzy
+msgid "Your domain expires soon"
+msgstr "귀하의 도메인 유효기간이 곧 만료됩니다."
+
+#: includes/Admin/Assets.php:516
+#, fuzzy
+msgid ""
+"Your domain has been temporarily disabled, so your website can’t be reached. "
+"This usually happens when required details need to be confirmed. Contact "
+"support to get it reactivated."
+msgstr ""
+"귀하의 도메인이 일시적으로 비활성화되어 웹사이트에 접속할 수 없습니다. 이는 대개 확인이 필요한 정보가 있을 때 발생합니다. 다시 "
+"활성화하려면 고객 지원팀에 문의하십시오."
+
+#: includes/Admin/Assets.php:527 includes/Admin/Assets.php:545
+#, fuzzy
+msgid "Your domain has expired"
+msgstr "귀하의 도메인 유효기간이 만료되었습니다."
+
+#: includes/Admin/Assets.php:532
+#, fuzzy
+msgid ""
+"Your domain is about to expire. Renew it now to keep your website online and "
+"avoid any interruption."
+msgstr "귀하의 도메인 유효기간이 곧 만료됩니다. 웹사이트를 계속 운영하고 서비스 중단을 방지하려면 지금 바로 갱신하세요."
+
+#: includes/Admin/Assets.php:513
+#, fuzzy
+msgid "Your domain is active"
+msgstr "귀하의 도메인은 활성화되어 있습니다."
+
+#: includes/Admin/Assets.php:518
+#, fuzzy
+msgid ""
+"Your domain is registered with another provider and isn’t pointing to your "
+"website yet. Update its nameservers or DNS records to connect it."
+msgstr ""
+"귀하의 도메인은 다른 제공업체에 등록되어 있으며, 아직 귀하의 웹사이트로 연결되어 있지 않습니다. 연결하려면 네임서버 또는 DNS "
+"레코드를 업데이트하십시오."
+
+#: includes/Admin/Assets.php:534
+#, fuzzy
+msgid ""
+"Your domain is registered with another provider. Transfer it to Hostinger to "
+"manage your domain and website in one place."
+msgstr ""
+"귀하의 도메인은 다른 업체에 등록되어 있습니다. Hostinger로 도메인을 이전하여 도메인과 웹사이트를 한 곳에서 관리하세요."
+
+#: includes/Admin/Assets.php:514
+#, fuzzy
+msgid ""
+"Your domain is set up and pointing to your website. Visitors can reach your "
+"site at this address."
+msgstr "도메인 설정이 완료되어 귀하의 웹사이트로 연결되어 있습니다. 방문자들은 이 주소를 통해 귀하의 사이트에 접속할 수 있습니다."
+
+#: includes/Admin/Assets.php:515
+#, fuzzy
+msgid "Your domain is suspended"
+msgstr "귀하의 도메인이 정지되었습니다."
+
+#: includes/Admin/Assets.php:520
+#, fuzzy
+msgid ""
+"Your domain isn’t pointing to this website yet. Finish connecting it so "
+"visitors can reach your site at this address."
+msgstr ""
+"귀하의 도메인이 아직 이 웹사이트로 연결되어 있지 않습니다. 방문자들이 이 주소로 귀하의 사이트에 접속할 수 있도록 연결을 완료해 주세요."
+
+#: includes/Admin/Assets.php:529
+#, fuzzy
+msgid "Your domain needs to be restored"
+msgstr "도메인을 복원해야 합니다."
+
+#: includes/Admin/Assets.php:542
+#, fuzzy
+msgid ""
+"Your domain registration needs a few more details from you to be completed. "
+"Finish the remaining steps to activate it."
+msgstr "도메인 등록을 완료하려면 몇 가지 추가 정보가 필요합니다. 남은 단계를 완료하여 도메인을 활성화해 주세요."
+
+#: includes/Admin/Assets.php:560
+#, fuzzy
+msgid ""
+"Your hosting plan expired and your website may go offline. Renew it now to "
+"bring your site back online and keep it running."
+msgstr ""
+"호스팅 요금제 이용 기간이 만료되어 웹사이트가 접속 불가 상태가 될 수 있습니다. 지금 바로 갱신하여 사이트를 다시 접속 가능하게 하고 "
+"계속 운영하세요."
+
+#: includes/Admin/Assets.php:555
+#, fuzzy
+msgid "Your hosting plan expires in a few days"
+msgstr "귀하의 호스팅 요금제 이용 기간이 며칠 뒤면 만료됩니다."
+
+#: includes/Admin/Assets.php:556
+#, fuzzy
+msgid ""
+"Your hosting plan expires in just a few days. Renew it now so your website "
+"stays online without interruption."
+msgstr "귀하의 호스팅 요금제 이용 기간이 며칠 남지 않았습니다. 웹사이트가 중단 없이 계속 운영될 수 있도록 지금 바로 갱신하세요."
+
+#: includes/Admin/Assets.php:553
+#, fuzzy
+msgid "Your hosting plan expires soon"
+msgstr "귀하의 호스팅 요금제 이용 기간이 곧 만료됩니다."
+
+#: includes/Admin/Assets.php:557
+#, fuzzy
+msgid "Your hosting plan expires very soon"
+msgstr "귀하의 호스팅 요금제 이용 기간이 곧 만료됩니다."
+
+#: includes/Admin/Assets.php:559
+#, fuzzy
+msgid "Your hosting plan has expired"
+msgstr "귀하의 호스팅 요금제 이용 기간이 만료되었습니다."
+
+#: includes/Admin/Assets.php:558
+#, fuzzy
+msgid ""
+"Your hosting plan is about to expire and your website could go offline at "
+"any moment. Renew it now to keep your site running."
+msgstr ""
+"귀하의 호스팅 요금제 만료일이 임박하여, 웹사이트가 언제든지 접속 불가 상태가 될 수 있습니다. 사이트를 계속 운영하려면 지금 바로 "
+"갱신해 주세요."
+
+#: includes/Admin/Assets.php:573
+#, fuzzy
+msgid "Your hosting plan is active"
+msgstr "귀하의 호스팅 요금제가 활성화되어 있습니다."
+
+#: includes/Admin/Assets.php:554
+#, fuzzy
+msgid ""
+"Your hosting plan is approaching its renewal date. Renew it now to keep your "
+"website online and avoid any interruption."
+msgstr "귀하의 호스팅 요금제 갱신일이 다가오고 있습니다. 웹사이트를 계속 운영하며 서비스 중단을 방지하려면 지금 바로 갱신해 주세요."
+
+#: includes/Admin/Assets.php:574
+#, fuzzy
+msgid "Your hosting plan is running normally. No action is needed right now."
+msgstr "귀하의 호스팅 플랜은 정상적으로 운영되고 있습니다. 현재로서는 별도의 조치가 필요하지 않습니다."
+
+#: includes/Admin/Assets.php:188 includes/Admin/Assets.php:229
+msgid "Your progress"
+msgstr "진행 상황"
+
+#: includes/Admin/Assets.php:182
+msgid "Your store name"
+msgstr "스토어 이름"
+
+#: includes/Admin/Assets.php:494
+#, fuzzy
+msgid "Your website"
+msgstr "귀하의 웹사이트"
+
+#: includes/Admin/Assets.php:568
+#, fuzzy
+msgid ""
+"Your website has reached its file limit. Remove unused files or upgrade your "
+"plan so new files can be added."
+msgstr ""
+"귀하의 웹사이트가 파일 용량 한도에 도달했습니다. 새 파일을 추가하려면 사용하지 않는 파일을 삭제하거나 요금제를 업그레이드하십시오."
+
+#: includes/Admin/Assets.php:564
+#, fuzzy
+msgid ""
+"Your website has used all available storage. Free up space or upgrade your "
+"plan so new files can be saved."
+msgstr ""
+"귀하의 웹사이트에서 사용 가능한 저장 공간을 모두 소진했습니다. 새 파일을 저장할 수 있도록 저장 공간을 확보하거나 요금제를 업그레이드해 "
+"주세요."
+
+#: includes/Admin/Assets.php:211
+msgid ""
+"Your website is already published and can be accessed using Hostinger free "
+"temporary subdomain right now. Here is the current URL of your website:"
+msgstr ""
+"웹사이트가 이미 게시되어 있으며 지금 바로 호스팅어 무료 임시 하위 도메인을 사용하여 액세스할 수 있습니다. 웹사이트의 현재 URL은 "
+"다음과 같습니다:"
+
+#: includes/Admin/Assets.php:566
+#, fuzzy
+msgid ""
+"Your website is close to its file limit. Remove unused files or upgrade your "
+"plan to stay within the limit."
+msgstr ""
+"귀하의 웹사이트가 파일 용량 한도에 거의 도달했습니다. 한도를 초과하지 않도록 사용하지 않는 파일을 삭제하거나 요금제를 업그레이드하십시오."
+
+#: includes/Admin/Assets.php:562
+#, fuzzy
+msgid ""
+"Your website is close to its storage limit. Free up space or upgrade your "
+"plan to keep everything running smoothly."
+msgstr ""
+"귀하의 웹사이트가 저장 공간 한도에 거의 도달했습니다. 모든 서비스가 원활하게 운영될 수 있도록 저장 공간을 확보하거나 요금제를 "
+"업그레이드해 주세요."
+
+#: includes/Admin/Assets.php:522
+#, fuzzy
+msgid ""
+"Your website is live on a temporary address for now. Connect your own domain "
+"to give your site a permanent web address."
+msgstr "현재 귀하의 웹사이트는 임시 주소로 운영 중입니다. 사이트에 영구적인 웹 주소를 부여하려면 본인의 도메인을 연결하세요."
+
+#: includes/Admin/Assets.php:209
+msgid "👋 Welcome to WordPress"
+msgstr "👋 워드프레스에 오신 것을 환영합니다"

@@ -1,7 +1,7 @@
 # ============================================================
-# WordPress Pro .gitignore (Ghasedak / Shok Store Website)
-# Tracks ONLY custom code & media assets — excludes secrets,
-# local configs, WordPress core, third-party plugins, backups.
+# Full WordPress Site .gitignore (Ghasedak / Shok Store)
+# Includes WordPress core, themes, plugins, languages & uploads.
+# Excludes ONLY secrets, local server configs, backups & logs.
 # ============================================================
 
 # Sensitive & Environment-Specific Files (NEVER commit!)
@@ -19,37 +19,16 @@ php.ini
 error_log
 debug.log
 
-# WordPress Core Files & Directories
-/index.php
-/license.txt
-/readme.html
-/wp-*.php
-/xmlrpc.php
-/wp-admin/
-/wp-includes/
-
-# Ignore everything inside wp-content by default...
-/wp-content/*
-
-# ...EXCEPT our custom plugin, child theme, and uploaded media!
-!/wp-content/plugins/
-/wp-content/plugins/*
-!/wp-content/plugins/shok-raffle-campaign/
-
-!/wp-content/themes/
-/wp-content/themes/*
-!/wp-content/themes/woodmart-child/
-
-!/wp-content/uploads/
-
-# Always ignore caches, backups, logs & OS junk
-/wp-content/cache/
-/wp-content/litespeed/
-/wp-content/upgrade/
+# Backups, Caches & Temp Directories
 /wp-content/wpvividbackups/
 /wp-content/wpvivid_staging/
 /wp-content/wpvivid_uploads/
-/wp-content/uploads/elementor/css/
+/wp-content/cache/
+/wp-content/litespeed/
+/wp-content/upgrade/
 /wp-content/uploads/wc-logs/
+/wp-content/uploads/elementor/css/
+
+# OS & Editor Junk
 .DS_Store
 Thumbs.db
