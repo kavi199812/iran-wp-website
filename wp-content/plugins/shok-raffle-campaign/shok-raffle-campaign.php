@@ -20,6 +20,7 @@ require_once SHOK_RAFFLE_DIR . 'includes/class-shok-sms.php';
 require_once SHOK_RAFFLE_DIR . 'includes/class-shok-ajax.php';
 require_once SHOK_RAFFLE_DIR . 'includes/class-shok-shortcodes.php';
 require_once SHOK_RAFFLE_DIR . 'includes/class-shok-admin.php';
+require_once SHOK_RAFFLE_DIR . 'includes/class-shok-db-migrator.php';
 
 register_activation_hook( __FILE__, array( 'Shok_Raffle_DB', 'activate' ) );
 
@@ -29,6 +30,7 @@ add_action( 'plugins_loaded', function() {
     Shok_Raffle_Shortcodes::init();
     if ( is_admin() ) {
         Shok_Raffle_Admin::init();
+        Shok_DB_Migrator::init();
     }
 } );
 

@@ -20,6 +20,10 @@ error_log
 debug.log
 
 # Backups, Caches & Temp Directories
+/wp-content/shok-db-backups/
+*.shokdb
+*.shokdb.gz
+*.shokdb.json
 /wp-content/wpvividbackups/
 /wp-content/wpvivid_staging/
 /wp-content/wpvivid_uploads/
